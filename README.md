@@ -9,8 +9,9 @@ Open `index.html` in a browser. There is nothing to install or build.
 Every page has two versions of its text: the public story (`class="pub"`) and
 the truth (`class="int"`). The **See the cleared view** button switches between them.
 
-- `index.html`, `about.html`, `records.html`, `report.html`: the pages
+- `index.html`, `about.html`, `records.html`, `map.html`, `report.html`: the pages
 - `case-*.html`: one full case file per record
 - `style.css`: colors and layout
 - `script.js`: view switch, record search, report form
+- State outlines on the map come from U.S. Census data via us-atlas (ISC license)
 - `assets/`: seal and fonts (Public Sans and Merriweather, open licensed)

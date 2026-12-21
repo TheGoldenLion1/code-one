@@ -128,3 +128,29 @@ figcaption{margin-top:.75rem;font-size:.92rem;color:var(--muted)}
 @media(min-width:50rem){[data-view=cleared] .versions{grid-template-columns:1fr 1fr;gap:3rem}}
 .memo{margin-bottom:2rem}
 .memo p{font:italic 1rem/1.75 Merriweather,Georgia,serif}
+
+/* Map page */
+.map-wrap{display:grid;gap:2rem;align-items:start}
+@media(min-width:52rem){.map-wrap{grid-template-columns:1.7fr 1fr}}
+.map-svg{display:block;width:100%;height:auto}
+.map-land{fill:var(--panel);stroke:var(--muted);stroke-width:2.5;stroke-linejoin:round}
+.map-lines{fill:none;stroke:var(--line);stroke-width:2;stroke-linejoin:round}
+.map-bearing{stroke:var(--gold);stroke-width:5;stroke-dasharray:12 9}
+.map-pin{cursor:pointer}
+.map-pin .hit{fill:transparent}
+.map-pin .ring{fill:none;stroke:var(--text);stroke-width:5;opacity:0}
+.map-pin:hover .ring{opacity:.45}
+.map-pin[aria-pressed=true] .ring{opacity:1}
+.map-pin:focus{outline:none}
+.map-pin:focus-visible .ring{opacity:1;stroke:#d98b2b;stroke-width:8}
+.map-pin text{font:800 32px "Public Sans",sans-serif;text-anchor:middle;fill:#fff}
+.map-pin .on-closed{fill:#17212b}
+.mark{stroke:#fff;stroke-width:3}
+.mark.open{fill:#2b7549}.mark.closed{fill:#efba45;stroke:#17212b}.mark.active{fill:#b3261e}.mark.recovery{fill:#0a0a0a;stroke:#e3bd78;stroke-width:5}
+.map-legend{list-style:none;padding:0;margin:1rem 0;display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;font-size:.95rem}
+.map-legend li{display:flex;align-items:center;gap:.45rem}
+.map-legend svg{width:1.4rem;height:1.4rem}
+.map-list{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.map-list button{font:inherit;font-weight:600;font-size:.95rem;min-height:44px;background:var(--page);color:var(--text);border:1px solid var(--muted);border-radius:4px;padding:.4rem .8rem;cursor:pointer}
+.map-list button:hover{border-color:var(--link)}
+.map-list button[aria-pressed=true]{background:var(--button);color:var(--button-text);border-color:var(--button)}

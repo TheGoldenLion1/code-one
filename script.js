@@ -77,3 +77,62 @@ function openLinked() {
 }
 addEventListener("hashchange", openLinked);
 openLinked();
+
+// Map page. Each pair is [public text, cleared text].
+const mapSites = {
+  harrow: {
+    title: "Harrow Basin", state: "Wyoming", file: "case-harrow-basin.html",
+    status: ["Closed until further notice", "Active containment. Reopened March 9."],
+    desc: ["Trail maintenance. Visitors may notice temporary fencing and a low hum from equipment.",
+      "There is no equipment. The hum rises in pitch when people approach. Keep 400 yards clear."]
+  },
+  lantern: {
+    title: "Lantern Caves", state: "New Mexico", file: "case-lantern-caves.html",
+    status: ["Lower level closed", "Active containment. One person unaccounted for."],
+    desc: ["Bat roosting season. The upper galleries remain open for guided tours.",
+      "The lower level is eleven feet deeper than it was in the 1974 survey. Do not bring measuring equipment."]
+  },
+  "cold-ferry": {
+    title: "Cold Ferry Wildlife Refuge", state: "Alaska", file: "case-cold-ferry.html",
+    status: ["Closed to aircraft", "Active containment. Object still in place."],
+    desc: ["Protected bird nesting area. Please observe the posted flight ceiling.",
+      "A dark metal sphere has hung here at 900 feet since 1951. It casts no shadow, and birds avoid it."]
+  },
+  "saint-orrin": {
+    title: "Saint Orrin Overlook", state: "Utah", file: "case-saint-orrin.html",
+    status: ["Open, daylight only", "Restricted. Annual check-ins continue."],
+    desc: ["Uneven footing after sunset. Please return to your vehicle by dusk.",
+      "After sunset the overlook faces a different valley. Count your party before you leave."]
+  },
+  lakebed: {
+    title: "Dry lakebed", state: "Nevada", file: "case-lakebed-compass.html", clearedOnly: true,
+    status: ["", "Recovery site. Item 88-014 contained."],
+    desc: ["", "Edith Sorrel’s compass was found here in 1988, fourteen years after she signed it out. It points to whoever held it last."]
+  }
+};
+let mapChoice = "harrow";
+function selectMapSite(id) {
+  const title = document.querySelector("#map-title");
+  if (!title) return;
+  if (mapSites[id].clearedOnly && root.dataset.view !== "cleared") id = "harrow";
+  mapChoice = id;
+  const site = mapSites[id];
+  const both = ([pub, int]) => `<span class="pub">${pub}</span><span class="int">${int}</span>`;
+  document.querySelectorAll("[data-site]").forEach(el =>
+    el.setAttribute("aria-pressed", String(el.dataset.site === id)));
+  title.textContent = site.title;
+  document.querySelector("#map-state").textContent = site.state;
+  document.querySelector("#map-status").innerHTML = both(site.status);
+  document.querySelector("#map-desc").innerHTML = both(site.desc);
+  document.querySelector("#map-link").innerHTML = `<a class="button" href="${site.file}">Open the case file</a>`;
+}
+document.querySelectorAll("[data-site]").forEach(el => {
+  el.addEventListener("click", () => selectMapSite(el.dataset.site));
+  if (el.tagName !== "BUTTON") el.addEventListener("keydown", event => {
+    if (event.key !== "Enter" && event.key !== " ") return;
+    event.preventDefault();
+    selectMapSite(el.dataset.site);
+  });
+});
+viewButton.addEventListener("click", () => selectMapSite(mapChoice));
+selectMapSite(mapChoice);
