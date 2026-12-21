@@ -1,1 +1,15 @@
-# code-one
+# Department of Anomalous Affairs
+
+A website for a fictional covert agency set in the Marvel Cinematic Universe.
+This is fan fiction. It is not a real government agency and is not affiliated
+with the U.S. government, Marvel or Disney.
+
+Open `index.html` in a browser. There is nothing to install or build.
+
+Every page has two versions of its text: the public story (`class="pub"`) and
+the truth (`class="int"`). The **See the cleared view** button switches between them.
+
+- `index.html`, `about.html`, `records.html`, `report.html`: the pages
+- `style.css`: colors and layout
+- `script.js`: view switch, record search, report form
+- `assets/`: seal and fonts (Public Sans and Merriweather, open licensed)
