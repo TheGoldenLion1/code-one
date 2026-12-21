@@ -34,12 +34,12 @@
     <a href="report.html" aria-current="page">Report</a>
   </div>
 </nav>
-<p class="clearance"><span class="wrap"><span class="pub">Public information</span><span class="int"> Cleared staff only. Do not leave this page open.</span></span></p>
+<p class="clearance"><span class="wrap"><span class="pub">Public information</span><span class="int"> Cleared personnel only. Do not leave this page unattended.</span></span></p>
 <main id="main">
 <section class="pagehead">
   <div class="wrap">
-    <h1>Report a sighting</h1>
-    <p><span class="pub">Tell us what you noticed and we will explain what it was.</span><span class="int"> Intake form for witnesses. The public answer appears first; switch views to see ours.</span></p>
+    <h1>Submit a report</h1>
+    <p><span class="pub">Members of the public may use this form to report an unusual observation. The Department will provide an explanation.</span><span class="int"> Witness intake form. The public response is shown in the public view. The Department’s assessment is shown here.</span></p>
     <p class="meta">This form is part of the fiction. Nothing you choose is sent or saved.</p>
   </div>
 </section>
@@ -47,20 +47,20 @@
   <div class="wrap">
     <form id="report" novalidate>
       <fieldset>
-        <label>Where were you?<select name="place"><option>National park</option><option>Wildlife refuge</option><option>Desert or dry lakebed</option><option>Cave or mine</option><option>Somewhere not on the map</option></select></label>
+        <label>Location of observation<select name="place"><option>National park</option><option>Wildlife refuge</option><option>Desert or dry lakebed</option><option>Cave or mine</option><option>Location not shown on any map</option></select></label>
       </fieldset>
       <fieldset>
-        <legend>What did you notice?</legend>
-        <p class="error" id="error" role="alert" hidden>Choose at least one thing you noticed.</p>
-        <label class="opt"><input type="checkbox" name="seen" value="light">A light with no source</label><label class="opt"><input type="checkbox" name="seen" value="sound">A sound that knew where you were</label><label class="opt"><input type="checkbox" name="seen" value="object">An object that did not belong there</label><label class="opt"><input type="checkbox" name="seen" value="animal">An animal that was not quite right</label><label class="opt"><input type="checkbox" name="seen" value="time">Less time passing than you remember, or more</label>
+        <legend>Nature of observation (select all that apply)</legend>
+        <p class="error" id="error" role="alert" hidden>Select at least one observation to continue.</p>
+        <label class="opt"><input type="checkbox" name="seen" value="light">Light with no identifiable source</label><label class="opt"><input type="checkbox" name="seen" value="sound">Sound that appeared aware of the observer</label><label class="opt"><input type="checkbox" name="seen" value="object">Object inconsistent with its surroundings</label><label class="opt"><input type="checkbox" name="seen" value="animal">Animal of irregular appearance or conduct</label><label class="opt"><input type="checkbox" name="seen" value="time">Discrepancy in elapsed time</label>
       </fieldset>
-      <button class="button">Get an explanation</button>
+      <button class="button">Submit report</button>
     </form>
     <div id="result" class="panel" tabindex="-1" hidden>
-      <h2><span class="pub">Your sighting has been explained</span><span class="int"> Case opened</span></h2>
+      <h2><span class="pub">Your report has been reviewed</span><span class="int"> Case opened</span></h2>
       <p>Case <strong id="case"></strong>, <span id="where"></span></p>
       <ul class="plain" id="findings"></ul>
-      <p><span class="pub">No further action is needed. Thank you for visiting your public lands.</span><span class="int"> Witness to be contacted within the hour. Use the drainage story.</span></p>
+      <p><span class="pub">No further action is required. The Department thanks you for visiting your public lands.</span><span class="int"> Contact the witness within one hour. Use the drainage explanation.</span></p>
     </div>
   </div>
 </section>
@@ -70,7 +70,7 @@
     <img src="assets/seal-small.webp" alt="" width="80" height="80" loading="lazy">
     <div>
       <p><strong>Department of Anomalous Affairs</strong></p>
-      <p><span class="pub">Caring for the land, and for your understanding of it.</span><span class="int"> If you can read this line, you are on duty.</span></p>
+      <p><span class="pub">Managing public lands in the national interest.</span><span class="int"> Personnel viewing this line are considered on duty.</span></p>
       <p>This is a work of fan fiction. It is not affiliated with or endorsed by the U.S. Department of the Interior, any government agency, Marvel or Disney.</p>
     </div>
   </div>

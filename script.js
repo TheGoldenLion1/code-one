@@ -29,7 +29,7 @@ function filterRecords() {
   }
   document.querySelector("#count").textContent = shown
     ? `Showing ${shown} ${shown === 1 ? "record" : "records"}`
-    : "No records match. This is not an admission that such records exist.";
+    : "No matching records found. The Department can neither confirm nor deny that such records exist.";
 }
 search?.addEventListener("input", filterRecords);
 kind?.addEventListener("change", filterRecords);
@@ -37,11 +37,11 @@ filterRecords();
 
 // Report form: everything happens in the page; nothing is sent or stored.
 const findings = {
-  light: ["The planet Venus.", "Possible aperture. Do not let the witness return after dark."],
-  sound: ["Wind moving through rock formations.", "Matches the 1962 recording. Send Field Operations."],
-  object: ["Discarded mining equipment.", "Recovery team dispatched. The object must not be photographed twice."],
-  animal: ["A bison.", "Not a bison. Bison do not wait for you to finish speaking."],
-  time: ["Mild dehydration. Please drink water.", "Temporal displacement. Ask the witness what year they arrived."]
+  light: ["Observation consistent with the planet Venus.", "Possible aperture. Witness must not return to the area after dark."],
+  sound: ["Observation consistent with wind passing through rock formations.", "Consistent with the 1962 recording. Field Operations to respond."],
+  object: ["Observation consistent with discarded mining equipment.", "Recovery team dispatched. The object must not be photographed more than once."],
+  animal: ["Observation consistent with a bison.", "Not a bison. Bison do not wait for a person to finish speaking."],
+  time: ["Observation consistent with mild dehydration. Visitors are advised to carry water.", "Temporal displacement. Confirm the year in which the witness arrived."]
 };
 const form = document.querySelector("#report");
 form?.addEventListener("submit", event => {
@@ -83,31 +83,31 @@ const mapSites = {
   harrow: {
     title: "Harrow Basin", state: "Wyoming", file: "case-harrow-basin.html",
     status: ["Closed until further notice", "Active containment. Reopened March 9."],
-    desc: ["Trail maintenance. Visitors may notice temporary fencing and a low hum from equipment.",
-      "There is no equipment. The hum rises in pitch when people approach. Keep 400 yards clear."]
+    desc: ["This area is closed for scheduled trail maintenance. Visitors may observe temporary fencing and low-level equipment noise.",
+      "No equipment is present. The hum rises in pitch when personnel approach. Maintain a distance of 400 yards."]
   },
   lantern: {
     title: "Lantern Caves", state: "New Mexico", file: "case-lantern-caves.html",
     status: ["Lower level closed", "Active containment. One person unaccounted for."],
-    desc: ["Bat roosting season. The upper galleries remain open for guided tours.",
-      "The lower level is eleven feet deeper than it was in the 1974 survey. Do not bring measuring equipment."]
+    desc: ["The lower level is closed for the bat roosting season. The upper galleries remain open for guided tours.",
+      "The lower level is eleven feet deeper than recorded in the 1974 survey. Measuring equipment is prohibited."]
   },
   "cold-ferry": {
     title: "Cold Ferry Wildlife Refuge", state: "Alaska", file: "case-cold-ferry.html",
     status: ["Closed to aircraft", "Active containment. Object still in place."],
-    desc: ["Protected bird nesting area. Please observe the posted flight ceiling.",
-      "A dark metal sphere has hung here at 900 feet since 1951. It casts no shadow, and birds avoid it."]
+    desc: ["This airspace is restricted to protect nesting birds. Pilots must observe the posted flight ceiling.",
+      "A dark metal sphere has remained stationary at 900 feet since 1951. It casts no shadow. Birds avoid the area."]
   },
   "saint-orrin": {
     title: "Saint Orrin Overlook", state: "Utah", file: "case-saint-orrin.html",
     status: ["Open, daylight only", "Restricted. Annual check-ins continue."],
-    desc: ["Uneven footing after sunset. Please return to your vehicle by dusk.",
-      "After sunset the overlook faces a different valley. Count your party before you leave."]
+    desc: ["The ground is uneven and unlit after sunset. Visitors must return to their vehicles by dusk.",
+      "After sunset, the overlook faces a different valley. Personnel must count their party before departure."]
   },
   lakebed: {
     title: "Dry lakebed", state: "Nevada", file: "case-lakebed-compass.html", clearedOnly: true,
     status: ["", "Recovery site. Item 88-014 contained."],
-    desc: ["", "Edith Sorrel’s compass was found here in 1988, fourteen years after she signed it out. It points to whoever held it last."]
+    desc: ["", "A compass signed out by Edith Sorrel in 1974 was recovered here in 1988. It points to the last person to hold it."]
   }
 };
 let mapChoice = "harrow";
