@@ -7,7 +7,7 @@
   <meta name="description" content="Case file DOA-62-011: Harrow Basin audio survey. A work of fiction.">
   <link rel="icon" href="assets/favicon.png">
   <link rel="stylesheet" href="style.css">
-  <script>try{if(localStorage.getItem("doa-view")==="cleared")document.documentElement.dataset.view="cleared"}catch{}</script>
+  <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("doa-view")==="cleared")document.documentElement.dataset.view="cleared"}catch{}</script>
   <script src="script.js" defer></script>
 </head>
 <body>
@@ -25,20 +25,23 @@
     <button class="view" type="button"><span class="orb" aria-hidden="true"></span><span class="pub">See the cleared view</span><span class="int"> Return to public view</span></button>
   </div>
 </header>
-<nav aria-label="Main">
+<nav class="mainnav" aria-label="Main">
   <div class="wrap">
+    <button class="menu" type="button" aria-expanded="false" aria-controls="menu-links">Menu</button>
+    <div id="menu-links">
     <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="records.html" aria-current="page">Records</a>
-    <a href="map.html">Map</a>
-    <a href="report.html">Report</a>
+    <a href="about.html">About the Department</a>
+    <a href="records.html" aria-current="page">Reading Room</a>
+    <a href="map.html">Closures Map</a>
+    <a href="report.html">Submit a Report</a>
+    </div>
   </div>
 </nav>
 <p class="clearance"><span class="wrap"><span class="pub">Public information</span><span class="int"> Cleared personnel only. Do not leave this page unattended.</span></span></p>
 <main id="main">
 <section class="pagehead casehead">
   <div class="wrap">
-    <a href="records.html">Back to the reading room</a>
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="records.html">Reading Room</a></li><li aria-current="page">DOA-62-011</li></ol></nav>
     <h1>Harrow Basin audio survey</h1>
     <p><span class="pub">The Department conducted a nine-night acoustic survey of the basin to study wind conditions.</span><span class="int"> Six microphones recorded a single voice over nine nights. On the final night, the voice read out the names of the crew.</span></p>
     <p class="stamp"><span class="pub">Approved for public release</span><span class="int"> Cleared personnel only</span></p>
@@ -71,7 +74,7 @@
 <section>
   <div class="wrap">
     <h2>Timeline</h2>
-    <ol class="rows">
+    <ol class="rows timeline">
       <li><h3>Night 1</h3><p>All six microphones record <span class="pub"><span class="bar" aria-hidden="true">the same voice, speaking too low to follow</span><span class="sr">[redacted]</span></span><span class="int reveal"> the same voice, speaking too low to follow</span>.</p></li>
       <li><h3>Night 4</h3><p>Microphone 3 is switched off. It <span class="pub"><span class="bar" aria-hidden="true">keeps recording</span><span class="sr">[redacted]</span></span><span class="int reveal"> keeps recording</span>.</p></li>
       <li><h3>Night 9</h3><p>The voice <span class="pub"><span class="bar" aria-hidden="true">reads out the four names of the survey crew, then a fifth</span><span class="sr">[redacted]</span></span><span class="int reveal"> reads out the four names of the survey crew, then a fifth</span>.</p></li>
@@ -91,11 +94,18 @@
       <ul class="plain"><li><a href="case-lakebed-compass.html">Item 88-014, found in a dry lakebed</a></li><li><a href="case-cold-ferry.html">The Cold Ferry object</a></li></ul>
     </div>
     <p class="formline">DOA Form 20, Survey. Case DOA-62-011. <span class="pub">Public copy. Pages 2 through 9 withheld.</span><span class="int"> Complete copy. Return to the Survey and Mapping office when finished.</span></p>
+    <nav class="pager" aria-label="Other cases"><a class="previous" href="case-cold-ferry.html"><span>Previous case</span>The Cold Ferry object</a><a class="next" href="case-lantern-caves.html"><span>Next case</span>Lantern Caves depth measurements</a></nav>
   </div>
 </section>
 </main>
 <footer>
-  <div class="wrap">
+  <div class="wrap directory">
+    <nav aria-label="The Department"><h2>The Department</h2><a href="about.html">Mission</a><a href="about.html#authority">Authority and jurisdiction</a><a href="about.html#offices">Offices</a><a href="about.html#agencies">Other agencies</a></nav>
+    <nav aria-label="Public lands"><h2>Public lands</h2><a href="index.html#closures">Current closures</a><a href="map.html">Closures map</a></nav>
+    <nav aria-label="Records"><h2>Records</h2><a href="records.html">Reading Room</a><a href="case-staff-guidance.html">Guidance on public inquiries</a></nav>
+    <nav aria-label="Report"><h2>Report</h2><a href="index.html#reporting">What to do first</a><a href="report.html">Submit a report</a></nav>
+  </div>
+  <div class="wrap identity">
     <img src="assets/seal-small.webp" alt="" width="80" height="80" loading="lazy">
     <div>
       <p><strong>Department of Anomalous Affairs</strong></p>

@@ -7,7 +7,7 @@
   <meta name="description" content="What the Department of Anomalous Affairs does and how it is organized. A work of fiction.">
   <link rel="icon" href="assets/favicon.png">
   <link rel="stylesheet" href="style.css">
-  <script>try{if(localStorage.getItem("doa-view")==="cleared")document.documentElement.dataset.view="cleared"}catch{}</script>
+  <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("doa-view")==="cleared")document.documentElement.dataset.view="cleared"}catch{}</script>
   <script src="script.js" defer></script>
 </head>
 <body>
@@ -25,13 +25,16 @@
     <button class="view" type="button"><span class="orb" aria-hidden="true"></span><span class="pub">See the cleared view</span><span class="int"> Return to public view</span></button>
   </div>
 </header>
-<nav aria-label="Main">
+<nav class="mainnav" aria-label="Main">
   <div class="wrap">
+    <button class="menu" type="button" aria-expanded="false" aria-controls="menu-links">Menu</button>
+    <div id="menu-links">
     <a href="index.html">Home</a>
-    <a href="about.html" aria-current="page">About</a>
-    <a href="records.html">Records</a>
-    <a href="map.html">Map</a>
-    <a href="report.html">Report</a>
+    <a href="about.html" aria-current="page">About the Department</a>
+    <a href="records.html">Reading Room</a>
+    <a href="map.html">Closures Map</a>
+    <a href="report.html">Submit a Report</a>
+    </div>
   </div>
 </nav>
 <p class="clearance"><span class="wrap"><span class="pub">Public information</span><span class="int"> Cleared personnel only. Do not leave this page unattended.</span></span></p>
@@ -45,7 +48,7 @@
 <section>
   <div class="wrap two lead">
     <div>
-      <h2>Authority and jurisdiction</h2>
+      <h2 id="authority">Authority and jurisdiction</h2>
       <p>The Department of the Interior oversees national parks, wildlife refuges and vast stretches of remote territory. <span class="pub">The Department carries out its duties within this jurisdiction.</span><span class="int"> Most anomalies occur in sparsely populated areas, where a road closure by a ranger is rarely questioned.</span></p>
       <p><span class="pub">Department personnel work alongside land managers in every region of the country. Visitors may encounter them during routine operations.</span><span class="int"> This jurisdiction serves as institutional cover. A park closure requires no press conference, and a wildlife survey accounts for most helicopters.</span></p>
     </div>
@@ -58,7 +61,7 @@
 </section>
 <section>
   <div class="wrap">
-    <h2>Offices of the Department</h2>
+    <h2 id="offices">Offices of the Department</h2>
 <ul class="rows">
   <li>
     <div><h3>Field Operations</h3></div>
@@ -81,7 +84,7 @@
 </section>
 <section>
   <div class="wrap">
-    <h2>Relations with other agencies</h2>
+    <h2 id="agencies">Relations with other agencies</h2>
     <dl>
       <dt>S.H.I.E.L.D.</dt><dd><span class="pub">The Department has no record of a working relationship with this organization.</span><span class="int"> S.H.I.E.L.D. addressed threats to the world. The Department addresses what was already here. Prior notice was rarely given.</span></dd>
       <dt>S.W.O.R.D.</dt><dd><span class="pub">Inquiries concerning space should be directed to the appropriate agency.</span><span class="int"> Objects in the sky fall under S.W.O.R.D. authority. Upon landing on federal land, they become the property of the Department.</span></dd>
@@ -91,7 +94,13 @@
 </section>
 </main>
 <footer>
-  <div class="wrap">
+  <div class="wrap directory">
+    <nav aria-label="The Department"><h2>The Department</h2><a href="about.html">Mission</a><a href="about.html#authority">Authority and jurisdiction</a><a href="about.html#offices">Offices</a><a href="about.html#agencies">Other agencies</a></nav>
+    <nav aria-label="Public lands"><h2>Public lands</h2><a href="index.html#closures">Current closures</a><a href="map.html">Closures map</a></nav>
+    <nav aria-label="Records"><h2>Records</h2><a href="records.html">Reading Room</a><a href="case-staff-guidance.html">Guidance on public inquiries</a></nav>
+    <nav aria-label="Report"><h2>Report</h2><a href="index.html#reporting">What to do first</a><a href="report.html">Submit a report</a></nav>
+  </div>
+  <div class="wrap identity">
     <img src="assets/seal-small.webp" alt="" width="80" height="80" loading="lazy">
     <div>
       <p><strong>Department of Anomalous Affairs</strong></p>

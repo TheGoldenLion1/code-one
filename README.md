@@ -14,4 +14,4 @@ the truth (`class="int"`). The **See the cleared view** button switches between 
 - `style.css`: colors and layout
 - `script.js`: view switch, record search, report form
 - State outlines on the map come from U.S. Census data via us-atlas (ISC license)
-- `assets/`: seal and fonts (Public Sans and Merriweather, open licensed)
+- `assets/`: seal and fonts (Public Sans, Merriweather and Courier Prime, open licensed)

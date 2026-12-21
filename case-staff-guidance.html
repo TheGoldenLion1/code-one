@@ -7,7 +7,7 @@
   <meta name="description" content="Case file DOA-12-040: Guidance on public inquiries. A work of fiction.">
   <link rel="icon" href="assets/favicon.png">
   <link rel="stylesheet" href="style.css">
-  <script>try{if(localStorage.getItem("doa-view")==="cleared")document.documentElement.dataset.view="cleared"}catch{}</script>
+  <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("doa-view")==="cleared")document.documentElement.dataset.view="cleared"}catch{}</script>
   <script src="script.js" defer></script>
 </head>
 <body>
@@ -25,20 +25,23 @@
     <button class="view" type="button"><span class="orb" aria-hidden="true"></span><span class="pub">See the cleared view</span><span class="int"> Return to public view</span></button>
   </div>
 </header>
-<nav aria-label="Main">
+<nav class="mainnav" aria-label="Main">
   <div class="wrap">
+    <button class="menu" type="button" aria-expanded="false" aria-controls="menu-links">Menu</button>
+    <div id="menu-links">
     <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="records.html" aria-current="page">Records</a>
-    <a href="map.html">Map</a>
-    <a href="report.html">Report</a>
+    <a href="about.html">About the Department</a>
+    <a href="records.html" aria-current="page">Reading Room</a>
+    <a href="map.html">Closures Map</a>
+    <a href="report.html">Submit a Report</a>
+    </div>
   </div>
 </nav>
 <p class="clearance"><span class="wrap"><span class="pub">Public information</span><span class="int"> Cleared personnel only. Do not leave this page unattended.</span></span></p>
 <main id="main">
 <section class="pagehead casehead">
   <div class="wrap">
-    <a href="records.html">Back to the reading room</a>
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="records.html">Reading Room</a></li><li aria-current="page">DOA-12-040</li></ol></nav>
     <h1>Guidance on public inquiries</h1>
     <p><span class="pub">This guidance sets out how personnel should respond to inquiries from visitors and the press.</span><span class="int"> Since the events in New York, the public will accept nearly any explanation. Personnel must ensure that the public prefers not to ask for one.</span></p>
     <p class="stamp"><span class="pub">Approved for public release</span><span class="int"> Cleared personnel only</span></p>
@@ -71,7 +74,7 @@
 <section>
   <div class="wrap">
     <h2>Timeline</h2>
-    <ol class="rows">
+    <ol class="rows timeline">
       <li><h3>May 2012</h3><p>Calls to the Department triple after the events in New York.</p></li>
       <li><h3>May 21</h3><p>Five explanations tested on callers. <span class="pub"><span class="bar" aria-hidden="true">One caller asks to speak to the bison.</span><span class="sr">[redacted]</span></span><span class="int reveal"> One caller asks to speak to the bison.</span></p></li>
       <li><h3>June 4</h3><p>Guidance issued. <span class="pub"><span class="bar" aria-hidden="true">Swamp gas retired after 61 years of service.</span><span class="sr">[redacted]</span></span><span class="int reveal"> Swamp gas retired after 61 years of service.</span></p></li>
@@ -90,11 +93,18 @@
       <ul class="plain"><li><a href="case-saint-orrin.html">Saint Orrin missing tour group</a></li><li><a href="case-cold-ferry.html">The Cold Ferry object</a></li></ul>
     </div>
     <p class="formline">DOA Form 4, Guidance. Case DOA-12-040. <span class="pub">Public copy. Pages 2 through 9 withheld.</span><span class="int"> Complete copy. Return to the Public Information office when finished.</span></p>
+    <nav class="pager" aria-label="Other cases"><a class="previous" href="case-saint-orrin.html"><span>Previous case</span>Saint Orrin missing tour group</a></nav>
   </div>
 </section>
 </main>
 <footer>
-  <div class="wrap">
+  <div class="wrap directory">
+    <nav aria-label="The Department"><h2>The Department</h2><a href="about.html">Mission</a><a href="about.html#authority">Authority and jurisdiction</a><a href="about.html#offices">Offices</a><a href="about.html#agencies">Other agencies</a></nav>
+    <nav aria-label="Public lands"><h2>Public lands</h2><a href="index.html#closures">Current closures</a><a href="map.html">Closures map</a></nav>
+    <nav aria-label="Records"><h2>Records</h2><a href="records.html">Reading Room</a><a href="case-staff-guidance.html">Guidance on public inquiries</a></nav>
+    <nav aria-label="Report"><h2>Report</h2><a href="index.html#reporting">What to do first</a><a href="report.html">Submit a report</a></nav>
+  </div>
+  <div class="wrap identity">
     <img src="assets/seal-small.webp" alt="" width="80" height="80" loading="lazy">
     <div>
       <p><strong>Department of Anomalous Affairs</strong></p>

@@ -136,3 +136,12 @@ document.querySelectorAll("[data-site]").forEach(el => {
 });
 viewButton.addEventListener("click", () => selectMapSite(mapChoice));
 selectMapSite(mapChoice);
+
+// Small-screen menu. Without JavaScript the links are always shown (the "js" class is set in <head>).
+const menuButton = document.querySelector(".menu");
+const setMenu = open => menuButton.setAttribute("aria-expanded", String(open));
+menuButton.addEventListener("click", () => setMenu(menuButton.getAttribute("aria-expanded") !== "true"));
+document.querySelector("#menu-links").addEventListener("click", () => setMenu(false));
+document.querySelector(".mainnav").addEventListener("keydown", event => {
+  if (event.key === "Escape") { setMenu(false); menuButton.focus(); }
+});
