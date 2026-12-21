@@ -11,6 +11,7 @@ the truth (`class="int"`). The **See the cleared view** button switches between 
 
 - `index.html`, `about.html`, `records.html`, `map.html`, `report.html`: the pages
 - `case-*.html`: one full case file per record
+- `office-*.html`: one page per office
 - `style.css`: colors and layout
 - `script.js`: view switch, record search, report form
 - State outlines on the map come from U.S. Census data via us-atlas (ISC license)
