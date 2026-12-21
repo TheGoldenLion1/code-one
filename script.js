@@ -117,7 +117,7 @@ function selectMapSite(id) {
   if (mapSites[id].clearedOnly && root.dataset.view !== "cleared") id = "harrow";
   mapChoice = id;
   const site = mapSites[id];
-  const both = ([pub, int]) => `<span class="pub">${pub}</span><span class="int">${int}</span>`;
+  const both = ([pub, int]) => `<span class="pub">${pub}</span><span class="int"> ${int}</span>`;
   document.querySelectorAll("[data-site]").forEach(el =>
     el.setAttribute("aria-pressed", String(el.dataset.site === id)));
   title.textContent = site.title;
