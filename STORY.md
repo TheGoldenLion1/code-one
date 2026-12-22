@@ -9,6 +9,8 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
   refuges and remote land are its cover. It works alongside S.H.I.E.L.D., S.W.O.R.D.
   and Damage Control and does not replace them.
 - Motto: *In tenebris laboramus ut lucem protegamus*, "We work in the dark to protect the light."
+- In one line: it recovers what can be moved, guards what cannot, and conceals both.
+- It manages places and objects. It does not fight villains, and it should never become a second S.H.I.E.L.D.
 - Every page tells two stories: the dull public one and the true cleared one. New work
   should build on that contrast.
 
@@ -50,7 +52,10 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - Directors: Constance Amory (Department), Ray Dufresne (Field Operations), Harold Pruitt
   (Recovery and Collections), Walter Bexley, acting (Survey and Mapping; the post is held
   for Edith), June Whitlock (Public Information).
-- 235 employees. Founded 1947.
+- Founded 1947 with nine employees. Now 235 employees, "plus one" in the cleared view. The extra
+  one is Edith, still counted in Survey and Mapping (26, plus one).
+- The public sees four sites. The cleared view has five, because the compass site in Nevada is
+  left out of the public count on purpose.
 
 ## Unanswered on purpose
 
