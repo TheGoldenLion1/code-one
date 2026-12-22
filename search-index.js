@@ -55,6 +55,33 @@ const searchIndex = [
   "intFacts": ""
  },
  {
+  "url": "privacy.html",
+  "title": "Privacy",
+  "kind": "Page",
+  "pub": "The Department respects the privacy of everyone who visits this site. This is a fan fiction project, not a government website. The statements on this page about how the site handles information are true. Information collected: This site does not ask for or collect personal information. It has no accounts, advertising or visitor tracking, and it does not set cookies. Report form and search: The report form is part of the fiction. What you select is not sent or saved. Searches are carried out on your own device and are not sent anywhere. Information stored on your device: Your browser remembers whether you last used the public view or the cleared view. This setting stays on your device, and clearing your browser data removes it. Hosting: The site is hosted by GitHub, which may record technical information such as IP addresses when pages are requested. GitHub’s own privacy statement applies to that information. Questions about privacy: Common questions are answered on the About page.",
+  "int": "The Department respects the privacy of everyone who visits this site. It makes other arrangements for everyone who visits its other sites. This is a fan fiction project, not a government website. The statements on this page about how the site handles information are true. Information collected: This site does not ask for or collect personal information. It has no accounts, advertising or visitor tracking, and it does not set cookies. Report form and search: The report form is part of the fiction. What you select is not sent or saved. Searches are carried out on your own device and are not sent anywhere. Information stored on your device: Your browser remembers whether you last used the public view or the cleared view. This setting stays on your device, and clearing your browser data removes it. Hosting: The site is hosted by GitHub, which may record technical information such as IP addresses when pages are requested. GitHub’s own privacy statement applies to that information. Personnel guidance: If a visitor asks what the Department knows about them, the answer is “nothing”. For this site, that is correct.",
+  "pubFacts": "",
+  "intFacts": ""
+ },
+ {
+  "url": "accessibility.html",
+  "title": "Accessibility",
+  "kind": "Page",
+  "pub": "The Department aims to make this site usable by everyone. This is a fan fiction project, not a government website. The statements on this page about how the site works are true. Features: Every page can be used with a keyboard alone. Map locations have text labels, and each one is also listed as a button. Redacted passages are announced as “redacted” by screen readers. Pages can be enlarged and fit small screens. Animation is turned off for visitors whose devices request reduced motion. Known limits: The site has not been formally tested against an accessibility standard. Some features, including search and the cleared view, require JavaScript. Report a problem: If part of the site is difficult to use, you can describe the problem on the project’s GitHub page. Comments there are public. Access to Department areas: Closed areas are closed to all visitors. No exceptions are made.",
+  "int": "The Department aims to make this site usable by everyone, including personnel who are no longer able to describe what they see. This is a fan fiction project, not a government website. The statements on this page about how the site works are true. Features: Every page can be used with a keyboard alone. Map locations have text labels, and each one is also listed as a button. Redacted passages are announced as “redacted” by screen readers. Pages can be enlarged and fit small screens. Animation is turned off for visitors whose devices request reduced motion. Known limits: The site has not been formally tested against an accessibility standard. Some features, including search and the cleared view, require JavaScript. Report a problem: If part of the site is difficult to use, you can describe the problem on the project’s GitHub page. Comments there are public. Access to Department sites: The lower level of Lantern Caves has no accessible route. It has no reliable route of any kind.",
+  "pubFacts": "",
+  "intFacts": ""
+ },
+ {
+  "url": "records-requests.html",
+  "title": "Records Requests",
+  "kind": "Page",
+  "pub": "The Department is committed to openness and makes records available whenever circumstances allow. This is a fan fiction project, and no requests are accepted here. To request real U.S. government records, visit FOIA.gov. Before making a request: Many records are already available in the Reading Room. Visitors are encouraged to look there first. How requests are reviewed: The request is assigned a number. The responsible office searches for matching records. Public Information reviews the records before release. Reasons a request may be denied: The record does not exist. The record is under review. Release would affect visitor safety. Requests in 2026: The Department received 164 requests in 2026 and responded to all of them.",
+  "int": "The Department is committed to the appearance of openness. Circumstances have allowed it six times. This is a fan fiction project, and no requests are accepted here. To request real U.S. government records, visit FOIA.gov. Before making a request: Many records are already available in the Reading Room. Direct requesters there first. Most do not come back. How requests are reviewed: The request is assigned a number. The requester is assigned a different one. The responsible office confirms that the requester should not have known to ask. Public Information removes anything that answers the question. Reasons a request may be denied: The record exists. The record has been under review since 1951. The record becomes longer each time it is read. Requests in 2026: The Department received 164 requests in 2026 and denied 163. The remaining request was for a file on Edith Sorrel. It was submitted in her handwriting and has been referred to the Director.",
+  "pubFacts": "",
+  "intFacts": ""
+ },
+ {
   "url": "case-cold-ferry.html",
   "title": "The Cold Ferry object",
   "kind": "Case file DOA-51-003",

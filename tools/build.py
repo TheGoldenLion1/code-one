@@ -3,7 +3,9 @@
 v(public, cleared) writes a piece of text that differs between the two views.
 r(text) blacks the text out in the public view.
 """
-import os
+import os,sys
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import policies as PO
 import re
 OUT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+"/"
 NAV=[("index.html","Home"),("about.html","About the Department"),("records.html","Reading Room"),("map.html","Closures Map"),("notices.html","Notices"),("report.html","Submit a Report")]
@@ -61,7 +63,7 @@ def page(f,title,desc,body):
 </nav>
 <p class="clearance"><span class="wrap">{v("Public information","Cleared personnel only. Do not leave this page unattended.")}</span></p>
 <main id="main">
-{body.strip()}
+{body.strip()}{PO.reviewed(f,v)}
 </main>
 <footer>
   <div class="wrap directory">
@@ -76,6 +78,7 @@ def page(f,title,desc,body):
       <p><strong>Department of Anomalous Affairs</strong></p>
       <p>{v("Managing public lands in the national interest.","Personnel viewing this line are considered on duty.")}</p>
       <p>This is a work of fan fiction. It is not affiliated with or endorsed by the U.S. Department of the Interior, any government agency, Marvel or Disney.</p>
+      <nav class="policies" aria-label="Policies"><a href="privacy.html">Privacy</a><a href="accessibility.html">Accessibility</a><a href="records-requests.html">Records Requests</a></nav>
     </div>
   </div>
 </footer>
@@ -341,6 +344,8 @@ page("404.html","Page not found | Department of Anomalous Affairs","Page not fou
   </div>
 </section>''')
 page("notices.html","Notices | Department of Anomalous Affairs","Public notices from the Department of Anomalous Affairs.",N.page(v))
+for p in PO.policies(v):
+    page(p["file"]+".html",p["title"]+" | Department of Anomalous Affairs",p["title"]+" information for this site.",PO.body(p,v))
 import mappage
 page("map.html","Closures map | Department of Anomalous Affairs","Map of closures and advisories.",mappage.body(v))
 for c in CS:

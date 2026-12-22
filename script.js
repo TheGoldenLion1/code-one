@@ -188,6 +188,11 @@ function runSearch(query) {
     list.append(item);
   }
 }
+// The query goes after a # so that it stays in the browser and is never sent to the server.
+document.querySelector(".sitesearch").addEventListener("submit", event => {
+  event.preventDefault();
+  location.href = "search.html#q=" + encodeURIComponent(siteInput.value);
+});
 // A short passage around the first match, with matches marked.
 function excerpt(text, terms) {
   const lower = text.toLowerCase();
@@ -210,9 +215,14 @@ function excerpt(text, terms) {
   return p;
 }
 if (document.querySelector("#search-results")) {
-  const query = new URLSearchParams(location.search).get("q") || "";
-  if (query) siteInput.value = query;
-  runSearch(query);
+  const readQuery = () => {
+    const query = new URLSearchParams(location.hash.slice(1)).get("q") ||
+      new URLSearchParams(location.search).get("q") || "";
+    if (query) siteInput.value = query;
+    runSearch(query);
+  };
+  readQuery();
+  addEventListener("hashchange", readQuery);
   viewButton.addEventListener("click", () =>
     runSearch(document.querySelector("#search-results").dataset.query || ""));
 }

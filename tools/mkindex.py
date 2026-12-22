@@ -20,11 +20,11 @@ class X(HTMLParser):
         if not any(s.st): s.out.append(d)
 def text(h,skip):
     x=X(skip); x.feed(h); return re.sub(r"\s+"," ","".join(x.out)).strip()
-X0={"marking","facts","formline","nudge"}
+X0={"reviewed","marking","facts","formline","nudge"}
 def facts(m,skip): return " ".join(text(x,skip) for x in re.findall(r'<dl class="facts">.*?</dl>|<p class="formline">.*?</p>',m,re.S))
 def build():
     idx=[]
-    for f in ["index","about","records","map","notices","report"]+sorted(os.path.basename(p)[:-5] for p in glob.glob(R+"case-*.html")+glob.glob(R+"office-*.html")):
+    for f in ["index","about","records","map","notices","report","privacy","accessibility","records-requests"]+sorted(os.path.basename(p)[:-5] for p in glob.glob(R+"case-*.html")+glob.glob(R+"office-*.html")):
         h=open(R+f+".html").read(); m=re.search(r'<main id="main">(.*?)</main>',h,re.S)[1]
         title=re.search("<title>(.*?)</title>",h)[1].split(" | ")[0]
         if f=="index": title="Home"

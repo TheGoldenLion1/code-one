@@ -221,3 +221,12 @@ mark{background:#f6e3b8;color:#17212b;padding:0 .1em}
 .rows .noticedate{margin:0}
 .notices h2{font-size:1.2rem}
 .notices li{scroll-margin-top:1rem}
+
+/* Policies and review line */
+.policies{display:flex;flex-wrap:wrap;gap:0 1.5rem;margin-top:.5rem}
+.policies a{color:#d9e0e8;padding:.6rem 0}
+.policies a:hover{color:#fff}
+.policy h2{margin-top:2rem}
+.policy .panel{margin-top:0;padding:1rem 1.25rem}
+.reviewed{padding-bottom:1.5rem}
+.reviewed p{margin:0;padding-top:1rem;border-top:1px solid var(--line);max-width:none;font-size:.92rem;color:var(--muted)}
