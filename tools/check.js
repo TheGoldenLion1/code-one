@@ -15,7 +15,7 @@ const problems = [];
     }
   }
   const browser = await chromium.launch();
-  await Promise.all([320, 390, 1200].flatMap(width => ["public", "cleared"].map(async view => {
+  await Promise.all([320, 390, 840, 1200].flatMap(width => ["public", "cleared"].map(async view => {
     const context = await browser.newContext({ viewport: { width, height: 800 } });
     await context.addInitScript(v => localStorage.setItem("doa-view", v), view);
     const page = await context.newPage();

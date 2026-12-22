@@ -6,7 +6,7 @@ r(text) blacks the text out in the public view.
 import os
 import re
 OUT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+"/"
-NAV=[("index.html","Home"),("about.html","About the Department"),("records.html","Reading Room"),("map.html","Closures Map"),("report.html","Submit a Report")]
+NAV=[("index.html","Home"),("about.html","About the Department"),("records.html","Reading Room"),("map.html","Closures Map"),("notices.html","Notices"),("report.html","Submit a Report")]
 def v(p,i): return f'<span class="pub">{p}</span><span class="int"> {i}</span>'
 def r(t): return f'<span class="pub"><span class="bar" aria-hidden="true">{t}</span><span class="sr">[redacted]</span></span><span class="int reveal"> {t}</span>'
 SITE="https://thegoldenlion1.github.io/department-of-anomalous-affairs/"
@@ -66,7 +66,7 @@ def page(f,title,desc,body):
 <footer>
   <div class="wrap directory">
     <nav aria-label="The Department"><h2>The Department</h2><a href="about.html#mission">Mission</a><a href="about.html#history">History</a><a href="about.html#authority">Authority and jurisdiction</a><a href="about.html#offices">Offices</a><a href="about.html#agencies">Other agencies</a><a href="about.html#questions">Questions</a></nav>
-    <nav aria-label="Public lands"><h2>Public lands</h2><a href="index.html#closures">Current closures</a><a href="map.html">Closures map</a></nav>
+    <nav aria-label="Public lands"><h2>Public lands</h2><a href="index.html#closures">Current closures</a><a href="map.html">Closures map</a><a href="notices.html">Notices</a></nav>
     <nav aria-label="Records"><h2>Records</h2><a href="records.html">Reading Room</a><a href="case-staff-guidance.html">Guidance on public inquiries</a></nav>
     <nav aria-label="Report"><h2>Report</h2><a href="index.html#reporting">What to do first</a><a href="report.html">Submit a report</a></nav>
   </div>
@@ -82,7 +82,7 @@ def page(f,title,desc,body):
 </body>
 </html>
 ''')
-import sys,os;sys.path.insert(0,os.path.dirname(__file__));import cases as C
+import sys,os;sys.path.insert(0,os.path.dirname(__file__));import cases as C,notices as N
 CS=C.cases(v,r)
 def rows(items): return '<ul class="rows">\n'+"\n".join(f'  <li>\n    <div>{a}</div>\n    <div>{b}</div>\n  </li>' for a,b in items)+'\n</ul>'
 
@@ -114,7 +114,7 @@ page("index.html","Department of Anomalous Affairs","Closures and public informa
     <p><a href="map.html">See these on a map</a></p>
   </div>
 </section>
-<section>
+{N.latest(v)}<section>
   <div class="wrap">
     <h2>About the Department</h2>
     <p>{v("Since 1947, the Department has worked within the U.S. Department of the Interior to keep public lands safe, accessible and well documented. Its 235 employees serve in four offices and support land managers in every region of the country.","Since 1947, the Department has operated within the U.S. Department of the Interior without public notice. Its 235 employees serve in four offices. Most of their neighbors believe they inspect culverts.")}</p>
@@ -340,6 +340,7 @@ page("404.html","Page not found | Department of Anomalous Affairs","Page not fou
     <p><a class="button" href="index.html">Return to the home page</a></p>
   </div>
 </section>''')
+page("notices.html","Notices | Department of Anomalous Affairs","Public notices from the Department of Anomalous Affairs.",N.page(v))
 import mappage
 page("map.html","Closures map | Department of Anomalous Affairs","Map of closures and advisories.",mappage.body(v))
 for c in CS:

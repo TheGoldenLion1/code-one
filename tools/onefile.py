@@ -5,7 +5,7 @@ Run after build.py: python3 tools/onefile.py (needs Pillow)
 import re,base64,io,os,glob
 from PIL import Image
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+"/"; rd=lambda f:open(R+f).read()
-h=rd("index.html"); pages=["index","about","records","map","report","search"]+sorted(os.path.basename(f)[:-5] for f in glob.glob(R+"case-*.html")+glob.glob(R+"office-*.html"))
+h=rd("index.html"); pages=["index","about","records","map","notices","report","search"]+sorted(os.path.basename(f)[:-5] for f in glob.glob(R+"case-*.html")+glob.glob(R+"office-*.html"))
 body="".join(f'<div data-page="{p}"{"" if p=="index" else " hidden"}>'+re.search(r'<main id="main">(.*?)</main>',rd(p+".html"),re.S)[1]+'</div>' for p in pages)
 h=re.sub(r'(<main id="main">).*?(</main>)',lambda m:m[1]+body+m[2],h,flags=re.S)
 router='''

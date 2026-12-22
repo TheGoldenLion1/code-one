@@ -15,6 +15,7 @@ from the `main` branch. No installs are needed.
 - `tools/build.py`: home, about, records, report, search and 404 pages, plus the shared header and footer
 - `tools/cases.py`: the case files
 - `tools/offices.py`: the office pages
+- `tools/notices.py`: public notices. Add new ones at the top of the list
 - `tools/mappage.py`: the map page. The text for each map location is in `script.js`
 - `tools/mkindex.py`: rebuilds the search index (`build.py` runs it)
 - `tools/onefile.py`: optional, bundles the site into a single file (needs Pillow)

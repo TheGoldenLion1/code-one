@@ -140,11 +140,11 @@ dict(slug="staff-guidance",rid="r-12",title="Guidance on public inquiries",no="D
  rel=["saint-orrin","cold-ferry"]),
 ]
 PAPER={ # form, office, revised (public copy), revised (cleared copy)
-"cold-ferry":("DOA Form 12, Incident","Field Operations","September 2, 1951","November 4, 1974"),
-"harrow-basin":("DOA Form 20, Survey","Survey and Mapping","October 1, 1962","March 10, 2026"),
-"lantern-caves":("DOA Form 20, Survey","Survey and Mapping","May 20, 1974","January 12, 2026"),
+"cold-ferry":("DOA Form 12, Incident","Field Operations","September 2, 1951","August 14, 2026"),
+"harrow-basin":("DOA Form 20, Survey","Survey and Mapping","October 1, 1962","December 18, 2026"),
+"lantern-caves":("DOA Form 20, Survey","Survey and Mapping","May 20, 1974","June 5, 2026"),
 "lakebed-compass":("DOA Form 31, Recovery","Recovery and Collections","August 1, 1988","October 12, 2003"),
-"saint-orrin":("DOA Form 12, Incident","Field Operations","October 13, 2003","October 11, 2025"),
+"saint-orrin":("DOA Form 12, Incident","Field Operations","October 13, 2003","October 14, 2026"),
 "staff-guidance":("DOA Form 4, Guidance","Public Information","June 4, 2012","June 4, 2012"),
 }
 def render(c,v,all_):

@@ -215,3 +215,9 @@ mark{background:#f6e3b8;color:#17212b;padding:0 .1em}
 .nudge{grid-column:1/-1;margin:0}
 .clearlink{font:inherit;font-weight:600;color:var(--link);background:none;border:0;padding:.6rem 0;min-height:44px;text-align:left;text-decoration:underline;text-underline-offset:.18em;cursor:pointer}
 .clearlink:hover{text-decoration-thickness:2px}
+
+/* Notices */
+.noticedate{font-weight:700}
+.rows .noticedate{margin:0}
+.notices h2{font-size:1.2rem}
+.notices li{scroll-margin-top:1rem}
