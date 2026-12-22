@@ -91,7 +91,7 @@ def director(v):
       bio=bio_section("About the Director",bio),
       more=table("Priorities for 2027",priorities)+table("Directors since 1947",past),
       say2=v("If you visited public land this year and noticed nothing unusual, we have done our job.","Do not submit it again. If it arrives again without being submitted, bring it to me unopened."),
-      records='<li><a href="records.html">Reading Room</a></li><li><a href="notices.html">Notices</a></li><li><a href="records-requests.html">Records Requests</a></li>')
+      records='<li><a href="records.html">Reading Room</a></li><li><a href="handbook.html">Employee handbook</a></li><li><a href="notices.html">Notices</a></li><li><a href="records-requests.html">Records Requests</a></li>')
 def data(v): return [
 dict(slug="director",name="Office of the Director",est="1947",head="Constance Amory",title="Director of the Department",since=v("Appointed 2014","Appointed 2014. Fourth director. The second is not discussed."),staff=v("12 employees","12 employees, 3 of whom have met"),
  intro=v("The Office of the Director sets policy for the Department and coordinates the work of its four offices.","The Office of the Director decides what is secured, what is moved and what is never mentioned again."),

@@ -83,9 +83,16 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
   from the 1952 storage room, and something behind it knocks.
 - 2014: the leaked S.H.I.E.L.D. files call the Department not worth infiltrating.
 - 2018: the Department had 231 employees. 116 vanish and 116 remain, so Edith was counted among those who
-  stayed. Bexley vanishes; Amory stays; the other directors are not stated. Edith's line stays tight.
+  stayed. Bexley vanishes; Amory and Pruitt stay; the others are not stated. Edith's line stays tight.
 - 2023: all 116 return. Survey and Mapping's reports were filed in pencil for all five years.
 - 2023: S.W.O.R.D. asks for advice about Westview and does not take it.
+
+## Employee handbook
+
+- It covers ordinary office life. Some rules are identical in both views. No rule is ever explained;
+  the year it was added is the clue. After the founding year, 1974 has the most rules.
+- Section 8 was written under the second director. The page is blank and still in force.
+- Leave rule 7.2 was written for Edith and used for 116 more people in 2018.
 
 ## Unanswered on purpose
 

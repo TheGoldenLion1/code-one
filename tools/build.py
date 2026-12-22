@@ -19,7 +19,7 @@ def heading(body):
         lambda m:f'<section class="pagehead{m[1] or ""} officehead">\n  <div class="wrap">\n    <div>\n{m[2]}\n    </div>\n    <img src="assets/seal.webp" alt="" width="840" height="840">\n  </div>\n</section>',body,flags=re.S)
 def page(f,title,desc,body):
     body=heading(body)
-    nav="\n    ".join(f'<a href="{h}"{" aria-current=\"page\"" if h==f or (h=="records.html" and f.startswith(("case-","annual-","interagency"))) or (h=="about.html" and f.startswith("office-")) else ""}>{n}</a>' for h,n in NAV)
+    nav="\n    ".join(f'<a href="{h}"{" aria-current=\"page\"" if h==f or (h=="records.html" and f.startswith(("case-","annual-","interagency","handbook"))) or (h=="about.html" and f.startswith("office-")) else ""}>{n}</a>' for h,n in NAV)
     open(OUT+f,"w").write(f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -74,7 +74,7 @@ def page(f,title,desc,body):
   <div class="wrap directory">
     <nav aria-label="The Department"><h2>The Department</h2><a href="about.html#mission">Mission</a><a href="about.html#name">Name and purpose</a><a href="about.html#history">History</a><a href="about.html#authority">Authority and jurisdiction</a><a href="about.html#offices">Offices</a><a href="about.html#agencies">Other agencies</a><a href="about.html#questions">Questions</a></nav>
     <nav aria-label="Public lands"><h2>Public lands</h2><a href="index.html#closures">Current closures</a><a href="map.html">Closures map</a><a href="notices.html">Notices</a></nav>
-    <nav aria-label="Records"><h2>Records</h2><a href="records.html">Reading Room</a><a href="annual-report.html">2026 annual report</a><a href="interagency.html">Interagency letters</a><a href="case-staff-guidance.html">Guidance on public inquiries</a></nav>
+    <nav aria-label="Records"><h2>Records</h2><a href="records.html">Reading Room</a><a href="annual-report.html">2026 annual report</a><a href="interagency.html">Interagency letters</a><a href="handbook.html">Employee handbook</a><a href="case-staff-guidance.html">Guidance on public inquiries</a></nav>
     <nav aria-label="Report"><h2>Report</h2><a href="index.html#reporting">What to do first</a><a href="report.html">Submit a report</a></nav>
   </div>
   <div class="wrap identity">
@@ -324,6 +324,9 @@ page("records.html","Reading Room | Department of Anomalous Affairs","Released r
     <h2>Interagency letters</h2>
     <p>{v("Letters and memos on matters shared with other agencies, including permits, cleanup and road closures.","Letters and memos to and from S.H.I.E.L.D., S.W.O.R.D. and Damage Control. Most of them did not take our advice.")}</p>
     <p><a href="interagency.html">Read the interagency letters</a></p>
+    <h2>Employee handbook</h2>
+    <p>{v("The rules that apply to all Department personnel, with the year each was added.","The rules that apply to all Department personnel. Compare the years with the case files.")}</p>
+    <p><a href="handbook.html">Read the employee handbook</a></p>
   </div>
 </section>
 <section>
@@ -442,6 +445,8 @@ page("404.html","Page not found | Department of Anomalous Affairs","Page not fou
 page("notices.html","Notices | Department of Anomalous Affairs","Public notices from the Department of Anomalous Affairs.",N.page(v))
 for p in PO.policies(v):
     page(p["file"]+".html",p["title"]+" | Department of Anomalous Affairs",p["title"]+" information for this site.",PO.body(p,v))
+import handbook
+page("handbook.html","Employee handbook | Department of Anomalous Affairs","The employee handbook of the Department of Anomalous Affairs.",handbook.page(v))
 import interagency
 page("interagency.html","Interagency letters | Department of Anomalous Affairs","Letters between the Department of Anomalous Affairs and other agencies.",interagency.page(v,r))
 import annual
