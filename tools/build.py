@@ -205,8 +205,8 @@ page("about.html","About the Department | Department of Anomalous Affairs","What
       <div><dt>Parent agency</dt><dd>U.S. Department of the Interior</dd></div>
       <div><dt>Director</dt><dd><a href="office-director.html">Constance Amory</a></dd></div>
       <div><dt>Personnel</dt><dd>{v("235 employees","235 employees, plus one")}</dd></div>
-      <div><dt>Organization</dt><dd>Office of the Director and four offices</dd></div>
-      <div><dt>{v("Areas under advisory","Sites under control")}</dt><dd>{v("Four","Five")}</dd></div>
+      <div class="wide"><dt>{v("Areas under advisory","Sites under control")}</dt><dd>{v("Four","Five")}</dd></div>
+      <div class="wide"><dt>Organization</dt><dd><ul class="orglist">{"".join(f'<li><a href="office-{s}.html">{n}</a></li>' for s,n in [("director","Office of the Director"),("field-operations","Field Operations"),("recovery-and-collections","Recovery and Collections"),("survey-and-mapping","Survey and Mapping"),("public-information","Public Information")])}</ul></dd></div>
     </dl>
   </div>
 </section>

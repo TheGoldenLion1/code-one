@@ -230,3 +230,9 @@ mark{background:#f6e3b8;color:#17212b;padding:0 .1em}
 .policy .panel{margin-top:0;padding:1rem 1.25rem}
 .reviewed{padding-bottom:1.5rem}
 .reviewed p{margin:0;padding-top:1rem;border-top:1px solid var(--line);max-width:none;font-size:.92rem;color:var(--muted)}
+
+/* Office list in the About facts */
+.facts .wide{grid-column:1/-1}
+.orglist{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 2rem}
+.orglist li{margin:0;padding:.15rem 0}
+@media (max-width:640px){.orglist{flex-direction:column}}
