@@ -87,6 +87,14 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - 2023: all 116 return. Survey and Mapping's reports were filed in pencil for all five years.
 - 2023: S.W.O.R.D. asks for advice about Westview and does not take it.
 
+## Office details
+
+- Amory's Monday meeting is five people. She has six chairs set out.
+- Dufresne has asked to be at the Harrow Basin fence on March 9, 2027. Amory has not replied.
+- Edith's shifts on the duty roster come back marked as worked. The eleventh surveyor is paired with her.
+- Eight records have been released, but Public Information remembers approving six.
+- Three storage rooms have a lock on the inside that the Department did not install.
+
 ## Employee handbook
 
 - It covers ordinary office life. Some rules are identical in both views. No rule is ever explained;

@@ -1,3 +1,4 @@
+import officetext as OT
 def bio_section(title,paras):
     return f'''
       <h2>{title}</h2>
@@ -65,10 +66,6 @@ def extras(v):
     ("Nesting birds",v("Birds in the area should not be disturbed.","In use at Cold Ferry since 1951. No nests have been found there.")),
     ("Roosting bats",v("Bats are resting and should not be disturbed.","The current roosting season at Lantern Caves began in 1974.")),
     ("Weather balloon",v("A balloon used to measure conditions in the air.","Used 212 times as of 2012. Do not use twice in the same town on the same day.")),
-  ])+table(v("Services","Standing procedures"),[
-    ("Visitor questions",v("Answered promptly and clearly. See the <a href=\"about.html#questions\">frequently asked questions</a>.","Answered before concern becomes curiosity.")),
-    ("Press statements",v("Issued as soon as information has been confirmed.","Written before the incident where possible.")),
-    ("Records requests",v("Reviewed in the order received. See <a href=\"records-requests.html\">Records Requests</a>.","Reviewed in the order received, including those received before the record exists.")),
   ]),
   say2=v("If an answer seems short, it is because there is nothing more to say.","She has started asking what day it is as well.")),
 }
@@ -95,27 +92,22 @@ def director(v):
 def data(v): return [
 dict(slug="director",name="Office of the Director",est="1947",head="Constance Amory",title="Director of the Department",since=v("Appointed 2014","Appointed 2014. Fourth director. The second is not discussed."),staff=v("12 employees","12 employees, 3 of whom have met"),
  intro=v("The Office of the Director sets policy for the Department and coordinates the work of its four offices.","The Office of the Director decides what is secured, what is moved and what is never mentioned again."),
- duties=[("Sets Department policy and priorities.","Approves all containment orders."),("Coordinates activity among the four offices.","Ensures that no office knows everything the others know."),("Reports to the Secretary of the Interior.","Reports to the Secretary of the Interior in general terms.")],
  say=v("The Department serves the public best when its work goes unnoticed. I am proud of how rarely our personnel are mentioned.","To all office directors: the Lantern Caves survey is to remain closed. I have read the request. I have read who signed it. The answer is still no."),
  cases=[]),
 dict(slug="field-operations",name="Field Operations",est="1947",head="Ray Dufresne",title="Director, Field Operations",since=v("Appointed 2009","Appointed 2009. Named in the Harrow Basin recording, 1962."),staff=v("140 employees","140 employees, counted twice daily"),
  intro=v("Field Operations maintains safe conditions on Department-managed land and carries out temporary closures.","Field Operations is first to arrive at every incident and last to leave. It secures the perimeter and controls who remembers seeing it."),
- duties=[("Maintains fencing, signage and access roads.","Establishes perimeters. Fencing faces inward."),("Carries out temporary and seasonal closures.","Selects a closure reason from the approved list."),("Assists visitors who have become lost.","Confirms that the correct number of visitors has been found.")],
  say=v("Most of what we do is fences and signs. If you see one of ours, please take it seriously.","New personnel ask me what tape 6 sounds like. It sounds like someone reading a list. You will be fine unless you are on it."),
  cases=["cold-ferry","pell-harbor","section-40","saint-orrin"]),
 dict(slug="recovery-and-collections",name="Recovery and Collections",est="1952",head="Harold Pruitt",title="Director, Recovery and Collections",since=v("Appointed 1998","Appointed 1998. Has not taken leave. Does not say why."),staff=v("38 employees","38 employees. No two may hold the same key."),
  intro=v("Recovery and Collections preserves objects of historical interest found on federal land.","Recovery and Collections removes anomalous items from public land and keeps them away from the public, and from one another."),
- duties=[("Catalogs and preserves recovered objects.","Assigns each item a number. Items must not be given names."),("Maintains secure, climate-controlled storage.","Maintains separate storage for each item. Climate is not the concern."),("Processes claims for lost property.","Interviews anyone who claims an item. No claim has been genuine.")],
  say=v("Every object has a story. Our role is to keep that story safe for future generations.","Drawer 14 is checked at 8:17 each evening. Record the bearing. Do not record how it makes you feel. We have enough of those."),
  cases=["lakebed-compass"]),
 dict(slug="survey-and-mapping",name="Survey and Mapping",est="1947",head=v("Walter Bexley","Edith Sorrel"),title=v("Acting Director, Survey and Mapping","Director, Survey and Mapping"),since=v("Acting since 1991","On leave since May 10, 1974. The position is not to be filled."),staff=v("26 employees","26 employees, plus one"),
  intro=v("Survey and Mapping produces accurate and current maps of the nation’s public lands.","Survey and Mapping records places that do not stay the same size, and removes them from published maps."),
- duties=[("Conducts land surveys on federal property.","Conducts surveys only where measurement is known to be safe."),("Publishes maps for public use.","Publishes maps with the necessary omissions."),("Maintains historical survey records.","Maintains the duty roster. E. Sorrel is to remain on it.")],
  say=v("A good map tells you where you are. We are committed to maps you can rely on.","I have been acting director for thirty-five years. Edith’s desk is as she left it, except for the survey notes, which are updated from time to time. The handwriting is hers."),
  cases=["harrow-basin","lantern-caves"]),
 dict(slug="public-information",name="Public Information",est="1951",head="June Whitlock",title="Director, Public Information",since=v("Appointed 2003","Appointed 2003, eleven days before the Saint Orrin incident."),staff=v("19 employees","19 employees, all persuasive"),
  intro=v("Public Information responds to inquiries from visitors, the press and elected officials.","Public Information provides the public with explanations. It selects them for how quickly they end a conversation."),
- duties=[("Answers questions about closures and visitor safety.","Answers questions until there are no further questions."),("Reviews records for public release.","Reviews records and removes the interesting parts."),("Prepares statements for the press.","Maintains a supply of weather balloon statements, dated in advance.")],
  say=v("We welcome your questions and aim to answer every one as briefly as possible.","If a caller gives the name Edith, transfer the call to me at any hour. She asks what year it is. Tell her the truth."),
  cases=["staff-guidance"]),
 ]
@@ -147,14 +139,17 @@ def body(o,all_,cs,v,desc):
         <div><dt>Personnel</dt><dd>{o["staff"]}</dd></div>
       </dl>
     </div>
-    <div class="office-main">{x_["bio"]}
+    <div class="office-main">
+      {OT.about(o["slug"],v)}
       <div class="panel memo message">
         <h2>{v("Message from the Director","Internal memorandum")}</h2>
         <p>{o["say"]}</p><p>{x_["say2"]}</p>
         <p class="meta">{"Walter Bexley, Acting Director" if o["slug"]=="survey-and-mapping" else o["head"]+", Director"}</p>
       </div>
       <h2>{v("Responsibilities","Standing duties")}</h2>
-      <ul class="plain">{"".join(f"<li>{v(a,b)}</li>" for a,b in o["duties"])}</ul>{x_["more"]}
+      <ul class="rows">{OT.duties(o["slug"],v)}</ul>
+      {OT.teams(o["slug"],v,o["staff"])}{x_["bio"]}
+      <p>{v(*OT.TEXT[o["slug"]]["director"])}</p>{x_["more"]}
     </div>
     <div class="office-side">
       <div class="panel">

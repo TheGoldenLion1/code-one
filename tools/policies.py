@@ -63,10 +63,10 @@ REVIEWED={
 "case-lakebed-compass":("July 20, 2026","Recovery and Collections","Page last reviewed December 21, 2026, at 8:17 p.m., by H. Pruitt. Needle steady."),
 "case-saint-orrin":("October 14, 2026","Field Operations","Page last reviewed October 14, 2026, by fifteen people. Fourteen were expected."),
 "case-staff-guidance":("June 4, 2026","Public Information","Page last reviewed June 4, 2026, by J. Whitlock. Drainage remains approved."),
-"office-director":("December 21, 2026","Office of the Director","Page last reviewed December 21, 2026, by C. Amory. One file still outstanding."),
-"office-field-operations":("September 1, 2026","Field Operations","Page last reviewed September 1, 2026, by R. Dufresne. Personnel count correct."),
-"office-recovery-and-collections":("September 1, 2026","Recovery and Collections","Page last reviewed September 1, 2026, by H. Pruitt, in person, alone."),
-"office-survey-and-mapping":("September 1, 2026","Survey and Mapping","Page last reviewed September 1, 2026, by W. Bexley. Corrections were already made when the page was opened."),
+"office-director":("December 22, 2026","Office of the Director","Page last reviewed December 22, 2026, by C. Amory. One file still outstanding."),
+"office-field-operations":("December 22, 2026","Field Operations","Page last reviewed December 22, 2026, by R. Dufresne. Personnel count correct."),
+"office-recovery-and-collections":("December 22, 2026","Recovery and Collections","Page last reviewed December 22, 2026, by H. Pruitt, in person, alone."),
+"office-survey-and-mapping":("December 22, 2026","Survey and Mapping","Page last reviewed December 22, 2026, by W. Bexley. Corrections were already made when the page was opened."),
 "map":("December 22, 2026","Survey and Mapping","Page last reviewed December 22, 2026, by W. Bexley. One location has moved. The map has not."),
 }
 def reviewed(f,v):

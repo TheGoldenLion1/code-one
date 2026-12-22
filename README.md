@@ -17,6 +17,7 @@ from the `main` branch. No installs are needed.
 - `tools/build.py`: home, about, records, report, search and 404 pages, plus the shared header and footer
 - `tools/cases.py`: the case files
 - `tools/offices.py`: the office pages
+- `tools/officetext.py`: the longer office descriptions, duties and teams. Team sizes must add up
 - `tools/notices.py`: public notices. Add new ones at the top of the list
 - `tools/annual.py`: the 2026 annual report. Public totals must add up and cleared totals must not;
   the build stops if either is wrong
