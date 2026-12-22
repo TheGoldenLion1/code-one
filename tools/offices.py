@@ -1,19 +1,11 @@
 def bio_section(title,paras):
     return f'''
-<section>
-  <div class="wrap">
-    <h2>{title}</h2>
-    {"".join(f"<p>{p}</p>" for p in paras)}
-  </div>
-</section>'''
+      <h2>{title}</h2>
+      {"".join(f"<p>{p}</p>" for p in paras)}'''
 def table(title,rows):
     return f'''
-<section>
-  <div class="wrap">
-    <h2>{title}</h2>
-    <ul class="rows">{"".join(f"<li><h3>{a}</h3><p>{b}</p></li>" for a,b in rows)}</ul>
-  </div>
-</section>'''
+      <h2>{title}</h2>
+      <ul class="rows">{"".join(f"<li><h3>{a}</h3><p>{b}</p></li>" for a,b in rows)}</ul>'''
 def extras(v):
     """Extra sections for each office page: biography, tables and a second paragraph for the message."""
     return {
@@ -134,45 +126,45 @@ def body(o,all_,cs,v,desc):
     cases=x_.get("records",cases)
     others="".join(f'<li><a href="office-{x["slug"]}.html">{x["name"]}</a><br><span class="meta">{desc[x["name"]]}</span></li>' for x in all_ if x is not o)
     return f'''
-<section class="pagehead casehead">
+<section class="pagehead casehead officehead">
   <div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="about.html">About the Department</a></li><li aria-current="page">{o["name"]}</li></ol></nav>
-    <h1>{o["name"]}</h1>
-    <p>{o["intro"]}</p>
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="about.html">About the Department</a></li><li aria-current="page">{o["name"]}</li></ol></nav>
+      <h1>{o["name"]}</h1>
+      <p>{o["intro"]}</p>
+    </div>
+    <img src="assets/seal.webp" alt="" width="840" height="840">
   </div>
 </section>
 <section>
-  <div class="wrap">
-    <dl class="facts">
-      <div><dt>{o["title"]}</dt><dd>{o["head"]}</dd></div>
-      <div><dt>Term of office</dt><dd>{o["since"]}</dd></div>
-      <div><dt>Established</dt><dd>{o["est"]}</dd></div>
-      <div><dt>Personnel</dt><dd>{o["staff"]}</dd></div>
-    </dl>
-  </div>
-</section>{x_["bio"]}
-<section>
-  <div class="wrap two">
-    <div>
+  <div class="wrap office">
+    <div class="panel glance">
+      <h2>At a glance</h2>
+      <dl class="facts">
+        <div><dt>{o["title"]}</dt><dd>{o["head"]}</dd></div>
+        <div><dt>Term of office</dt><dd>{o["since"]}</dd></div>
+        <div><dt>Established</dt><dd>{o["est"]}</dd></div>
+        <div><dt>Personnel</dt><dd>{o["staff"]}</dd></div>
+      </dl>
+    </div>
+    <div class="office-main">{x_["bio"]}
+      <div class="panel memo message">
+        <h2>{v("Message from the Director","Internal memorandum")}</h2>
+        <p>{o["say"]}</p><p>{x_["say2"]}</p>
+        <p class="meta">{"Walter Bexley, Acting Director" if o["slug"]=="survey-and-mapping" else o["head"]+", Director"}</p>
+      </div>
       <h2>{v("Responsibilities","Standing duties")}</h2>
-      <ul class="plain">{"".join(f"<li>{v(a,b)}</li>" for a,b in o["duties"])}</ul>
+      <ul class="plain">{"".join(f"<li>{v(a,b)}</li>" for a,b in o["duties"])}</ul>{x_["more"]}
     </div>
-    <div class="panel memo">
-      <h2>{v("Message from the Director","Internal memorandum")}</h2>
-      <p>{o["say"]}</p><p>{x_["say2"]}</p>
-      <p class="meta">{"Walter Bexley, Acting Director" if o["slug"]=="survey-and-mapping" else o["head"]+", Director"}</p>
-    </div>
-  </div>
-</section>{x_["more"]}
-<section>
-  <div class="wrap two">
-    <div>
-      <h2>{"Records" if not o["cases"] else "Records held by this office"}</h2>
-      <ul class="plain">{cases}</ul>
-    </div>
-    <div>
-      <h2>Other offices</h2>
-      <ul class="plain">{others}</ul>
+    <div class="office-side">
+      <div class="panel">
+        <h2>{"Records" if not o["cases"] else "Records held by this office"}</h2>
+        <ul class="sidelist">{cases}</ul>
+      </div>
+      <div class="panel">
+        <h2>Other offices</h2>
+        <ul class="sidelist">{others}</ul>
+      </div>
     </div>
   </div>
 </section>'''
