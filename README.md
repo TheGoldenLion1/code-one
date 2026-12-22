@@ -24,7 +24,7 @@ from the `main` branch. No installs are needed.
 - `tools/mkindex.py`: rebuilds the search index (`build.py` runs it)
 - `tools/onefile.py`: optional, bundles the site into a single file (needs Pillow)
 - `tools/check.js`: checks every page for errors, broken links and layout problems (needs Playwright)
-- `style.css` and `script.js`: edit these directly
+- `style.css` and `script.js`: edit these directly, then run `build.py` so browsers load the new version
 
 Every page has two versions of its text: the public story (`class="pub"`) and
 the truth (`class="int"`). In the tools, `v("public", "cleared")` writes both.

@@ -3,7 +3,7 @@
 v(public, cleared) writes a piece of text that differs between the two views.
 r(text) blacks the text out in the public view.
 """
-import os,sys
+import os,sys,re,glob,hashlib
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import policies as PO
 import re
@@ -13,7 +13,12 @@ def v(p,i): return f'<span class="pub">{p}</span><span class="int"> {i}</span>'
 def r(t): return f'<span class="pub"><span class="bar" aria-hidden="true">{t}</span><span class="sr">[redacted]</span></span><span class="int reveal"> {t}</span>'
 SITE="https://thegoldenlion1.github.io/department-of-anomalous-affairs/"
 SKIP='<a class="skip" href="#main">Skip to main content</a>'
+def heading(body):
+    """Give plain page headings the dark band and seal used on the About and office pages."""
+    return re.sub(r'<section class="pagehead( casehead)?">\n  <div class="wrap">\n(.*?)\n  </div>\n</section>',
+        lambda m:f'<section class="pagehead{m[1] or ""} officehead">\n  <div class="wrap">\n    <div>\n{m[2]}\n    </div>\n    <img src="assets/seal.webp" alt="" width="840" height="840">\n  </div>\n</section>',body,flags=re.S)
 def page(f,title,desc,body):
+    body=heading(body)
     nav="\n    ".join(f'<a href="{h}"{" aria-current=\"page\"" if h==f or (h=="records.html" and f.startswith("case-")) or (h=="about.html" and f.startswith("office-")) else ""}>{n}</a>' for h,n in NAV)
     open(OUT+f,"w").write(f'''<!DOCTYPE html>
 <html lang="en">
@@ -348,3 +353,11 @@ for c in CS:
 
 import mkindex
 mkindex.build()
+
+# Give each design file a new address whenever it changes, so browsers never mix old and new versions.
+ver={n:hashlib.sha256(open(OUT+n,"rb").read()).hexdigest()[:8] for n in ("style.css","script.js","search-index.js")}
+for p in glob.glob(OUT+"*.html"):
+    if p.endswith("doa-website.html"): continue
+    t=open(p).read()
+    for n,x in ver.items(): t=t.replace(f'"{n}"',f'"{n}?v={x}"')
+    open(p,"w").write(t)

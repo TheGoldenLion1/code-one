@@ -27,6 +27,7 @@ document.addEventListener("click",e=>{
   const t=m[2]&&document.getElementById(m[2]);
   if(t){if(t.matches(".doc"))t.open=true;t.scrollIntoView()}
 });'''
+h=re.sub(r'(style\.css|script\.js|search-index\.js)\?v=\w+',r'\1',h)
 h=h.replace('<link rel="stylesheet" href="style.css">',"<style>"+rd("style.css")+"</style>")
 h=h.replace('  <script src="script.js" defer></script>\n','')
 h=h.replace("</body>","<script>"+rd("search-index.js")+rd("script.js")+router+"</script>\n</body>")

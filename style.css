@@ -279,3 +279,8 @@ mark{background:#f6e3b8;color:#17212b;padding:0 .1em}
   .aboutpage .motto-box{grid-column:2;grid-row:2}
   .aboutpage .toc{grid-column:2;grid-row:3;align-self:start;position:sticky;top:1rem}
 }
+
+/* Things that sit inside the dark page headings */
+.officehead .meta{color:#c3ced8}
+.officehead .marking{color:var(--text);border-color:var(--gold)}
+.officehead .button{background:var(--gold);color:var(--navy)}
