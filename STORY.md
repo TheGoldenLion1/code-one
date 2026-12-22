@@ -60,6 +60,8 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
   connected and has rung seven times (the seventh on December 21, 2026).
 - Section 40, Kansas: a telephone rings in an empty field whenever Whitlock's second phone does. In 1979
   a woman on the line asked how deep they were. Whitlock says it is the same woman, no older.
+  The recording ends in dripping water, and the soil ten feet down is cave limestone.
+- Edith's survey line is 300 feet long and all of it is below ground, but Lantern Caves is 230 feet deep.
 - Pell Harbor, Maine: the lighthouse came down in 1938 and its light still shines. It guides ships in safely.
 - The first two items recovered are stored 900 miles apart, each facing the other.
 - Founded 1947 with nine employees. Now 235 employees, "plus one" in the cleared view. The extra

@@ -185,6 +185,51 @@ PAPER={ # form, office, revised (public copy), revised (cleared copy)
 "saint-orrin":("DOA Form 12, Incident","Field Operations","October 13, 2003","October 14, 2026"),
 "staff-guidance":("DOA Form 4, Guidance","Public Information","June 4, 2012","June 4, 2012"),
 }
+# Evidence listed in each case file: (item, public description, cleared description)
+EXHIBITS={
+"cold-ferry":[
+ ("Field sketch by E. Sorrel","One page.","One page. A shadow was drawn under the object, then erased."),
+ ("Steel cable, first attempt","Returned to inventory.","Found coiled and tied in locked storage on August 14, 2026."),
+ ("Steel cable, second attempt","Returned to inventory.","Found the same way, in a different building. The knots match."),
+ ("Photographs, 12 prints","Withheld. Image quality is poor.","Eleven show the object from the ground. The twelfth shows the crew, from above."),
+],
+"harrow-basin":[
+ ("Tapes 1 through 5","Recordings of wind.","The same voice on every tape."),
+ ("Tape 6","Withheld. The recording is damaged.","The recording is not damaged. It must not be played in a closed room."),
+ ("Microphone 3","Returned to storage.","Disconnected on September 7, 1962. Still recording."),
+ ("Crew list","One page, four names.","Four names are typed. A fifth was added in pencil in 1988."),
+],
+"pell-harbor":[
+ ("Harbor chart, 1936","Shows the station before it closed.","Still accurate."),
+ ("Timing notes by E. Sorrel","Two pages.","One flash in every hundred is late. She wrote: like someone blinking."),
+ ("Plaster casts of footprints","Withheld. Not considered relevant.","The boots match those issued to the last keeper."),
+],
+"lantern-caves":[
+ ("Survey line, 300 feet","In use.","All 300 feet are below ground. The cave is 230 feet deep."),
+ ("Steel tape","Tested and found to be accurate.","Tested and found to be accurate. That is the difficulty."),
+ ("Sign-out sheet, May 10","One entry withheld for privacy.","E. Sorrel, 9:30 p.m. Expected return is written as: soon."),
+],
+"section-40":[
+ ("Recording, 52 seconds","Withheld. Sound quality is poor.","A short conversation, then dripping water."),
+ ("Utility map","Shows lines in the area.","Shows no lines in the area."),
+ ("Soil samples, one per foot","Ordinary field soil.","Nine are ordinary field soil. The tenth is limestone from a cave."),
+],
+"lakebed-compass":[
+ ("Brass compass","Held as lost property.","Drawer 14. Checked at 8:17 each evening."),
+ ("Sign-out tag, 1974","Withheld for privacy.","Made out to E. Sorrel. Reason given: one last reading."),
+ ("Drawer log","Routine inspection record.","The same bearing every night since October 11, 2003. One entry is not in the handwriting of any current employee."),
+],
+"saint-orrin":[
+ ("Tickets, 15","One ticket was counted twice.","Fourteen are from 2003. One is on paper last used in 1974."),
+ ("Group photograph","Withheld for privacy.","Taken that morning. It shows fifteen people. The photographer remembers fourteen."),
+ ("Ticket desk log","Contains a counting error.","Contains no errors."),
+],
+"staff-guidance":[
+ ("Caller survey results","500 responses.","501 responses from 500 callers."),
+ ("Summary on drainage","One page, sent to all offices.","One page, sent to all offices. Nobody has asked a question about it."),
+ ("Swamp gas statement, 1951","Retired.","Retired with honors. Framed."),
+],
+}
 def render(c,v,all_):
     form,office,rp,ri=PAPER[c["slug"]]
     n=all_.index(c); step=lambda k,l:f'<a class="{l.lower()}" href="case-{all_[k]["slug"]}.html"><span>{l} case</span>{all_[k]["title"]}</a>'
@@ -200,7 +245,9 @@ def render(c,v,all_):
   </div>
 </section>
 <section>
-  <div class="wrap">
+  <div class="wrap office">
+    <div class="panel glance">
+    <h2>Case details</h2>
     <dl class="facts">
       <div><dt>Case number</dt><dd>{c["no"]}</dd></div>
       <div><dt>Location</dt><dd>{c["place"]}</dd></div>
@@ -209,10 +256,9 @@ def render(c,v,all_):
       <div><dt>Responsible office</dt><dd><a href="office-{office.lower().replace(" ","-")}.html">{office}</a></dd></div>
       <div><dt>Last revised</dt><dd>{rp if rp==ri else v(rp,ri)}</dd></div>
     </dl>
-  </div>
-</section>
-<section>
-  <div class="wrap versions">
+    </div>
+    <div class="office-main">
+    <div class="versions">
     <div class="told">
       <h2>{v("Summary of findings","Public explanation")}</h2>
       <p>{c["told"]}</p>
@@ -221,27 +267,31 @@ def render(c,v,all_):
       <h2>Internal finding</h2>
       <p>{c["found"]}</p>
     </div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
+    </div>
     <h2>Timeline</h2>
     <ol class="rows timeline">
 {chr(10).join(f'      <li><h3>{a}</h3><p>{b}</p></li>' for a,b in c["time"])}
     </ol>
-  </div>
-</section>
-<section>
-  <div class="wrap two">
-    <div>
+    <h2>{v("Attachments","Evidence")}</h2>
+    <ol class="rows exhibits">
+{chr(10).join(f'      <li><h3><span class="meta">Exhibit {"ABCDEFGH"[k]}</span>{a}</h3><p>{v(p,q)}</p></li>' for k,(a,p,q) in enumerate(EXHIBITS[c["slug"]]))}
+    </ol>
+    <div class="int panel memo message"><h2>Note to file</h2><p>{c["note"]}</p></div>
+    </div>
+    <div class="office-side">
+    <div class="panel">
       <h2>Assigned personnel</h2>
       <dl>{"".join(f'<dt>{a}</dt><dd>{b}</dd>' for a,b in c["people"])}</dl>
     </div>
-    <div>
-      <div class="int panel memo"><h2>Note to file</h2><p>{c["note"]}</p></div>
+    <div class="panel">
       <h2>Related records</h2>
-      <ul class="plain">{"".join(f'<li><a href="case-{s}.html">{t[s]["title"]}</a></li>' for s in c["rel"])}</ul>
+      <ul class="sidelist">{"".join(f'<li><a href="case-{s}.html">{t[s]["title"]}</a></li>' for s in c["rel"])}</ul>
     </div>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
     <p class="formline">{form}. Case {c["no"]}. {v("Public copy. Pages 2 through 9 withheld.","Complete copy. Return to the {o} when finished.".replace("{o}",office+" office"))}</p>
     <p class="pub nudge"><button type="button" class="clearlink">Department personnel: view the complete copy</button></p>
     <nav class="pager" aria-label="Other cases">{pager}</nav>

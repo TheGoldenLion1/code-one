@@ -303,3 +303,17 @@ mark{background:#f6e3b8;color:#17212b;padding:0 .1em}
 @media(min-width:56rem){.reportpage{grid-template-rows:auto}.reportpage .office-main{grid-row:1}.reportpage .office-side{grid-row:1}}
 .office-side .glance{grid-column:auto}
 .reportpage form{margin-top:1rem}
+
+/* Case files and notices in the sidebar layout */
+.exhibits .meta{display:block;font-weight:500}
+.office-side dl>dt:first-child{margin-top:.5rem}
+.office-main .message{margin-top:2.5rem}
+.office-main .rows.notices{margin-top:0}
+.notices .facts{margin:.75rem 0;column-gap:1.5rem}
+.notices .facts dt{font-size:.875rem}
+.notices .facts dd{font-size:1rem}
+.notices .facts div{padding:.5rem 0}
+@media(min-width:56rem){.versions:has(.found){grid-template-columns:1fr}[data-view=cleared] .versions{grid-template-columns:1fr 1fr}}
+.formline{border-top:0;padding-top:0}
+.pager{margin-top:1.5rem}
+.timeline h3{text-wrap:wrap}
