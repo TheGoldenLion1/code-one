@@ -17,7 +17,7 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 ## Voice
 
 - Public view: formal, dull, reassuring. Trail maintenance, nesting birds, drainage. Be thorough: say who does it,
-  how, how often and what happens next. Short labels feel empty. The office pages are the model.
+  how, how often and what happens next. Short labels feel empty. The office pages and the About page are the model.
 - Cleared view: clipped internal memos. State the strange thing plainly and never explain it.
 - The humor comes from understatement. Staff notes are the only informal, personal writing.
 - The Department makes rules after something goes wrong, not before.
@@ -99,6 +99,9 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - An early Lantern Caves map showed a staircase that does not exist. A bridge appears at Saint Orrin after dark.
 - The equipment reminder sent to Edith each May came back in 2016, initialed.
 - Whitlock's second telephone was delivered the week of the Saint Orrin incident. Nobody ordered it.
+- Edith's position was advertised once, by mistake. She applied.
+- The motto was on the first page of the first file before anyone had suggested one.
+- No closure has ever ended because the matter was resolved.
 - Two people have described objects that had not been found yet. Both were right.
 - Edith's shifts on the duty roster come back marked as worked. The eleventh surveyor is paired with her.
 - Eight records have been released, but Public Information remembers approving six.

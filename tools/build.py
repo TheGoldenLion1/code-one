@@ -173,40 +173,8 @@ offices=[
 ("Public Information",v("Responds to inquiries from visitors, the press and elected officials.","Prepares all weather balloon statements. Recipient of four internal commendations.")),
 ]
 OS={o["name"]:o["slug"] for o in OF}
-WORK=[
-("Assessment","Reports from the public and from land managers are reviewed, and conditions on site are evaluated.","Every report is reviewed within one hour. Most are ordinary. The Department exists for the remainder."),
-("Access management","Areas are closed or restricted when conditions present a risk to visitors.","Areas are closed when conditions present a risk to visitors, or when visitors present a risk to the site."),
-("Preservation","Objects recovered from federal land are cataloged and placed in secure storage.","Objects that can be moved are placed in separate storage. Objects that cannot be moved are placed under guard."),
-("Public information","Findings are published in the Reading Room once review is complete.","An ordinary explanation is issued within one day. Findings are published once they have been made uninteresting."),
-]
-HISTORY=[
-("1947","The Department is established within the Department of the Interior. It begins with two offices, Field Operations and Survey and Mapping, and is assigned to remote land in the western states.","The Department is established with nine employees and no public announcement. Its first task is to find out how many similar discoveries other agencies have already made. The list runs to 31 pages."),
-("1951","The Office of Public Information opens in response to growing visitor interest. It publishes the Department’s first visitor notices and flight advisories.","The Cold Ferry object is reported in August. Attempts to lower it fail, and Public Information is formed to explain it. Its first weather balloon statement is used without changes for the next eleven years."),
-("1952","Recovery and Collections is formed to care for objects of historical interest found on federal land. The Department’s first secure storage facility opens the same year.","Recovery and Collections is formed after two items are stored in the same room overnight. The room is no longer in use. Its door has been removed from the building plans."),
-("1962","The Department completes an acoustic survey of Harrow Basin, Wyoming, as part of a wider study of wind conditions.","A voice at Harrow Basin reads out the names of the survey crew and one name nobody knows. The Department begins keeping a list of people it has not met yet."),
-("1974","Survey standards are revised to improve accuracy. The lower level of Lantern Caves is closed to protect roosting bats.","Chief Surveyor Edith Sorrel does not return from Lantern Caves. An eleven-day search finds only her line. Repeat measurement is prohibited, and her position is held open."),
-("1988","The Department expands its lost property program and introduces a single numbering system for all recovered objects.","Edith Sorrel’s compass is found in Nevada, hundreds of miles from where she was last seen. The ranger who finds it is the fifth name from the Harrow Basin recording."),
-("1991","Walter Bexley is appointed Acting Director of Survey and Mapping. The office begins converting its historical survey notes to digital records.","Walter Bexley is appointed Acting Director of Survey and Mapping. While copying Edith Sorrel’s notes, staff find three pages dated after her disappearance. The conversion is stopped."),
-("2003","Visitor count procedures are updated at scenic overlooks. June Whitlock is appointed Director of Public Information.","Fourteen people walk to Saint Orrin Overlook and fifteen return. At the same moment, the compass moves for the first time in fifteen years. Visitor counts become mandatory."),
-("2012","New guidance is issued on responding to public inquiries, following a sharp rise in calls to the Department.","The events in New York make unusual explanations easier to believe, which makes concealment more difficult. Drainage is adopted as the preferred explanation."),
-("2014","Constance Amory is appointed Director. The Department begins a review of its historical records and expands the Reading Room.","Constance Amory is appointed Director. On her first day, she requests every file on Edith Sorrel. She returns all but one."),
-("2018","Opening hours are reduced at several sites because of staffing. All closures remain in effect.","Half of all living things vanish. The Department loses 116 of its 231 employees and has 116 left. The gates stay closed."),
-("2023","Regular hours resume. The Department welcomes back returning personnel and replaces their parking permits.","All 116 return. Survey and Mapping has five years of finished surveys that nobody remembers writing."),
-("2026","The Department continues to manage closures in four states and responds to reports from across the country.","The hum at Harrow Basin resumes on March 9 after decades of silence. Personnel are listening for names."),
-]
-WHY=[
-("Why “Anomalous”?","In land management, an anomaly is a measurement or condition that differs from what was expected. Examples include a change in water level, an irregular survey reading or an unfamiliar sound. The Department was established to look into such findings.","The name was chosen in 1947 because it was accurate. A more ordinary name was considered. It was decided that the truth, printed on a sign, would not be believed.",""),
-("Why caves?","Caves change over time. Water, shifting rock and wildlife can all affect visitor safety, and conditions underground are difficult to observe from the surface. The Department measures these changes and closes areas when necessary.","Much of what the Department looks for is underground. A cave can be closed with one gate, and few visitors ask to see the lower level. The Department no longer measures the changes. See <a href=\"case-lantern-caves.html\">Lantern Caves</a>.",""),
-("Why report unusual behavior?","Visitors often notice a change before personnel do. An animal acting strangely, a sound with no clear source or a trail that does not match the map may be an early sign of a hazard. Most reports have an ordinary explanation, and every report is welcome.","Visitors often notice a change before personnel do. Some changes begin only once they are noticed. A witness who has filled out a form also rarely feels the need to tell anyone else."," Anyone in immediate danger should contact local emergency services first."),
-]
-FAQ=[
-("Does the Department manage national parks?","No. The Department supports land managers where specialized assistance is required.","No. The Department manages what is underneath, above or occasionally inside them."),
-("Why is an area closed?","Closures are made for visitor safety, maintenance or wildlife protection. Reasons are posted at each site and on the <a href=\"map.html\">closures map</a>.","The posted reason is never the reason. Refer to the case file."),
-("May I enter a closed area?","No. Closures apply to all visitors, at all times.","No. If a visitor has already entered, confirm that the same visitor has come out."),
-("Why have I not heard of the Department?","The Department’s work is largely administrative and rarely attracts attention.","This is the intended result."),
-("How are personnel hired?","Vacancies are filled from within the federal service. Applications are not accepted at this time.","Candidates are contacted by the Department. Several have been contacted before they were born."),
-("How do I report an unusual observation?","Use the <a href=\"report.html\">report form</a>. Do not touch, move or name the item.","Direct the witness to the <a href=\"report.html\">report form</a>, then to the parking lot."),
-]
+import abouttext as AB
+def prose(items): return rows([(f"<h3>{a}</h3>",f"<p>{v(p,i)}</p>") for a,p,i in items])
 page("about.html","About the Department | Department of Anomalous Affairs","What the Department of Anomalous Affairs does and how it is organized.",f'''
 <section class="pagehead officehead">
   <div class="wrap">
@@ -227,45 +195,46 @@ page("about.html","About the Department | Department of Anomalous Affairs","What
       <div><dt>Director</dt><dd><a href="office-director.html">Constance Amory</a></dd></div>
       <div><dt>Personnel</dt><dd>{v("235 employees","235 employees, plus one")}</dd></div>
       <div class="wide"><dt>{v("Areas under advisory","Sites under control")}</dt><dd>{v("Four","Five")}</dd></div>
+      <div class="wide"><dt>Reports received in 2026</dt><dd>{v("1,204","1,204, or 1,205")}</dd></div>
+      <div class="wide"><dt>Records released</dt><dd><a href="records.html">Eight</a></dd></div>
       <div class="wide"><dt>Organization</dt><dd><ul class="orglist">{"".join(f'<li><a href="office-{s}.html">{n}</a></li>' for s,n in [("director","Office of the Director"),("field-operations","Field Operations"),("recovery-and-collections","Recovery and Collections"),("survey-and-mapping","Survey and Mapping"),("public-information","Public Information")])}</ul></dd></div>
     </dl>
     </div>
     <nav class="panel toc" aria-label="On this page">
       <h2>On this page</h2>
-      <ul class="sidelist"><li><a href="#mission">Mission</a></li><li><a href="#work">What the Department does</a></li><li><a href="#name">Name and purpose</a></li><li><a href="#authority">Authority and jurisdiction</a></li><li><a href="#history">History</a></li><li><a href="#offices">Offices of the Department</a></li><li><a href="#agencies">Relations with other agencies</a></li><li><a href="#questions">Frequently asked questions</a></li></ul>
+      <ul class="sidelist"><li><a href="#mission">Mission</a></li><li><a href="#principles">Guiding principles</a></li><li><a href="#work">What the Department does</a></li><li><a href="#name">Name and purpose</a></li><li><a href="#authority">Authority and jurisdiction</a></li><li><a href="#history">History</a></li><li><a href="#offices">Offices of the Department</a></li><li><a href="#agencies">Relations with other agencies</a></li><li><a href="#questions">Frequently asked questions</a></li></ul>
     </nav>
     <div class="office-main">
     <h2 id="mission">Mission</h2>
-    <p>{v("The Department protects public lands that require specialized management. It identifies hazards, restricts access where necessary, preserves recovered objects, and provides the public with accurate and timely information.","The Department protects the public from what is found on public land, and protects what is found from the public. It identifies, secures, recovers and conceals. The fourth duty takes the most time.")}</p>
+    {" ".join(f"<p>{v(p,i)}</p>" for p,i in AB.MISSION)}
+    <h2 id="principles">Guiding principles</h2>
+{prose(AB.PRINCIPLES)}
     <h2 id="work">What the Department does</h2>
-{rows([(f"<h3>{a}</h3>",f"<p>{v(p,i)}</p>") for a,p,i in WORK])}
+{prose(AB.WORK)}
     <h2 id="name">Name and purpose</h2>
-{rows([(f"<h3>{a}</h3>",f"<p>{v(p,i)}{x}</p>") for a,p,i,x in WHY])}
+{rows([(f"<h3>{a}</h3>",f"<p>{v(p,i)}{x}</p>") for a,p,i,x in AB.WHY])}
     <p><a href="report.html">Submit a report</a></p>
     <h2 id="authority">Authority and jurisdiction</h2>
-      <p>The Department of the Interior oversees national parks, wildlife refuges and vast stretches of remote territory. {v("The Department carries out its duties within this jurisdiction.","Most anomalies occur in sparsely populated areas, where a road closure by a ranger is rarely questioned.")}</p>
-      <p>{v("Department personnel work alongside land managers in every region of the country. Visitors may encounter them during routine operations.","This jurisdiction serves as institutional cover. A park closure requires no press conference, and a wildlife survey accounts for most helicopters.")}</p>
+    <p>{v(*AB.AUTHORITY_INTRO)}</p>
+{prose(AB.AUTHORITY)}
     <h2 id="history">History</h2>
-    <p>{v("The Department was created within the Department of the Interior after the Second World War, as public use of remote federal land increased.","The Department was created in 1947, after several federal agencies reported similar discoveries and each assumed that another was responsible.")}</p>
-{rows([(f"<h3>{a}</h3>",f"<p>{v(p,i)}</p>") for a,p,i in HISTORY])}
+    <p>{v(*AB.HISTORY_INTRO)}</p>
+{prose(AB.HISTORY)}
     <h2 id="offices">Offices of the Department</h2>
-{rows([(f'<h3><a href="office-{OS[n]}.html">{n}</a></h3>',f'<p>{t}</p>') for n,t in offices])}
+{rows([(f'<h3><a href="office-{OS[n]}.html">{n}</a></h3>',f'<p>{v(*AB.OFFICES[n])}</p>') for n,_ in offices])}
     <h2 id="agencies">Relations with other agencies</h2>
-    <ul class="rows">
-      <li><h3>S.H.I.E.L.D.</h3><p>{v("The Department has no record of a working relationship with this organization.","S.H.I.E.L.D. addressed threats to the world. The Department addresses what was already here. Prior notice was rarely given.")}</p></li>
-      <li><h3>S.W.O.R.D.</h3><p>{v("Inquiries concerning space should be directed to the appropriate agency.","Objects in the sky fall under S.W.O.R.D. authority. Upon landing on federal land, they become the property of the Department.")}</p></li>
-      <li><h3>Damage Control</h3><p>{v("Both agencies share a commitment to clean public spaces.","Damage Control cleans up what everyone saw. The Department cleans up what nobody can know was there.")}</p></li>
-    </ul>
+    <p>{v(*AB.AGENCIES_INTRO)}</p>
+{prose(AB.AGENCIES)}
     <p><a href="interagency.html">Read the interagency letters</a></p>
     <h2 id="questions">Frequently asked questions</h2>
     <dl class="faq">
-      {" ".join(f"<dt>{q}</dt> <dd>{v(p,i)}</dd>" for q,p,i in FAQ)}
+      {" ".join(f"<dt>{q}</dt> <dd>{v(p,i)}</dd>" for q,p,i in AB.FAQ)}
     </dl>
     </div>
     <div class="panel motto-box">
       <h2>Motto of the Department</h2>
       <p lang="la"><em>In tenebris laboramus ut lucem protegamus</em></p>
-      <p>We work in the dark to protect the light. {v("The motto honors the Department’s work in cave conservation.","The motto does not refer to caves.")}</p>
+      <p>We work in the dark to protect the light. {v(*AB.MOTTO[0])}</p>
     </div>
   </div>
 </section>''')
