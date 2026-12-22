@@ -16,15 +16,15 @@ def extras(v):
     v("Ray Dufresne began as a park ranger and joined Field Operations in 1988. The appointment as Director followed in 2009.","Ray Dufresne was named in the Harrow Basin recording in 1962, at the age of five, and joined the Department in 1988 after finding Edith Sorrel’s compass."),
     v("Director Dufresne continues to inspect Department sites in person.","Director Dufresne has listened to tape 6 once. The voice pronounced the name correctly. New colleagues rarely do.")]),
   more=table(v("Rules for visitors","Rules for visitors, and why they were added"),[
-    ("Leave before dusk",v("Uneven ground is difficult to see in low light.","Added in 2003, after a party of fourteen came back as fifteen.")),
-    ("Do not measure caves",v("Equipment can disturb roosting bats.","Added in 1974. One person is still on the other end of the line.")),
-    ("Do not pick up items",v("Objects on public land may be of historical interest.","Added in 1988, after a ranger lifted a compass and the needle turned to face the ranger.")),
-    ("Stay on marked trails",v("Marked trails are inspected and maintained.","Added in 1953. The other trails are not ours, and they are not always there on the way back.")),
+    ("Leave before dusk",v("Uneven ground, loose rock and drop-offs are difficult to see in low light. Visitors should plan to be back at their vehicles at least 30 minutes before sunset. Closing times are posted at each entrance.","Added in 2003, after a party of fourteen walked to an overlook at dusk and came back as fifteen. All fifteen had tickets. All fifteen were missed at home.")),
+    ("Do not measure caves",v("Tape measures, laser devices and measuring apps can disturb roosting bats. They are not permitted in any cave managed by the Department. Depths are listed on posted signs where available.","Added in 1974. The cave had grown a little for each measurement. The last person to take one is still on the other end of the line.")),
+    ("Do not pick up items",v("Objects found on public land may be of historical interest and should be left where they are. Visitors are asked to note the location and <a href=\"report.html\">submit a report</a>.","Added in 1988, after a ranger lifted a compass and the needle turned to face the ranger. The ranger now runs this office.")),
+    ("Stay on marked trails",v("Marked trails are inspected regularly and kept clear of hazards. Unmarked paths may be unstable, may cross private land and are not shown on visitor maps.","Added in 1953. The other trails are not ours. They are well kept, pleasantly shaded and not always there on the way back.")),
   ])+table(v("Areas maintained by this office","Sites guarded by this office"),[
-    ("Harrow Basin",v("Fencing, signs and trail maintenance.","Perimeter at 400 yards. Personnel wear ear protection and answer to numbers.")),
-    ("Lantern Caves",v("Entrance gate and visitor signs.","Two people watch the line at all times. It has not gone slack since 1974.")),
-    ("Cold Ferry",v("Seasonal notices and boundary markers.","One observer. Reports are filed daily and have been identical since 1951.")),
-    ("Saint Orrin Overlook",v("Parking area, path and railings.","The railing faces the correct valley until sunset. After that, personnel face the parking lot.")),
+    ("Harrow Basin",v("Wyoming. Closed through March 31, 2027, for scheduled trail maintenance. Crews are replacing fencing and signs along all access roads. Visitors nearby may hear low-level equipment noise.","Wyoming. The perimeter is 400 yards. Personnel wear ear protection, answer to numbers and leave anything with a name on it in the truck. The voice counts once a day, at 3:00 a.m. Nobody has asked to work that shift. It is always full.")),
+    ("Lantern Caves",v("New Mexico. The upper galleries are open for guided tours in summer, in groups of up to twelve. The lower level is closed all year to protect roosting bats. Crews maintain the entrance gate, lighting and handrails.","New Mexico. Two people watch the line at all times. It has not gone slack since 1974. They are asked not to pull on it. Once every few years, somebody does, very gently, and is pulled back just as gently.")),
+    ("Cold Ferry",v("Alaska. The refuge is an important nesting area, and aircraft must remain above 2,000 feet. Crews maintain boundary markers and post seasonal notices for boaters and pilots.","Alaska. One observer watches the object from a hut with one window. A report is filed every day and has been identical since 1951. Observers may write their own, but none has found anything to change.")),
+    ("Saint Orrin Overlook",v("Utah. Open daily, with a paved path, railings and parking for visitors. The overlook closes at 4:30 p.m. in winter because of reduced daylight. Crews count visitors at opening and closing time.","Utah. The railing faces the correct valley until sunset. After that, personnel face the parking lot and count. If a light appears across the river, they do not wave. It has started waving first.")),
   ]),
   say2=v("If a gate is closed, please do not climb it. We would have to come and find you.","If you hear your own name, leave the basin and do not answer. I was five years old. Nobody had told me.")),
 "recovery-and-collections":dict(
@@ -147,9 +147,9 @@ def body(o,all_,cs,v,desc):
         <p class="meta">{"Walter Bexley, Acting Director" if o["slug"]=="survey-and-mapping" else o["head"]+", Director"}</p>
       </div>
       <h2>{v("Responsibilities","Standing duties")}</h2>
-      <ul class="rows">{OT.duties(o["slug"],v)}</ul>
+      {OT.intro(o["slug"],v)}<ul class="rows">{OT.duties(o["slug"],v)}</ul>{OT.steps(o["slug"],v)}
       {OT.teams(o["slug"],v,o["staff"])}{x_["bio"]}
-      <p>{v(*OT.TEXT[o["slug"]]["director"])}</p>{x_["more"]}
+      <p>{v(*OT.TEXT[o["slug"]]["director"])}</p>{OT.history(o["slug"],v)}{x_["more"]}
     </div>
     <div class="office-side">
       <div class="panel">
