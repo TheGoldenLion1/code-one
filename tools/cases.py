@@ -102,7 +102,7 @@ dict(slug="lantern-caves",rid="r-74",title="Lantern Caves depth measurements",no
 ("Saturday, May 11",f'{r("Her line is found tied at the entrance. It is pulled tight and runs down out of sight")}. A search begins at 6:20 a.m.'),
 ("May 20","The lower level is closed for the bat roosting season. The closure has been renewed every year since."),
 ],
- people=[("Edith Sorrel","Chief surveyor, Survey and Mapping"),("Thomas Akana","Deputy director, Field Operations")],
+ people=[("Edith Sorrel","Chief surveyor, Survey and Mapping"),("Thomas Akana","Deputy director, Field Operations"),("Three surveyors","Names withheld for privacy"),("Two personnel, rotating","Daily site inspection, since 1974")],
  note="T. Akana: We searched for eleven days. We did not take a tape measure. Her line was still tied at the top, and it was still tight.",
  rel=["lakebed-compass","cold-ferry"]),
 dict(slug="section-40",rid="r-79",title="Section 40 ringing reports",no="DOA-79-004",place="Section 40, Kansas",date="March 3, 1979",
@@ -205,9 +205,12 @@ EXHIBITS={
  ("Plaster casts of footprints","Withheld. Not considered relevant.","The boots match those issued to the last keeper."),
 ],
 "lantern-caves":[
- ("Survey line, 300 feet","In use.","All 300 feet are below ground. The cave is 230 feet deep."),
- ("Steel tape","Tested and found to be accurate.","Tested and found to be accurate. That is the difficulty."),
- ("Sign-out sheet, May 10","One entry withheld for privacy.","E. Sorrel, 9:30 p.m. Expected return is written as: soon."),
+ ("Survey line, 300 feet","A standard braided line, marked every ten feet and purchased in 1972. It was tested against a steel tape during the survey. Listed as in use.","All 300 feet are below ground. The cave is 230 feet deep. Nobody has accounted for the rest, and nobody has offered to go and look."),
+ ("Steel tape","Used on May 8 to check the survey line. Tested before and after the survey and found to be accurate to within a quarter of an inch.","Tested and found to be accurate. That is the difficulty. It is kept in a locked case, so that nobody is tempted."),
+ ("Sign-out sheet, May 10","Lists the equipment issued on the final day of the survey. One entry has been withheld for privacy.","E. Sorrel, 9:30 p.m. One line, one compass. Expected return is written as: soon. The sheet has not been closed."),
+ ("Field notebook","Forty pages of measurements and sketches made by the survey team. Selected pages are held in the survey archive.","The last entry is in her handwriting. It reads: It is not getting deeper. It is making room."),
+ ("Photographs, six prints","Taken at the cave entrance before the gate was installed. They were used to plan the location of the fence.","Taken on the morning of May 11. The line is in all six. In the last one, the coat is gone."),
+ ("Watch log, 1974 to present","A record of daily inspections at the entrance, in 52 volumes. Entries note the time, the weather and the names of the crew.","One entry an hour, two sets of initials. Every entry says: tight. On some nights there are three sets of initials."),
 ],
 "section-40":[
  ("Recording, 52 seconds","Withheld. Sound quality is poor.","A short conversation, then dripping water."),
@@ -230,11 +233,14 @@ EXHIBITS={
  ("Swamp gas statement, 1951","Retired.","Retired with honors. Framed."),
 ],
 }
+import casetext as CT
+def bar(t): return f'<span class="pub"><span class="bar" aria-hidden="true">{t}</span><span class="sr">[redacted]</span></span><span class="int reveal"> {t}</span>'
 def render(c,v,all_):
     form,office,rp,ri=PAPER[c["slug"]]
     n=all_.index(c); step=lambda k,l:f'<a class="{l.lower()}" href="case-{all_[k]["slug"]}.html"><span>{l} case</span>{all_[k]["title"]}</a>'
     pager=(step(n-1,"Previous") if n else "")+(step(n+1,"Next") if n+1<len(all_) else "")
     t={x["slug"]:x for x in all_}
+    d=CT.detail(v,bar).get(c["slug"],{}); c={**c,**{k:d[k] for k in("told","found","time") if k in d}}
     return f'''
 <section class="pagehead casehead">
   <div class="wrap">
@@ -267,11 +273,11 @@ def render(c,v,all_):
       <h2>Internal finding</h2>
       <p>{c["found"]}</p>
     </div>
-    </div>
+    </div>{CT.background(d,v)}
     <h2>Timeline</h2>
     <ol class="rows timeline">
 {chr(10).join(f'      <li><h3>{a}</h3><p>{b}</p></li>' for a,b in c["time"])}
-    </ol>
+    </ol>{CT.readings(d,v)}{CT.statement(d,v)}{CT.since(d,v)}{CT.rules(d,v)}
     <h2>{v("Attachments","Evidence")}</h2>
     <ol class="rows exhibits">
 {chr(10).join(f'      <li><h3><span class="meta">Exhibit {"ABCDEFGH"[k]}</span>{a}</h3><p>{v(p,q)}</p></li>' for k,(a,p,q) in enumerate(EXHIBITS[c["slug"]]))}

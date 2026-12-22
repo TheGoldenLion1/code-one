@@ -88,6 +88,17 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - 2023: all 116 return. Survey and Mapping's reports were filed in pencil for all five years.
 - 2023: S.W.O.R.D. asks for advice about Westview and does not take it.
 
+## Lantern Caves details
+
+- 212 feet in 1968 and on May 6, 1974; 216 on May 8; 219 on May 10; 230 in 2026. Only measuring makes it deeper,
+  but it has grown since the Department stopped measuring.
+- Last line of Edith's notebook: "It is not getting deeper. It is making room."
+- Akana pulled the line once on May 11, 1974. It pulled back, once.
+- One of her three later pages describes the gate, which was installed after she went down.
+- Her coat was folded beside the knot. In the last photograph it is gone.
+- Some nights the watch log has three sets of initials.
+- If the line ever goes slack: do not pull it up. Unlock the gate, switch on the light and put the kettle on.
+
 ## Office details
 
 - Amory's Monday meeting is five people. She has six chairs set out.

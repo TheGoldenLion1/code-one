@@ -346,3 +346,7 @@ tbody tr.int :is(th,td){color:var(--accent);font-weight:700}
 .office-main .rows p{max-width:62ch}
 .office-main>p{max-width:68ch}
 .office-main h2+p+.rows{margin-top:1.25rem}
+
+/* Full-length case files */
+.office-main .versions p+p{margin-top:.75rem}
+.casehead~section table td{white-space:normal}
