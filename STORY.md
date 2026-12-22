@@ -1,0 +1,69 @@
+# Story notes
+
+Planning notes for the Department of Anomalous Affairs (DOA), a fan fiction agency
+set in the Marvel Cinematic Universe. Spoilers for the cleared view.
+
+## The idea
+
+- A covert federal agency inside the U.S. Department of the Interior. National parks,
+  refuges and remote land are its cover. It works alongside S.H.I.E.L.D., S.W.O.R.D.
+  and Damage Control and does not replace them.
+- Motto: *In tenebris laboramus ut lucem protegamus*, "We work in the dark to protect the light."
+- Every page tells two stories: the dull public one and the true cleared one. New work
+  should build on that contrast.
+
+## Voice
+
+- Public view: formal, dull, reassuring. Trail maintenance, nesting birds, drainage.
+- Cleared view: clipped internal memos. State the strange thing plainly and never explain it.
+- The humor comes from understatement. Staff notes are the only informal, personal writing.
+- The Department makes rules after something goes wrong, not before.
+
+## Keep as is
+
+- The fictional website banner and the fan fiction notice, on every page.
+- No phone numbers, street or email addresses, login screens, job applications,
+  or anything that asks for personal details. No "gov" in the web address.
+- The privacy and accessibility pages describe the real site and must stay true.
+- No drawings in the case files. They were removed on purpose.
+
+## Edith Sorrel, in order
+
+- 1951: junior surveyor at Cold Ferry. The cable comes back tied in a knot nobody knows.
+- 1958: she invents that knot.
+- 1962: leads the Harrow Basin survey. The voice reads the crew's four names and a fifth, Ray Dufresne, then about five years old.
+- May 10, 1974: goes down alone at Lantern Caves for one last reading and does not return. Her line is still tight.
+- 1988: Ray Dufresne finds her compass in Nevada. It points to whoever held it last.
+- 1991: three pages of her notes are found, dated after she vanished.
+- October 11, 2003, 8:17 p.m.: the compass moves for the first time in fifteen years, toward Utah.
+  Fourteen people walk to Saint Orrin Overlook and fifteen return. One ticket is on 1974 paper.
+- 2014: Director Amory requests every file on Edith and returns all but one.
+- 2026: her knot is tied at the Saint Orrin check-in. A records request arrives in her
+  handwriting. She is listed as the last reviewer of the Lantern Caves page.
+
+## Fixed facts
+
+- The compass does not move between 1988 and 2003.
+- Nobody knows which Saint Orrin visitor is the extra one.
+- The public map never shows or hints at the Nevada site.
+- The Cold Ferry object has not moved since 1951.
+- Directors: Constance Amory (Department), Ray Dufresne (Field Operations), Harold Pruitt
+  (Recovery and Collections), Walter Bexley, acting (Survey and Mapping; the post is held
+  for Edith), June Whitlock (Public Information).
+- 235 employees. Founded 1947.
+
+## Unanswered on purpose
+
+- Where Edith is, and what happened to her.
+- What is in the file Amory kept.
+- What the voice at Harrow Basin is counting down to.
+
+## Coming up
+
+- **March 9, 2027:** the Harrow Basin countdown reaches zero. It began at 85 on
+  December 14, 2026, and drops by one each day. Post a notice that day. What happens is undecided.
+- Idea: a hidden file on Edith, found only by following clues. The folder is empty except
+  for a sign-out card with one name that should not be there.
+- Idea: a 2026 annual report in plain tables, where the cleared totals do not add up.
+  164 records requests were received in 2026.
+- Idea: a new case file written from the project owner's own idea.

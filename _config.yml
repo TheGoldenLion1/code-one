@@ -1,0 +1,2 @@
+# Keeps project notes and tools off the live website.
+exclude: [README.md, STORY.md, CLAUDE.md, tools]

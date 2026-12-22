@@ -6,6 +6,8 @@ with the U.S. government, Marvel or Disney.
 
 Live site: https://thegoldenlion1.github.io/department-of-anomalous-affairs/
 
+Story plans and house rules are in `STORY.md` (spoilers).
+
 ## Making changes
 
 The pages are generated, so edit the text in `tools/`, not in the `.html` files.
