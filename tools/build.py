@@ -67,7 +67,7 @@ def page(f,title,desc,body):
 </main>
 <footer>
   <div class="wrap directory">
-    <nav aria-label="The Department"><h2>The Department</h2><a href="about.html#mission">Mission</a><a href="about.html#history">History</a><a href="about.html#authority">Authority and jurisdiction</a><a href="about.html#offices">Offices</a><a href="about.html#agencies">Other agencies</a><a href="about.html#questions">Questions</a></nav>
+    <nav aria-label="The Department"><h2>The Department</h2><a href="about.html#mission">Mission</a><a href="about.html#name">Name and work</a><a href="about.html#history">History</a><a href="about.html#authority">Authority and jurisdiction</a><a href="about.html#offices">Offices</a><a href="about.html#agencies">Other agencies</a><a href="about.html#questions">Questions</a></nav>
     <nav aria-label="Public lands"><h2>Public lands</h2><a href="index.html#closures">Current closures</a><a href="map.html">Closures map</a><a href="notices.html">Notices</a></nav>
     <nav aria-label="Records"><h2>Records</h2><a href="records.html">Reading Room</a><a href="case-staff-guidance.html">Guidance on public inquiries</a></nav>
     <nav aria-label="Report"><h2>Report</h2><a href="index.html#reporting">What to do first</a><a href="report.html">Submit a report</a></nav>
@@ -176,6 +176,11 @@ HISTORY=[
 ("2014","Constance Amory is appointed Director. The Department begins a review of its historical records and expands the Reading Room.","Constance Amory is appointed Director. On her first day, she requests every file on Edith Sorrel. She returns all but one."),
 ("2026","The Department continues to manage closures in four states and responds to reports from across the country.","The hum at Harrow Basin resumes on March 9 after decades of silence. Personnel are listening for names."),
 ]
+WHY=[
+("Why “Anomalous”?","In land management, an anomaly is a measurement or condition that differs from what was expected. Examples include a change in water level, an irregular survey reading or an unfamiliar sound. The Department was established to look into such findings.","The name was chosen in 1947 because it was accurate. A more ordinary name was considered. It was decided that the truth, printed on a sign, would not be believed.",""),
+("Why caves?","Caves change over time. Water, shifting rock and wildlife can all affect visitor safety, and conditions underground are difficult to observe from the surface. The Department measures these changes and closes areas when necessary.","Much of what the Department looks for is underground. A cave can be closed with one gate, and few visitors ask to see the lower level. The Department no longer measures the changes. See <a href=\"case-lantern-caves.html\">Lantern Caves</a>.",""),
+("Why report unusual behavior?","Visitors often notice a change before personnel do. An animal acting strangely, a sound with no clear source or a trail that does not match the map may be an early sign of a hazard. Most reports have an ordinary explanation, and every report is welcome.","Visitors often notice a change before personnel do. Some changes begin only once they are noticed. A witness who has filled out a form also rarely feels the need to tell anyone else."," Anyone in immediate danger should contact local emergency services first."),
+]
 FAQ=[
 ("Does the Department manage national parks?","No. The Department supports land managers where specialized assistance is required.","No. The Department manages what is underneath, above or occasionally inside them."),
 ("Why is an area closed?","Closures are made for visitor safety, maintenance or wildlife protection. Reasons are posted at each site and on the <a href=\"map.html\">closures map</a>.","The posted reason is never the reason. Refer to the case file."),
@@ -209,6 +214,13 @@ page("about.html","About the Department | Department of Anomalous Affairs","What
   <div class="wrap">
     <h2 id="work">What the Department does</h2>
 {rows([(f"<h3>{a}</h3>",f"<p>{v(p,i)}</p>") for a,p,i in WORK])}
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2 id="name">About the Department’s name and work</h2>
+{rows([(f"<h3>{a}</h3>",f"<p>{v(p,i)}{x}</p>") for a,p,i,x in WHY])}
+    <p><a href="report.html">Submit a report</a></p>
   </div>
 </section>
 <section>
@@ -296,6 +308,7 @@ page("report.html","Report a sighting | Department of Anomalous Affairs","Report
   <div class="wrap">
     <h1>Submit a report</h1>
     <p>{v("Members of the public may use this form to report an unusual observation. The Department will provide an explanation.","Witness intake form. The public response is shown in the public view. The Department’s assessment is shown here.")}</p>
+    <p><a href="about.html#name">Why report unusual behavior to the Department?</a></p>
     <p class="meta">This form is part of the fiction. Nothing you choose is sent or saved.</p>
   </div>
 </section>
