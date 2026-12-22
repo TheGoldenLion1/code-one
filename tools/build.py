@@ -190,16 +190,19 @@ FAQ=[
 ("How do I report an unusual observation?","Use the <a href=\"report.html\">report form</a>. Do not touch, move or name the item.","Direct the witness to the <a href=\"report.html\">report form</a>, then to the parking lot."),
 ]
 page("about.html","About the Department | Department of Anomalous Affairs","What the Department of Anomalous Affairs does and how it is organized.",f'''
-<section class="pagehead">
+<section class="pagehead officehead">
   <div class="wrap">
+    <div>
     <h1>About the Department</h1>
     <p>{v("The Department of Anomalous Affairs is the federal agency responsible for the safe management of public lands affected by unusual conditions. It has operated within the U.S. Department of the Interior since 1947.","The Department of Anomalous Affairs is the federal agency responsible for extraordinary discoveries on American soil. It recovers what can be moved, guards what cannot, and conceals both.")}</p>
+    </div>
+    <img src="assets/seal.webp" alt="" width="840" height="840">
   </div>
 </section>
 <section>
-  <div class="wrap">
-    <h2 id="mission">Mission</h2>
-    <p>{v("The Department protects public lands that require specialized management. It identifies hazards, restricts access where necessary, preserves recovered objects, and provides the public with accurate and timely information.","The Department protects the public from what is found on public land, and protects what is found from the public. It identifies, secures, recovers and conceals. The fourth duty takes the most time.")}</p>
+  <div class="wrap office aboutpage">
+    <div class="panel glance">
+      <h2>At a glance</h2>
     <dl class="facts">
       <div><dt>Established</dt><dd>1947</dd></div>
       <div><dt>Parent agency</dt><dd>U.S. Department of the Interior</dd></div>
@@ -208,64 +211,43 @@ page("about.html","About the Department | Department of Anomalous Affairs","What
       <div class="wide"><dt>{v("Areas under advisory","Sites under control")}</dt><dd>{v("Four","Five")}</dd></div>
       <div class="wide"><dt>Organization</dt><dd><ul class="orglist">{"".join(f'<li><a href="office-{s}.html">{n}</a></li>' for s,n in [("director","Office of the Director"),("field-operations","Field Operations"),("recovery-and-collections","Recovery and Collections"),("survey-and-mapping","Survey and Mapping"),("public-information","Public Information")])}</ul></dd></div>
     </dl>
-  </div>
-</section>
-<section>
-  <div class="wrap">
+    </div>
+    <nav class="panel toc" aria-label="On this page">
+      <h2>On this page</h2>
+      <ul class="sidelist"><li><a href="#mission">Mission</a></li><li><a href="#work">What the Department does</a></li><li><a href="#name">Name and purpose</a></li><li><a href="#authority">Authority and jurisdiction</a></li><li><a href="#history">History</a></li><li><a href="#offices">Offices of the Department</a></li><li><a href="#agencies">Relations with other agencies</a></li><li><a href="#questions">Frequently asked questions</a></li></ul>
+    </nav>
+    <div class="office-main">
+    <h2 id="mission">Mission</h2>
+    <p>{v("The Department protects public lands that require specialized management. It identifies hazards, restricts access where necessary, preserves recovered objects, and provides the public with accurate and timely information.","The Department protects the public from what is found on public land, and protects what is found from the public. It identifies, secures, recovers and conceals. The fourth duty takes the most time.")}</p>
     <h2 id="work">What the Department does</h2>
 {rows([(f"<h3>{a}</h3>",f"<p>{v(p,i)}</p>") for a,p,i in WORK])}
-  </div>
-</section>
-<section>
-  <div class="wrap">
     <h2 id="name">Name and purpose</h2>
 {rows([(f"<h3>{a}</h3>",f"<p>{v(p,i)}{x}</p>") for a,p,i,x in WHY])}
     <p><a href="report.html">Submit a report</a></p>
-  </div>
-</section>
-<section>
-  <div class="wrap two lead">
-    <div>
-      <h2 id="authority">Authority and jurisdiction</h2>
+    <h2 id="authority">Authority and jurisdiction</h2>
       <p>The Department of the Interior oversees national parks, wildlife refuges and vast stretches of remote territory. {v("The Department carries out its duties within this jurisdiction.","Most anomalies occur in sparsely populated areas, where a road closure by a ranger is rarely questioned.")}</p>
       <p>{v("Department personnel work alongside land managers in every region of the country. Visitors may encounter them during routine operations.","This jurisdiction serves as institutional cover. A park closure requires no press conference, and a wildlife survey accounts for most helicopters.")}</p>
+    <h2 id="history">History</h2>
+    <p>{v("The Department was created within the Department of the Interior after the Second World War, as public use of remote federal land increased.","The Department was created in 1947, after several federal agencies reported similar discoveries and each assumed that another was responsible.")}</p>
+{rows([(f"<h3>{a}</h3>",f"<p>{v(p,i)}</p>") for a,p,i in HISTORY])}
+    <h2 id="offices">Offices of the Department</h2>
+{rows([(f'<h3><a href="office-{OS[n]}.html">{n}</a></h3>',f'<p>{t}</p>') for n,t in offices])}
+    <h2 id="agencies">Relations with other agencies</h2>
+    <ul class="rows">
+      <li><h3>S.H.I.E.L.D.</h3><p>{v("The Department has no record of a working relationship with this organization.","S.H.I.E.L.D. addressed threats to the world. The Department addresses what was already here. Prior notice was rarely given.")}</p></li>
+      <li><h3>S.W.O.R.D.</h3><p>{v("Inquiries concerning space should be directed to the appropriate agency.","Objects in the sky fall under S.W.O.R.D. authority. Upon landing on federal land, they become the property of the Department.")}</p></li>
+      <li><h3>Damage Control</h3><p>{v("Both agencies share a commitment to clean public spaces.","Damage Control cleans up what everyone saw. The Department cleans up what nobody can know was there.")}</p></li>
+    </ul>
+    <h2 id="questions">Frequently asked questions</h2>
+    <dl class="faq">
+      {" ".join(f"<dt>{q}</dt> <dd>{v(p,i)}</dd>" for q,p,i in FAQ)}
+    </dl>
     </div>
-    <div class="panel">
+    <div class="panel motto-box">
       <h2>Motto of the Department</h2>
       <p lang="la"><em>In tenebris laboramus ut lucem protegamus</em></p>
       <p>We work in the dark to protect the light. {v("The motto honors the Department’s work in cave conservation.","The motto does not refer to caves.")}</p>
     </div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <h2 id="history">History</h2>
-    <p>{v("The Department was created within the Department of the Interior after the Second World War, as public use of remote federal land increased.","The Department was created in 1947, after several federal agencies reported similar discoveries and each assumed that another was responsible.")}</p>
-{rows([(f"<h3>{a}</h3>",f"<p>{v(p,i)}</p>") for a,p,i in HISTORY])}
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <h2 id="offices">Offices of the Department</h2>
-{rows([(f'<h3><a href="office-{OS[n]}.html">{n}</a></h3>',f'<p>{t}</p>') for n,t in offices])}
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <h2 id="agencies">Relations with other agencies</h2>
-    <dl>
-      <dt>S.H.I.E.L.D.</dt><dd>{v("The Department has no record of a working relationship with this organization.","S.H.I.E.L.D. addressed threats to the world. The Department addresses what was already here. Prior notice was rarely given.")}</dd>
-      <dt>S.W.O.R.D.</dt><dd>{v("Inquiries concerning space should be directed to the appropriate agency.","Objects in the sky fall under S.W.O.R.D. authority. Upon landing on federal land, they become the property of the Department.")}</dd>
-      <dt>Damage Control</dt><dd>{v("Both agencies share a commitment to clean public spaces.","Damage Control cleans up what everyone saw. The Department cleans up what nobody can know was there.")}</dd>
-    </dl>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <h2 id="questions">Frequently asked questions</h2>
-    <dl>
-      {" ".join(f"<dt>{q}</dt> <dd>{v(p,i)}</dd>" for q,p,i in FAQ)}
-    </dl>
   </div>
 </section>''')
 

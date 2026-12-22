@@ -265,3 +265,17 @@ mark{background:#f6e3b8;color:#17212b;padding:0 .1em}
   .office-main{grid-column:1;grid-row:1/3}
   .office-side{grid-column:2}
 }
+
+/* About page: section links that stay in view, and the motto */
+.motto-box{border-left:5px solid var(--gold)}
+.motto-box em{font-family:Merriweather,Georgia,serif;font-size:1.1rem}
+.faq{margin-top:.75rem;border-top:2px solid var(--text)}
+.faq dt{margin:0;padding-top:1rem}
+.faq dd{padding:.25rem 0 1rem;border-bottom:1px solid var(--line);max-width:66ch}
+.glance .orglist{flex-direction:column}
+@media(min-width:56rem){
+  .aboutpage{grid-template-rows:auto auto 1fr}
+  .aboutpage .office-main{grid-row:1/4}
+  .aboutpage .motto-box{grid-column:2;grid-row:2}
+  .aboutpage .toc{grid-column:2;grid-row:3;align-self:start;position:sticky;top:1rem}
+}

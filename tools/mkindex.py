@@ -20,7 +20,7 @@ class X(HTMLParser):
         if not any(s.st): s.out.append(d)
 def text(h,skip):
     x=X(skip); x.feed(h); return re.sub(r"\s+"," ","".join(x.out)).strip()
-X0={"reviewed","marking","facts","formline","nudge"}
+X0={"glance","toc","reviewed","marking","facts","formline","nudge"}
 def facts(m,skip): return " ".join(text(x,skip) for x in re.findall(r'<dl class="facts">.*?</dl>|<p class="formline">.*?</p>',m,re.S))
 def build():
     idx=[]
