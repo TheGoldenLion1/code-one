@@ -4,19 +4,28 @@ A website for a fictional covert agency set in the Marvel Cinematic Universe.
 This is fan fiction. It is not a real government agency and is not affiliated
 with the U.S. government, Marvel or Disney.
 
-Open `index.html` in a browser. There is nothing to install or build.
+Live site: https://thegoldenlion1.github.io/department-of-anomalous-affairs/
+
+## Making changes
+
+The pages are generated, so edit the text in `tools/`, not in the `.html` files.
+Then run `python3 tools/build.py` and commit everything. The live site updates
+from the `main` branch. No installs are needed.
+
+- `tools/build.py`: home, about, records, report, search and 404 pages, plus the shared header and footer
+- `tools/cases.py`: the case files
+- `tools/offices.py`: the office pages
+- `tools/mappage.py`: the map page. The text for each map location is in `script.js`
+- `tools/mkindex.py`: rebuilds the search index (`build.py` runs it)
+- `tools/onefile.py`: optional, bundles the site into a single file (needs Pillow)
+- `tools/check.js`: checks every page for errors, broken links and layout problems (needs Playwright)
+- `style.css` and `script.js`: edit these directly
 
 Every page has two versions of its text: the public story (`class="pub"`) and
-the truth (`class="int"`). The **See the cleared view** button switches between them.
+the truth (`class="int"`). In the tools, `v("public", "cleared")` writes both.
 
-- `index.html`, `about.html`, `records.html`, `map.html`, `report.html`: the pages
-- `case-*.html`: one full case file per record
-- `office-*.html`: one page per office
-- `style.css`: colors and layout
-- `script.js`: view switch, record search, report form
-- State outlines on the map come from U.S. Census data via us-atlas (ISC license)
-- `search.html`, `search-index.js`: site search and the page text it uses.
-  If you change the wording on a page, update `search-index.js` to match
-- `404.html`: shown for mistyped addresses. If the repository is renamed, update the
-  address in its `<base>` tag and in the `og:` tags on every page
-- `assets/`: seal and fonts (Public Sans, Merriweather and Courier Prime, open licensed)
+Keep the fictional website banner and the fan fiction notice on every page.
+If the repository is renamed, update the address in `tools/build.py`.
+
+State outlines come from U.S. Census data via us-atlas (ISC license). Public Sans,
+Merriweather and Courier Prime are open licensed; see `assets/fonts/`.

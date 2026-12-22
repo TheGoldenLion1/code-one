@@ -1,0 +1,345 @@
+"""Builds every page of the site. Run: python3 tools/build.py
+
+v(public, cleared) writes a piece of text that differs between the two views.
+r(text) blacks the text out in the public view.
+"""
+import os
+import re
+OUT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+"/"
+NAV=[("index.html","Home"),("about.html","About the Department"),("records.html","Reading Room"),("map.html","Closures Map"),("report.html","Submit a Report")]
+def v(p,i): return f'<span class="pub">{p}</span><span class="int"> {i}</span>'
+def r(t): return f'<span class="pub"><span class="bar" aria-hidden="true">{t}</span><span class="sr">[redacted]</span></span><span class="int reveal"> {t}</span>'
+SITE="https://thegoldenlion1.github.io/department-of-anomalous-affairs/"
+SKIP='<a class="skip" href="#main">Skip to main content</a>'
+def page(f,title,desc,body):
+    nav="\n    ".join(f'<a href="{h}"{" aria-current=\"page\"" if h==f or (h=="records.html" and f.startswith("case-")) or (h=="about.html" and f.startswith("office-")) else ""}>{n}</a>' for h,n in NAV)
+    open(OUT+f,"w").write(f'''<!DOCTYPE html>
+<html lang="en">
+<head>
+{"  <base href=\"/department-of-anomalous-affairs/\">" if f=="404.html" else ""}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{title}</title>
+  <meta name="description" content="{desc} A work of fiction.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Department of Anomalous Affairs (fan fiction)">
+  <meta property="og:title" content="{title.split(" | ")[0]}">
+  <meta property="og:description" content="Fan fiction. A fictional federal agency set in the Marvel Cinematic Universe. Not a real government website.">
+  <meta property="og:image" content="{SITE}assets/preview.jpg">
+  <meta property="og:image:alt" content="Seal of the fictional Department of Anomalous Affairs, labeled as a work of fan fiction">
+  <meta property="og:url" content="{SITE}{"" if f=="index.html" else f}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js");try{{if(localStorage.getItem("doa-view")==="cleared")document.documentElement.dataset.view="cleared"}}catch{{}}</script>
+  {'<script src="search-index.js" defer></script>' if f=="search.html" else ""}
+  <script src="script.js" defer></script>
+</head>
+<body>
+{"" if f=="404.html" else SKIP}
+<details class="notice">
+  <summary class="wrap">This is a fictional website, not a real government agency. <u>Here’s how you know</u></summary>
+  <p class="wrap">The Department of Anomalous Affairs does not exist. It is a fan-made agency set in the Marvel Cinematic Universe. Real U.S. government websites use addresses ending in .gov or .mil. The places, people and records here are invented.</p>
+</details>
+<header class="mast">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/seal-small.webp" alt="" width="60" height="60">
+      <span><b>Department of Anomalous Affairs</b><span>U.S. Department of the Interior</span></span>
+    </a>
+    <form class="sitesearch" action="search.html" role="search"><label class="sr" for="site-q">Search the site</label><input id="site-q" type="search" name="q" placeholder="Search" autocomplete="off"><button type="submit">Search</button></form>
+    <button class="view" type="button"><span class="orb" aria-hidden="true"></span>{v("See the cleared view","Return to public view")}</button>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="menu-links">Menu</button>
+  </div>
+</header>
+<nav class="mainnav" aria-label="Main">
+  <div class="wrap">
+    <div id="menu-links">
+    {nav}
+    </div>
+  </div>
+</nav>
+<p class="clearance"><span class="wrap">{v("Public information","Cleared personnel only. Do not leave this page unattended.")}</span></p>
+<main id="main">
+{body.strip()}
+</main>
+<footer>
+  <div class="wrap directory">
+    <nav aria-label="The Department"><h2>The Department</h2><a href="about.html#mission">Mission</a><a href="about.html#history">History</a><a href="about.html#authority">Authority and jurisdiction</a><a href="about.html#offices">Offices</a><a href="about.html#agencies">Other agencies</a><a href="about.html#questions">Questions</a></nav>
+    <nav aria-label="Public lands"><h2>Public lands</h2><a href="index.html#closures">Current closures</a><a href="map.html">Closures map</a></nav>
+    <nav aria-label="Records"><h2>Records</h2><a href="records.html">Reading Room</a><a href="case-staff-guidance.html">Guidance on public inquiries</a></nav>
+    <nav aria-label="Report"><h2>Report</h2><a href="index.html#reporting">What to do first</a><a href="report.html">Submit a report</a></nav>
+  </div>
+  <div class="wrap identity">
+    <img src="assets/seal-small.webp" alt="" width="80" height="80" loading="lazy">
+    <div>
+      <p><strong>Department of Anomalous Affairs</strong></p>
+      <p>{v("Managing public lands in the national interest.","Personnel viewing this line are considered on duty.")}</p>
+      <p>This is a work of fan fiction. It is not affiliated with or endorsed by the U.S. Department of the Interior, any government agency, Marvel or Disney.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
+''')
+import sys,os;sys.path.insert(0,os.path.dirname(__file__));import cases as C
+CS=C.cases(v,r)
+def rows(items): return '<ul class="rows">\n'+"\n".join(f'  <li>\n    <div>{a}</div>\n    <div>{b}</div>\n  </li>' for a,b in items)+'\n</ul>'
+
+closures=[
+("Harrow Basin","Wyoming","Closed until further notice","This area is closed for scheduled trail maintenance. Visitors may observe temporary fencing and low-level equipment noise.","No equipment is present. The hum resumed on March 9 and rises in pitch when personnel approach. Maintain a distance of 400 yards."),
+("Lantern Caves","New Mexico","Lower level closed","The lower level is closed for the bat roosting season. The upper galleries remain open for guided tours.","The lower level is now eleven feet deeper than recorded in the 1974 survey. No bats have been observed since that date."),
+("Cold Ferry Wildlife Refuge","Alaska","Closed to aircraft","This airspace is restricted to protect nesting birds. Pilots must observe the posted flight ceiling.","The object remains stationary at 900 feet and has not moved since 1951. Birds avoid the area."),
+("Saint Orrin Overlook","Utah","Open, daylight only","The ground is uneven and unlit after sunset. Visitors must return to their vehicles by dusk.","After sunset, the overlook faces a different valley. Personnel must count their party before departure."),
+]
+ST={"Harrow Basin":"Active containment. Reopened March 9.","Lantern Caves":"Active containment. One person unaccounted for.","Cold Ferry Wildlife Refuge":"Active containment. Object still in place.","Saint Orrin Overlook":"Restricted. Annual check-ins continue."}
+CL={"Harrow Basin":"harrow-basin","Lantern Caves":"lantern-caves","Cold Ferry Wildlife Refuge":"cold-ferry","Saint Orrin Overlook":"saint-orrin"}
+page("index.html","Department of Anomalous Affairs","Closures and public information from the Department of Anomalous Affairs.",f'''
+<section class="hero">
+  <div class="wrap">
+    <img src="assets/seal.webp" width="840" height="840" alt="Seal of the Department of Anomalous Affairs: a bison on a plain beneath an eclipse over mountains">
+    <div>
+      <h1>{v("Managing public lands in the national interest","Securing what the public must not find")}</h1>
+      <p>{v("The Department of Anomalous Affairs administers areas of federal land that require specialized management, so that the public may safely enjoy the remainder.","The Department locates, secures and conceals extraordinary discoveries on American soil. Closures are attributed to trail maintenance unless otherwise directed.")}</p>
+      <a class="button" href="#closures">View current closures</a>
+      <p class="motto"><span lang="la">In tenebris laboramus ut lucem protegamus</span><br>We work in the dark to protect the light.</p>
+    </div>
+  </div>
+</section>
+<section id="closures">
+  <div class="wrap">
+    <h2>{v("Current closures","Active containment sites")}</h2>
+    <p>{v("The following areas are closed or subject to restricted access. Visitors must comply with all posted signs.","The following sites are under Department control. Personnel must not read this section aloud on site.")}</p>
+{rows([(f'<h3>{n}</h3><p class="meta">{s}</p>',f'<p class="status">{v(st,ST[n])}</p><p>{v(p,i)}</p><p class="int"><a href="case-{CL[n]}.html">Read the {n} case file</a></p>') for n,s,st,p,i in closures])}
+    <p><a href="map.html">See these on a map</a></p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>About the Department</h2>
+    <p>{v("Since 1947, the Department has worked within the U.S. Department of the Interior to keep public lands safe, accessible and well documented. Its 235 employees serve in four offices and support land managers in every region of the country.","Since 1947, the Department has operated within the U.S. Department of the Interior without public notice. Its 235 employees serve in four offices. Most of their neighbors believe they inspect culverts.")}</p>
+    <p><a href="about.html">Read about the Department</a></p>
+  </div>
+</section>
+<section>
+  <div class="wrap two">
+    <div>
+      <h2 id="reporting">Reporting an unusual discovery</h2>
+      <ol class="plain">
+        <li>Do not touch, move or name the item.</li>
+        <li>Leave the area by the route you entered. {v("Remain on marked trails.","If that route no longer exists, remain in place and await personnel.")}</li>
+        <li>Submit a report to the Department. {v("Most reports have an ordinary explanation.","An ordinary explanation will be assigned.")}</li>
+      </ol>
+      <a class="button" href="report.html">Submit a report</a>
+    </div>
+    <div class="panel">
+      <h2>From the Reading Room</h2>
+      <p>The Department releases records to the public when they are {v("no longer considered sensitive","no longer considered believable")}.</p>
+      <ul class="plain">
+        <li><a href="case-cold-ferry.html">The Cold Ferry object, 1951</a></li>
+        <li><a href="case-harrow-basin.html">Harrow Basin audio survey, 1962</a></li>
+        <li><a href="case-staff-guidance.html">Guidance on public inquiries, 2012</a></li>
+      </ul>
+    </div>
+  </div>
+</section>''')
+
+import offices as O
+OF=O.data(v)
+offices=[
+("Office of the Director",v("Sets policy and coordinates the work of the Department.","Approves all containment orders. Decides what is never mentioned again.")),
+("Field Operations",v("Maintains perimeter fencing, signage and access roads on Department-managed land.","Responds first to all incidents. Secures the perimeter before local authorities arrive.")),
+("Recovery and Collections",v("Preserves objects of historical interest recovered from federal land.","Removes and contains artifacts. Items must be stored separately. This requirement has no exceptions.")),
+("Survey and Mapping",v("Maintains accurate and current maps of public land.","Monitors locations that change in size and removes them from published maps.")),
+("Public Information",v("Responds to inquiries from visitors, the press and elected officials.","Prepares all weather balloon statements. Recipient of four internal commendations.")),
+]
+OS={o["name"]:o["slug"] for o in OF}
+WORK=[
+("Assessment","Reports from the public and from land managers are reviewed, and conditions on site are evaluated.","Every report is reviewed within one hour. Most are ordinary. The Department exists for the remainder."),
+("Access management","Areas are closed or restricted when conditions present a risk to visitors.","Areas are closed when conditions present a risk to visitors, or when visitors present a risk to the site."),
+("Preservation","Objects recovered from federal land are cataloged and placed in secure storage.","Objects that can be moved are placed in separate storage. Objects that cannot be moved are placed under guard."),
+("Public information","Findings are published in the Reading Room once review is complete.","An ordinary explanation is issued within one day. Findings are published once they have been made uninteresting."),
+]
+HISTORY=[
+("1947","The Department is established. Field Operations and Survey and Mapping are its first offices.","The Department is established with nine employees and no public announcement."),
+("1951","The Office of Public Information opens to respond to growing visitor interest.","The Cold Ferry object is reported. Public Information opens three weeks later and issues its first weather balloon statement."),
+("1952","Recovery and Collections is formed to care for objects of historical interest.","Recovery and Collections is formed after two items are stored in the same room."),
+("1974","Survey standards are revised to improve accuracy.","Chief Surveyor Edith Sorrel does not return from Lantern Caves. Repeat measurement is prohibited."),
+("2003","Visitor count procedures are updated at scenic overlooks.","Fifteen people return from Saint Orrin Overlook. Visitor counts become mandatory."),
+("2012","New guidance is issued on responding to public inquiries.","The events in New York make concealment more difficult and disbelief less common. Drainage is adopted as the preferred explanation."),
+("2014","Constance Amory is appointed Director.","Constance Amory is appointed Director. She requests every file on Edith Sorrel on her first day."),
+]
+FAQ=[
+("Does the Department manage national parks?","No. The Department supports land managers where specialized assistance is required.","No. The Department manages what is underneath, above or occasionally inside them."),
+("Why is an area closed?","Closures are made for visitor safety, maintenance or wildlife protection. Reasons are posted at each site and on the <a href=\"map.html\">closures map</a>.","The posted reason is never the reason. Refer to the case file."),
+("May I enter a closed area?","No. Closures apply to all visitors, at all times.","No. If a visitor has already entered, confirm that the same visitor has come out."),
+("Why have I not heard of the Department?","The Department’s work is largely administrative and rarely attracts attention.","This is the intended result."),
+("How are personnel hired?","Vacancies are filled from within the federal service. Applications are not accepted at this time.","Candidates are contacted by the Department. Several have been contacted before they were born."),
+("How do I report an unusual observation?","Use the <a href=\"report.html\">report form</a>. Do not touch, move or name the item.","Direct the witness to the <a href=\"report.html\">report form</a>, then to the parking lot."),
+]
+page("about.html","About the Department | Department of Anomalous Affairs","What the Department of Anomalous Affairs does and how it is organized.",f'''
+<section class="pagehead">
+  <div class="wrap">
+    <h1>About the Department</h1>
+    <p>{v("The Department of Anomalous Affairs is the federal agency responsible for the safe management of public lands affected by unusual conditions. It has operated within the U.S. Department of the Interior since 1947.","The Department of Anomalous Affairs is the federal agency responsible for extraordinary discoveries on American soil. It recovers what can be moved, guards what cannot, and conceals both.")}</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2 id="mission">Mission</h2>
+    <p>{v("The Department protects public lands that require specialized management. It identifies hazards, restricts access where necessary, preserves recovered objects, and provides the public with accurate and timely information.","The Department protects the public from what is found on public land, and protects what is found from the public. It identifies, secures, recovers and conceals. The fourth duty takes the most time.")}</p>
+    <dl class="facts">
+      <div><dt>Established</dt><dd>1947</dd></div>
+      <div><dt>Parent agency</dt><dd>U.S. Department of the Interior</dd></div>
+      <div><dt>Director</dt><dd><a href="office-director.html">Constance Amory</a></dd></div>
+      <div><dt>Personnel</dt><dd>{v("235 employees","235 employees, plus one")}</dd></div>
+      <div><dt>Organization</dt><dd>Office of the Director and four offices</dd></div>
+      <div><dt>{v("Areas under advisory","Sites under control")}</dt><dd>{v("Four","Five")}</dd></div>
+    </dl>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2 id="work">What the Department does</h2>
+{rows([(f"<h3>{a}</h3>",f"<p>{v(p,i)}</p>") for a,p,i in WORK])}
+  </div>
+</section>
+<section>
+  <div class="wrap two lead">
+    <div>
+      <h2 id="authority">Authority and jurisdiction</h2>
+      <p>The Department of the Interior oversees national parks, wildlife refuges and vast stretches of remote territory. {v("The Department carries out its duties within this jurisdiction.","Most anomalies occur in sparsely populated areas, where a road closure by a ranger is rarely questioned.")}</p>
+      <p>{v("Department personnel work alongside land managers in every region of the country. Visitors may encounter them during routine operations.","This jurisdiction serves as institutional cover. A park closure requires no press conference, and a wildlife survey accounts for most helicopters.")}</p>
+    </div>
+    <div class="panel">
+      <h2>Motto of the Department</h2>
+      <p lang="la"><em>In tenebris laboramus ut lucem protegamus</em></p>
+      <p>We work in the dark to protect the light. {v("The motto honors the Department’s work in cave conservation.","The motto does not refer to caves.")}</p>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2 id="history">History</h2>
+    <p>{v("The Department was created within the Department of the Interior after the Second World War, as public use of remote federal land increased.","The Department was created in 1947, after several federal agencies reported similar discoveries and each assumed that another was responsible.")}</p>
+{rows([(f"<h3>{a}</h3>",f"<p>{v(p,i)}</p>") for a,p,i in HISTORY])}
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2 id="offices">Offices of the Department</h2>
+{rows([(f'<h3><a href="office-{OS[n]}.html">{n}</a></h3>',f'<p>{t}</p>') for n,t in offices])}
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2 id="agencies">Relations with other agencies</h2>
+    <dl>
+      <dt>S.H.I.E.L.D.</dt><dd>{v("The Department has no record of a working relationship with this organization.","S.H.I.E.L.D. addressed threats to the world. The Department addresses what was already here. Prior notice was rarely given.")}</dd>
+      <dt>S.W.O.R.D.</dt><dd>{v("Inquiries concerning space should be directed to the appropriate agency.","Objects in the sky fall under S.W.O.R.D. authority. Upon landing on federal land, they become the property of the Department.")}</dd>
+      <dt>Damage Control</dt><dd>{v("Both agencies share a commitment to clean public spaces.","Damage Control cleans up what everyone saw. The Department cleans up what nobody can know was there.")}</dd>
+    </dl>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2 id="questions">Frequently asked questions</h2>
+    <dl>
+      {" ".join(f"<dt>{q}</dt> <dd>{v(p,i)}</dd>" for q,p,i in FAQ)}
+    </dl>
+  </div>
+</section>''')
+
+docs=[
+("r-51","Incident","The Cold Ferry object","1951","Alaska",f'''<p>At 06:40 a survey crew reported {r("a dark metal sphere")} above the refuge at about 900 feet. It cast {r("no shadow")}.</p><p>Two attempts to lower it by cable failed. The cable was {r("returned to us, neatly coiled")}.</p><p><strong>Finding:</strong> {v("Weather balloon.","Origin unknown. Object remains in place. Flight ceiling to be made permanent.")}</p>'''),
+("r-62","Survey","Harrow Basin audio survey","1962","Wyoming",f'''<p>Microphones were placed at six points around the basin for nine nights. All six recorded {r("the same voice")}, at the same volume, regardless of distance.</p><p>On the ninth night it {r("read out the names of the survey crew")}.</p><p><strong>Finding:</strong> {v("Wind.","Not wind. Tape 6 must not be played in a closed room.")}</p>'''),
+("r-74","Survey","Lantern Caves depth measurements","1974","New Mexico",f'''<p>The lower level measured 212 feet at the start of the week and {r("219 feet")} by Friday. Instruments were checked and found to be accurate.</p><p>The crew recommends {r("that nobody measure it again, as it seems to respond")}.</p><p><strong>Finding:</strong> {v("Measurement error.","Growth is linked to observation. Survey program ended.")}</p>'''),
+("r-88","Recovery","Item 88-014, found in a dry lakebed","1988","Nevada",f'''<p>A ranger recovered one {r("brass compass")} from the lakebed. It does not point north. It points to {r("whoever held it last")}.</p><p>Storage: {r("lead-lined drawer, facing the wall")}.</p><p><strong>Finding:</strong> {v("Lost property. No claim received.","Contained. Ranger’s request for transfer approved.")}</p>'''),
+("r-03","Incident","Saint Orrin missing tour group","2003","Utah",f'''<p>A party of fourteen left the overlook at 8:15 p.m. and returned at 8:20 p.m. with {r("fifteen people")}. All of them had {r("valid tickets")}.</p><p>All members of the party stated that nothing was wrong.</p><p><strong>Finding:</strong> {v("Clerical error at the ticket desk.","Additional individual not identified. Annual check-ins continue.")}</p>'''),
+("r-12","Guidance","Guidance on public inquiries","2012","All offices",f'''<p>Since the events in New York, the public has become more receptive to unusual explanations. Personnel are therefore directed to {r("make all ordinary explanations less interesting")}.</p><p>Approved topics: drainage, bats, permit backlogs. Retired topic: {r("swamp gas")}.</p><p><strong>Status:</strong> {v("Routine communications policy.","In force. Drainage remains the preferred explanation.")}</p>'''),
+]
+kinds=["Incident","Survey","Recovery","Guidance"]
+NO={c["rid"]:c["no"] for c in CS}
+SL={c["rid"]:c["slug"] for c in CS}
+dhtml="\n".join(f'''    <details class="doc" id="{i}" data-kind="{k}">
+      <summary><b>{t}</b><span class="meta">{k}, {y}, {p}<br>Case {NO[i]}</span></summary>
+      <div>{b}<p><a href="case-{SL[i]}.html">Open the full case file</a></p></div>
+    </details>''' for i,k,t,y,p,b in docs)
+page("records.html","Reading Room | Department of Anomalous Affairs","Released records of the Department of Anomalous Affairs.",f'''
+<section class="pagehead">
+  <div class="wrap">
+    <h1>Reading Room</h1>
+    <p>{v("The following records have been approved for public release. Certain details have been withheld to protect personal privacy.","The following records are unredacted. Personal privacy was not a factor in the original redactions.")}</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="filters">
+      <label>Search by name, place or case number<input type="search" id="q" autocomplete="off"></label>
+      <label>Type<select id="kind"><option value="">All types</option>{"".join(f"<option>{k}</option>" for k in kinds)}</select></label>
+    </div>
+    <p id="count" class="meta" role="status"></p>
+{dhtml}
+  </div>
+</section>''')
+
+seen=[("light","Light with no identifiable source"),("sound","Sound that appeared aware of the observer"),("object","Object inconsistent with its surroundings"),("animal","Animal of irregular appearance or conduct"),("time","Discrepancy in elapsed time")]
+page("report.html","Report a sighting | Department of Anomalous Affairs","Report an unusual sighting to the Department of Anomalous Affairs.",f'''
+<section class="pagehead">
+  <div class="wrap">
+    <h1>Submit a report</h1>
+    <p>{v("Members of the public may use this form to report an unusual observation. The Department will provide an explanation.","Witness intake form. The public response is shown in the public view. The Department’s assessment is shown here.")}</p>
+    <p class="meta">This form is part of the fiction. Nothing you choose is sent or saved.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <form id="report" novalidate>
+      <fieldset>
+        <label>Location of observation<select name="place"><option>National park</option><option>Wildlife refuge</option><option>Desert or dry lakebed</option><option>Cave or mine</option><option>Location not shown on any map</option></select></label>
+      </fieldset>
+      <fieldset>
+        <legend>Nature of observation (select all that apply)</legend>
+        <p class="error" id="error" role="alert" hidden>Select at least one observation to continue.</p>
+        {"".join(f'<label class="opt"><input type="checkbox" name="seen" value="{k}">{t}</label>' for k,t in seen)}
+      </fieldset>
+      <button class="button">Submit report</button>
+    </form>
+    <div id="result" class="panel" tabindex="-1" hidden>
+      <h2>{v("Your report has been reviewed","Case opened")}</h2>
+      <p>Case <strong id="case"></strong>, <span id="where"></span></p>
+      <ul class="plain" id="findings"></ul>
+      <p>{v("No further action is required. The Department thanks you for visiting your public lands.","Contact the witness within one hour. Use the drainage explanation.")}</p>
+    </div>
+  </div>
+</section>''')
+
+for o in OF:
+    page(f'office-{o["slug"]}.html',f'{o["name"]} | Department of Anomalous Affairs',f'{o["name"]}, Department of Anomalous Affairs.',O.body(o,OF,CS,v))
+page("search.html","Search results | Department of Anomalous Affairs","Search the Department of Anomalous Affairs.",f'''
+<section class="pagehead">
+  <div class="wrap">
+    <h1>Search results</h1>
+    <p id="search-count" role="status">Enter a name, place, office or case number in the search box.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <ol class="results" id="search-results"></ol>
+  </div>
+</section>''')
+page("404.html","Page not found | Department of Anomalous Affairs","Page not found.",f'''
+<section class="pagehead">
+  <div class="wrap">
+    <h1>{v("This page does not exist","This page no longer exists")}</h1>
+    <p>{v("The address may be incorrect, or the page may have been moved. The Department has no record of it.","It existed this morning. Do not ask where it went, and do not reload the page.")}</p>
+    <p><a class="button" href="index.html">Return to the home page</a></p>
+  </div>
+</section>''')
+import mappage
+page("map.html","Closures map | Department of Anomalous Affairs","Map of closures and advisories.",mappage.body(v))
+for c in CS:
+    page(f'case-{c["slug"]}.html',f'{c["title"]} | Department of Anomalous Affairs',f'Case file {c["no"]}: {c["title"]}.',C.render(c,v,CS))
+
+import mkindex
+mkindex.build()
