@@ -32,14 +32,14 @@ def extras(v):
     v("Harold Pruitt was appointed Director in 1998, after a career caring for museum collections.","Harold Pruitt was appointed Director in 1998 and has been present every day since."),
     v("Director Pruitt is known for an excellent attendance record.","Director Pruitt was late once, in 1999. The inventory that morning was one item short. The item was found in the passenger seat of Pruitt’s car, with the seat belt fastened.")]),
   more=table("Storage requirements",[
-    ("One item per room",v("Prevents accidental damage.","The first two items are now stored 900 miles apart. Each has turned to face the other.")),
-    ("Numbers, not names",v("Keeps the catalog consistent.","Items that are given names begin to answer to them.")),
-    ("Daily inspection",v("Confirms that each item is in good condition.","Confirms that every item is still there, and that there are no new ones.")),
+    ("One item per room",v("Each object has a room of its own. This prevents accidental damage and allows temperature and light to be set for the needs of each object.","The first two items are now stored 900 miles apart. Each has turned to face the other. When one was moved six feet to the left, so was the other. Nobody was in the second room.")),
+    ("Numbers, not names",v("Objects are referred to by catalog number in all records and conversations. This keeps the catalog consistent and avoids confusion between similar objects.","Items that are given names begin to answer to them. In 1994 a chair was called Gerald for a week. It took two years to stop.")),
+    ("Daily inspection",v("Every object is inspected once a day, including weekends and holidays. Staff check its condition, the temperature of the room and the locks, and sign a log.","Confirms that every item is still there, and that there are no new ones. The log has a space for each item and one blank space at the end. Check the blank space first.")),
   ])+table("Selected holdings",[
-    ("Brass compass",v("Recovered in 1988. Held as <a href=\"case-lakebed-compass.html\">lost property</a>.","Item 88-014. Checked at 8:17 each evening. Refer to the <a href=\"case-lakebed-compass.html\">case file</a>.")),
-    ("Black umbrella",v("Recovered in 1996. In good condition.","Always wet. On the one day it was dry, the building flooded.")),
-    ("Framed photograph",v("A group portrait. The people shown have not been identified.","Recovered in 1961. It shows the current staff of this office. Two people in it have not been hired yet.")),
-    ("Wall clock",v("No longer keeps accurate time.","Keeps accurate time for somewhere else.")),
+    ("Brass compass",v("A pocket compass with a brass case, recovered in 1988 from a dry lakebed. It is in working order and shows light wear. Held as <a href=\"case-lakebed-compass.html\">lost property</a>.","Item 88-014. It does not point north. It is checked at 8:17 each evening and has given the same bearing since October 11, 2003. Nobody is permitted to hold it, however much it seems to suggest it. Refer to the <a href=\"case-lakebed-compass.html\">case file</a>.")),
+    ("Black umbrella",v("A full-length umbrella with a wooden handle, recovered in 1996. The fabric and frame are in good condition. No owner has been identified.","Always wet. The room has a drain. On the one day the umbrella was dry, the building flooded. It is now checked before the weather forecast.")),
+    ("Framed photograph",v("A group portrait in a plain wooden frame, recovered in 1961. The people shown have not been identified, and the photographer is unknown. The glass has been replaced once.","Recovered in 1961. It shows the current staff of this office. Two people in it have not been hired yet. One of them applied in October. The interview was described as a formality.")),
+    ("Wall clock",v("An electric wall clock from a public building. It no longer keeps accurate time and has not been repaired, in order to preserve its original parts.","Keeps accurate time for somewhere else. It is not plugged in. Twice a year it changes by an hour, on dates that are not used in any country.")),
   ]),
   say2=v("Most of our collection is not on display. We hope you will take our word for it.","Walk between storage rooms. Do not run. It encourages them.")),
 "survey-and-mapping":dict(
@@ -47,13 +47,13 @@ def extras(v):
     v("Walter Bexley was appointed Acting Director in 1991 and is the longest-serving acting director in the Department’s history.","Edith Sorrel joined the Department as a junior surveyor. She led the Harrow Basin survey in 1962 and was chief surveyor by 1974. She has been on leave since May 10 of that year."),
     v("Under Acting Director Bexley, the office has maintained the Department’s historical survey records.","Walter Bexley carries out her duties and completes her performance review each year. The most recent one was returned with corrections.")]),
   more=table("Survey standards",[
-    ("Measure once",v("Reduces cost and wear on equipment.","Some places change to fit the second answer.")),
-    ("Work in pairs",v("Working in pairs is good safety practice.","Introduced on May 11, 1974.")),
-    ("Return all equipment",v("Shared equipment must be available to others.","One line has been signed out since 1974. It is still in use.")),
+    ("Measure once",v("Each distance is measured once, by a trained pair, using equipment that has been tested that week. This reduces cost, wear on equipment and disturbance to wildlife.","Some places change to fit the second answer. The first measurement is a question. The second is a suggestion.")),
+    ("Work in pairs",v("Surveyors always work in pairs. Working in pairs is good safety practice and allows one person to record while the other measures.","Introduced on May 11, 1974, one day late. Pairs are tied together below ground. The knot is taught in the first week. Edith Sorrel invented it, and nobody has improved it.")),
+    ("Return all equipment",v("Equipment is signed out at the start of a survey and returned at the end. Shared equipment must be cleaned, checked and available to others by the following morning.","One line has been signed out since 1974. It is still in use. The equipment register considers it overdue and sends a reminder each May. In 2016 the reminder came back, initialed.")),
   ])+table("Map corrections",[
-    ("Lantern Caves",v("The lower level is no longer shown on visitor maps.","The lower level was removed. Any depth printed would be wrong by the time it was read.")),
-    ("Saint Orrin Overlook",v("The sunset viewpoint symbol has been removed.","The river was removed. It is there only after dark.")),
-    ("Harrow Basin",v("Markers from an earlier survey have been removed.","All six microphone positions were removed. Microphone 3 is now in storage. It is still recording.")),
+    ("Lantern Caves",v("The lower level is no longer shown on visitor maps because it is closed all year. The map now shows the upper galleries, the entrance and the parking area.","The lower level was removed. Any depth printed would be wrong by the time it was read. An early draft showed a staircase. There is no staircase. Crews have been asked not to look for it.")),
+    ("Saint Orrin Overlook",v("The sunset viewpoint symbol has been removed because the overlook closes before dusk in winter. Parking and the paved path are still shown.","The river was removed. It is there only after dark. The bridge was also removed. It was never on any map, but visitors kept asking where it led.")),
+    ("Harrow Basin",v("Markers from an earlier survey have been removed from the map to avoid confusion with trail signs. Access roads are shown as closed until further notice.","All six microphone positions were removed. Microphone 3 is now in storage. It is still recording. The basin is drawn slightly smaller than it is, to discourage interest.")),
   ]),
   say2=v("If the trail and the map disagree, please turn back and let us know.","Last week her pencil was shorter than it was the week before. I have ordered more.")),
 "public-information":dict(
@@ -61,11 +61,11 @@ def extras(v):
     v("June Whitlock joined the Department as a records officer and was appointed Director in 2003.","June Whitlock identified the fifth name on tape 6 in 1988, while working as a records officer. The appointment as Director followed in 2003."),
     v("Director Whitlock oversees all public statements and the review of records for release.","Director Whitlock keeps a second telephone on the desk. It is not connected. It has rung seven times.")]),
   more=table(v("Terms used in notices","Approved explanations"),[
-    ("Drainage",v("Water may collect in low areas after rain. Please use another route.","First choice since 2012. Suitable for any incident, including those indoors.")),
-    ("Trail maintenance",v("Personnel are repairing a path or its surroundings.","Suitable for long closures. The longest so far has lasted sixty-four years.")),
-    ("Nesting birds",v("Birds in the area should not be disturbed.","In use at Cold Ferry since 1951. No nests have been found there.")),
-    ("Roosting bats",v("Bats are resting and should not be disturbed.","The current roosting season at Lantern Caves began in 1974.")),
-    ("Weather balloon",v("A balloon used to measure conditions in the air.","Used 212 times as of 2012. Do not use twice in the same town on the same day.")),
+    ("Drainage",v("Water may collect in low areas after rain and make paths unsafe. Areas affected by drainage work are closed until the ground has dried. Please use another route.","First choice since 2012. Suitable for any incident, including those indoors. It has been used at a site with no water, no slope and no ground. There were no further questions.")),
+    ("Trail maintenance",v("Personnel are repairing a path or its surroundings. This may include clearing trees, replacing signs or improving the surface. Longer projects are reviewed every year.","Suitable for long closures. The longest so far has lasted sixty-four years. When a visitor remarks on the length, agree with them and mention funding.")),
+    ("Nesting birds",v("Birds in the area are nesting and should not be disturbed. Nesting areas may be closed to walkers, boats and aircraft. Visitors should keep dogs on a leash nearby.","In use at Cold Ferry since 1951. No nests have been found there. No birds have been found there either. Birdwatchers are sent to a different lake, which is excellent.")),
+    ("Roosting bats",v("Bats rest in caves for much of the year and can be harmed by noise, light and movement. Caves may be closed for a season to protect them.","The current roosting season at Lantern Caves began in 1974. The actual bats left the same week. They have moved to a cave eleven miles away and appear to be happier.")),
+    ("Weather balloon",v("A balloon used to measure temperature, pressure and wind. Weather balloons may appear bright or slow-moving, especially at sunset, and are often reported by visitors.","Used 212 times as of 2012. Do not use twice in the same town on the same day. An actual weather balloon was reported in 2015. It took six weeks to establish what it was.")),
   ]),
   say2=v("If an answer seems short, it is because there is nothing more to say.","She has started asking what day it is as well.")),
 }
@@ -74,15 +74,15 @@ def director(v):
     bio=[v("Constance Amory was appointed Director in 2014, following a career in federal land management and records administration. She is the fourth person to lead the Department.","Constance Amory was appointed Director in 2014. On her first day, she requested every file on Edith Sorrel. She returned all but one."),
       v("Under her direction, the Department has expanded the <a href=\"records.html\">Reading Room</a> and begun a review of its historical records, some of which date to 1947.","The archive has asked for the remaining file eleven times. Each time, she replies that she is still reading it. It was four pages long when she signed it out.")]
     priorities=[
-      ("Visitor safety",v("Complete scheduled maintenance at Harrow Basin and reopen the area when conditions allow.","All offices will be staffed on March 9. Leave will not be approved for that date. See <a href=\"notices.html#n-2026-19\">alert 2026-19</a>.")),
-      ("Historical records",v("Continue the review of records from the Department’s first decades.","Find out who has been adding to them.")),
-      ("Accurate counts",v("Improve visitor counts at sites with limited daylight hours.","Improve personnel counts. The total has been one too high since 1974.")),
+      ("Visitor safety",v("The first priority is to complete scheduled maintenance at Harrow Basin and reopen the area when conditions allow. Crews at all sites will also receive updated safety training in the spring.","All offices will be staffed on March 9. Leave will not be approved for that date. Personnel should know the location of the nearest exit and should not use it unless told to. See <a href=\"notices.html#n-2026-19\">alert 2026-19</a>.")),
+      ("Historical records",v("The Department will continue its review of records from its first decades. Files that are no longer sensitive will be considered for release in the <a href=\"records.html\">Reading Room</a>.","Find out who has been adding to the historical records. The additions are accurate, well written and sometimes early. Do not discourage them.")),
+      ("Accurate counts",v("Visitor counts will be improved at sites with limited daylight hours. Better counts help crews find overdue visitors quickly and plan staffing for busy periods.","Improve personnel counts. The total has been one too high since 1974. The purpose is no longer to correct it. The purpose is to find out where the extra one sits.")),
     ]
     past=[
-      ("1947 to 1959",v("<strong>Warren Tolliver.</strong> Organized the Department and opened its first three field sites.","<strong>Warren Tolliver.</strong> Wrote the first rule: do not name anything. Retired after breaking it.")),
-      ("1959 to 1971",v("Records for this period are being updated.","The second director is not discussed. The portrait was taken down in 1971. The outline on the wall has been painted over nine times.")),
-      ("1971 to 2014",v("<strong>Margaret Ostrander.</strong> Introduced the case numbering system and visitor-count procedures.","<strong>Margaret Ostrander.</strong> Served for forty-three years. Her age was recorded as 58 at appointment and 58 at retirement.")),
-      ("2014 to present",v("<strong>Constance Amory.</strong> Expanded the Reading Room.","<strong>Constance Amory.</strong> Asked about the portrait once.")),
+      ("1947 to 1959",v("<strong>Warren Tolliver.</strong> Organized the Department, hired its first nine employees and opened its first three field sites. Also introduced the public notice system.","<strong>Warren Tolliver.</strong> Wrote the first rule: do not name anything. Retired after breaking it. What was named is not recorded. It is recorded that it came.")),
+      ("1959 to 1971",v("Records for this period are being updated and will be added when the work is complete. Several of the Department’s current procedures date from these years.","The second director is not discussed. The portrait was taken down in 1971. The outline on the wall has been painted over nine times. The ninth coat was a different color, and so is the outline.")),
+      ("1971 to 2014",v("<strong>Margaret Ostrander.</strong> The Department’s longest-serving Director. Introduced the case numbering system and visitor-count procedures, and opened the Reading Room.","<strong>Margaret Ostrander.</strong> Served for forty-three years. Her age was recorded as 58 at appointment and 58 at retirement. There was a cake. It had 58 candles, and she asked for no more.")),
+      ("2014 to present",v("<strong>Constance Amory.</strong> Expanded the Reading Room, began the review of historical records and introduced annual reporting.","<strong>Constance Amory.</strong> Asked about the portrait once. She was told, and has not asked again. She has since had the hallway lights replaced.")),
     ]
     return dict(
       bio=bio_section("About the Director",bio),

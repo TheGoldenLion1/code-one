@@ -17,7 +17,7 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 ## Voice
 
 - Public view: formal, dull, reassuring. Trail maintenance, nesting birds, drainage. Be thorough: say who does it,
-  how, how often and what happens next. Short labels feel empty. The Field Operations page is the model.
+  how, how often and what happens next. Short labels feel empty. The office pages are the model.
 - Cleared view: clipped internal memos. State the strange thing plainly and never explain it.
 - The humor comes from understatement. Staff notes are the only informal, personal writing.
 - The Department makes rules after something goes wrong, not before.
@@ -94,6 +94,12 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - Dufresne has asked to be at the Harrow Basin fence on March 9, 2027. Amory has not replied.
 - At Lantern Caves, somebody occasionally pulls Edith's line very gently and is pulled back just as gently.
 - The Cold Ferry post has been handed from observer to observer since 1951. Each leaves a letter: bring a chair.
+- Payroll prints 236 pay slips for 235 employees, and the last one is collected.
+- Pencil use in the survey archive has been rising since December 14, when the countdown began.
+- An early Lantern Caves map showed a staircase that does not exist. A bridge appears at Saint Orrin after dark.
+- The equipment reminder sent to Edith each May came back in 2016, initialed.
+- Whitlock's second telephone was delivered the week of the Saint Orrin incident. Nobody ordered it.
+- Two people have described objects that had not been found yet. Both were right.
 - Edith's shifts on the duty roster come back marked as worked. The eleventh surveyor is paired with her.
 - Eight records have been released, but Public Information remembers approving six.
 - Three storage rooms have a lock on the inside that the Department did not install.
