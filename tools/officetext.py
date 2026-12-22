@@ -229,7 +229,7 @@ TEXT={
  ("The headquarters building has been in use since 1947 and has been extended several times. Its age means that regular inspection is important. Staff check every floor each week and keep plans of the building up to date.",
   "The headquarters building has been in use since 1947. It has been extended four times. We carried out three of them. Every floor is inspected each week, and the plans are corrected in pencil, because ink was found to annoy it."),
  ("The office also supports field sites. It supplies stoves, lamps, furniture and tools, and sends an engineer when something needs to be repaired. Requests are usually completed within five working days.",
-  "The office also supplies the field sites. The most common request is for chairs. Cold Ferry has eleven and has asked for another. The most important item is the kettle. There is one at every site, there is always a spare, and at Lantern Caves it has never been allowed to run dry."),
+  "The office also supplies the field sites. The most common request is for chairs. Cold Ferry has twelve and has asked for another. The most important item is the kettle. There is one at every site, there is always a spare, and at Lantern Caves it has never been allowed to run dry."),
  ],duties_intro=("The office has four main responsibilities. Together they keep the Department’s buildings safe, warm and in good repair.","The office has four standing duties. All of them are carried out politely. The building responds to tone."),
  duties=[
  ("Building repairs","Staff repair roofs, floors, plumbing and lighting in all Department buildings. Urgent faults are dealt with on the same day, and others are added to a schedule. Contractors are used for large projects and are always accompanied.",

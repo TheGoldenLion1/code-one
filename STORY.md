@@ -162,6 +162,16 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - Owen Marsh joined in 2004 and has a key labeled OWEN that fits no door so far. Do not reveal what it opens.
 - A left glove has been handed in every spring since 1975. It is always the same glove.
 
+## Staff page
+
+- Everyone on it is one of the 235. Directors get one line each. Edith's profile is in the cleared view only, in pencil.
+- Marian Tate, payroll. Elias Kwan, Cold Ferry observer (twelve chairs). Josie Ortega, night watch at Lantern Caves, who was there in 2018 when
+  the other watcher vanished. "Seven", Harrow Basin perimeter, on shift March 2, 2027, when the count reaches seven. Bernard Oyelaran, night storage.
+  Priya Nair, the eleventh surveyor, who is paired with Edith. Tom Hadley, the inspector from Bitter Fork Trail. Denise Fowler, the 2012 caller who was
+  told the truth. Samuel Reyes, visitor care. Gwen Abbott, supply driver.
+- Edith asks Josie how the book ends. The September 2026 group photograph has one extra person in it, at the back, holding a lamp.
+- A long ladder has been added to the supply list in pencil. Nobody has asked for it yet.
+
 ## Records requests and reports
 
 - 2026 requests: 71 no matching record, 58 under review, 34 withheld, 1 referred to the Director. Total 164.

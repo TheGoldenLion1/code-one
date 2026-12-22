@@ -370,3 +370,6 @@ p+.letter{margin-top:2.25rem}
 .annual .rowtext{display:block;font-weight:400;font-size:.94rem;color:var(--muted)}
 .annual .rows+p{margin-top:1.25rem}
 .compare thead th:not(:first-child){text-align:right}
+.profile h3{margin:1.25rem 0 .25rem;font-size:1.02rem}.profile h3+p{margin-top:0}.profile .pencil{margin-top:0}
+.profile .memo h3{margin-top:0}
+.rows+.letter{margin-top:2.75rem}

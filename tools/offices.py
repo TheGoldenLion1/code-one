@@ -200,6 +200,10 @@ def body(o,all_,cs,v,desc):
         <h2>Other offices</h2>
         <ul class="sidelist">{others}</ul>
       </div>
+      <div class="panel">
+        <h2>Our people</h2>
+        <ul class="sidelist"><li><a href="staff.html">Meet our staff</a></li></ul>
+      </div>
     </div>
   </div>
 </section>'''
