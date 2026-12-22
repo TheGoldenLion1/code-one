@@ -139,11 +139,14 @@ selectMapSite(mapChoice);
 
 // Small-screen menu. Without JavaScript the links are always shown (the "js" class is set in <head>).
 const menuButton = document.querySelector(".menu");
-const setMenu = open => menuButton.setAttribute("aria-expanded", String(open));
+function setMenu(open) {
+  menuButton.setAttribute("aria-expanded", String(open));
+  root.classList.toggle("menu-open", open);
+}
 menuButton.addEventListener("click", () => setMenu(menuButton.getAttribute("aria-expanded") !== "true"));
 document.querySelector("#menu-links").addEventListener("click", () => setMenu(false));
-document.querySelector(".mainnav").addEventListener("keydown", event => {
-  if (event.key === "Escape") { setMenu(false); menuButton.focus(); }
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && root.classList.contains("menu-open")) { setMenu(false); menuButton.focus(); }
 });
 
 // Site search. search.html loads search-index.js, which holds the text of every page.
@@ -151,22 +154,23 @@ document.querySelector(".mainnav").addEventListener("keydown", event => {
 const siteInput = document.querySelector("#site-q");
 function runSearch(query) {
   const list = document.querySelector("#search-results");
+  if (list) root.classList.add("show-search");
   if (!list || typeof searchIndex === "undefined") return;
   const count = document.querySelector("#search-count");
   const terms = query.toLowerCase().split(/\s+/).filter(Boolean);
   list.replaceChildren();
   list.dataset.query = query;
   if (!terms.length) {
-    count.textContent = "Enter a name, place, office or case number in the search box above.";
+    count.textContent = "Enter a name, place, office or case number in the search box.";
     return;
   }
   const view = root.dataset.view === "cleared" ? "int" : "pub";
   const hits = searchIndex.map(page => {
     const head = `${page.title} ${page.kind}`.toLowerCase();
-    const body = page[view].toLowerCase();
+    const body = `${page[view]} ${page[view + "Facts"]}`.toLowerCase();
     if (!terms.every(term => head.includes(term) || body.includes(term))) return null;
     const score = terms.reduce((sum, term) =>
-      sum + (head.includes(term) ? 20 : 0) + Math.min(body.split(term).length - 1, 5), 0);
+      sum + (head.includes(term) ? 20 : 0) + Math.min(body.split(term).length - 1, 5), page.kind === "Page" ? 0 : 5);
     return { page, score };
   }).filter(Boolean).sort((a, b) => b.score - a.score);
   count.textContent = hits.length
@@ -188,8 +192,10 @@ function runSearch(query) {
 function excerpt(text, terms) {
   const lower = text.toLowerCase();
   const found = terms.map(term => lower.indexOf(term)).filter(at => at >= 0);
-  let start = Math.max(0, (found.length ? Math.min(...found) : 0) - 60);
-  if (start) start = text.indexOf(" ", start) + 1;
+  const at = found.length ? Math.min(...found) : 0;
+  let start = Math.max(0, text.lastIndexOf(". ", at) + 1);
+  if (at - start > 120) start = text.indexOf(" ", at - 60);
+  if (start) start++;
   let end = Math.min(text.length, start + 190);
   if (end < text.length) end = text.lastIndexOf(" ", end);
   const passage = (start ? "… " : "") + text.slice(start, end) + (end < text.length ? " …" : "");
@@ -210,3 +216,10 @@ if (document.querySelector("#search-results")) {
   viewButton.addEventListener("click", () =>
     runSearch(document.querySelector("#search-results").dataset.query || ""));
 }
+
+// "View the complete copy" on public case files switches to the cleared view.
+document.querySelectorAll(".clearlink").forEach(button => button.addEventListener("click", () => {
+  viewButton.click();
+  viewButton.focus();
+  scrollTo(0, 0);
+}));

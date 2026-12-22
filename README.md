@@ -17,4 +17,6 @@ the truth (`class="int"`). The **See the cleared view** button switches between 
 - State outlines on the map come from U.S. Census data via us-atlas (ISC license)
 - `search.html`, `search-index.js`: site search and the page text it uses.
   If you change the wording on a page, update `search-index.js` to match
+- `404.html`: shown for mistyped addresses. If the repository is renamed, update the
+  address in its `<base>` tag and in the `og:` tags on every page
 - `assets/`: seal and fonts (Public Sans, Merriweather and Courier Prime, open licensed)
