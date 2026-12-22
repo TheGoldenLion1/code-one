@@ -367,3 +367,6 @@ p+.letter{margin-top:2.25rem}
 .pencil{display:block;margin-top:.6rem;font:italic 400 1.05rem/1.5 Merriweather,Georgia,serif;color:var(--muted)}
 .bypencil :is(th,td){font:italic 400 1.02rem/1.5 Merriweather,Georgia,serif;color:var(--muted)}
 .hiddenfile{max-width:52rem}.hiddenfile h2{margin-top:2rem}.hiddenfile h2:first-child{margin-top:0}.hiddenfile .memo{margin-top:2rem}
+.annual .rowtext{display:block;font-weight:400;font-size:.94rem;color:var(--muted)}
+.annual .rows+p{margin-top:1.25rem}
+.compare thead th:not(:first-child){text-align:right}

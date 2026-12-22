@@ -75,6 +75,11 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - Eight records have been released.
 - 2026 annual report: 1,204 reports received, 164 records requests (163 denied), 419 objects in storage.
   In the cleared view every table is off by exactly one. Amory suspects the difference is Edith.
+  It was off by one in 2025 as well. It is the same one.
+- 2025 figures: 1,187 reports, 151 requests, 17 notices, 412 objects, 234 employees.
+- Seven objects were recovered in 2026: a chair, a pocket watch, a garden gate, a rowing boat, a mailbox, a winter coat and a piano.
+  An eighth is in storage. Nobody recovered it, and its room is locked from the inside.
+- A 2027 annual report is already in the archive. It is one page long, and its tables add up.
 
 ## Marvel events (interagency letters)
 

@@ -1,5 +1,6 @@
 """The 2026 annual report. Every public table must add up. Every cleared table must not,
 and the note under it says why. The checks at the bottom of tables() enforce both."""
+import annualtext as X
 def num(x): return f"{x:,}"
 def tables():
     # id, title, columns, rows (label, public, cleared; public None means cleared view only), printed total (public, cleared), note
@@ -24,27 +25,36 @@ def tables():
         assert sum(r[1] or 0 for r in rows)==p,(i,"public table must add up")
         assert sum(r[2] for r in rows)!=c,(i,"cleared table must not add up")
     return T
-MONTHS=[
-("March","Harrow Basin is closed for trail maintenance.","The hum at Harrow Basin resumes after sixty-three years."),
-("June","Summer tours of Lantern Caves begin.","The lower level of Lantern Caves deepens by four inches because of a telephone."),
-("August","The flight restriction at Cold Ferry is renewed.","Two cables tie themselves at Cold Ferry, seventy-five years late."),
-("October","The annual visitor survey is completed at Saint Orrin.","One of fifteen visitors ties a knot. The interviewer cannot say which."),
-("December","Two records are added to the Reading Room. The Harrow Basin closure is extended.","The voice at Harrow Basin begins to count. Two records are released by nobody."),
-]
 def page(v,notices):
     same=lambda p,c:p if p==c else v(p,c)
     T=tables(); out=""
+    paras=lambda L:" ".join(f"<p>{v(*x)}</p>" for x in L)
+    rows3=lambda L:'<ul class="rows">'+"".join(f"<li><h3>{a}</h3><p>{v(p,c)}</p></li>" for a,p,c in L)+"</ul>"
+    label=lambda a:f'{a} <span class="rowtext">{v(*X.ROWS[a])}</span>'
+    find=lambda L,ids:next(r for r in L if r[0]==ids)
+    assert len(X.RECOVERED)==find(find(T,"collections")[3],"Recovered during the year")[1]
+    last={a:(x,y) for a,x,y in X.COMPARE}
+    assert last["Objects in storage"]==(num(find(find(T,"collections")[3],"In storage on January 1")[1]),num(find(T,"collections")[4][0]))
+    assert last["Employees"][1]==num(find(T,"staff")[4][0]) and last["Reports received"][1]==num(find(T,"reports")[4][0]) and last["Public notices"][1]==str(notices)
+    recovered='<ul class="rows">'+"".join(f'<li><div><h3>{n}</h3><p class="meta">{m}, {s}</p></div><p>{v(p,c)}</p></li>' for m,s,n,p,c in X.RECOVERED)+'<li class="int"><div><h3>{2}</h3><p class="meta">{0}. {1}</p></div><p>{4}</p></li></ul>'.format(*X.EXTRA)
+    after=dict(collections=f'''
+      <h2 id="recovered">Objects recovered in 2026</h2>
+      <p>{v("The retrieval team collected seven objects during the year. Each was cleaned, photographed and given a catalog number before being placed in storage.","The retrieval team collected seven objects. Each has been given a room and turned to face the wall. None of them has complained so far, apart from the piano.")}</p>
+      {recovered}''')
     for i,t,col,rows,(p,c),note in T:
-        body="".join(f'<tr class="int"><th scope="row">{a}</th><td>{num(y)}</td></tr>' if x is None else f'<tr><th scope="row">{a}</th><td>{same(num(x),num(y))}</td></tr>' for a,x,y in rows)
+        body="".join(f'<tr class="int"><th scope="row">{label(a)}</th><td>{num(y)}</td></tr>' if x is None else f'<tr><th scope="row">{label(a)}</th><td>{same(num(x),num(y))}</td></tr>' for a,x,y in rows)
         out+=f'''
       <h2 id="{i}">{t}</h2>
+      {paras(X.INTRO[i])}
       <table>
         <thead><tr><th scope="col">Category</th><th scope="col">{col}</th></tr></thead>
         <tbody>{body}</tbody>
         <tfoot><tr><th scope="row">Total</th><td>{same(num(p),num(c))}</td></tr></tfoot>
       </table>
-      <p class="meta tablenote">{v("Note: "+note[0],"Note: "+note[1])}</p>'''
-    toc=[("message","Message from the Director"),("year","The year in review")]+[(i,t.replace(" (percent)","")) for i,t,*_ in T]+[("requests","Records requests")]
+      <p class="meta tablenote">{v("Note: "+note[0],"Note: "+note[1])}</p>{after.get(i,"")}'''
+    toc=[("message","Message from the Director"),("year","The year in review"),("goals","Goals for 2026")]
+    for i,n,*_ in T: toc+=[(i,n.replace(" (percent)",""))]+([("recovered","Objects recovered in 2026")] if i=="collections" else [])
+    toc+=[("requests","Records requests"),("compare","Compared with 2025"),("ahead","The year ahead"),("method","How the figures are prepared")]
     return f'''
 <section class="pagehead casehead">
   <div class="wrap">
@@ -71,15 +81,29 @@ def page(v,notices):
     <div class="office-main">
       <div class="panel memo message" id="message">
         <h2>{v("Message from the Director","Note from the Director")}</h2>
-        <p>{v("I am pleased to report another year in which nothing of note occurred. The Department answered every report it received and kept every closed area closed.","The tables in this report do not add up. I have checked them three times. They are each off by one, and they were off by one last year.")}</p>
-        <p>{v("I thank our personnel for work that most people will never hear about.","Please stop correcting them. I would like to see what happens if she is counted.")}</p>
+        {paras(X.MESSAGE)}
         <p class="meta">Constance Amory, Director</p>
       </div>
       <h2 id="year">The year in review</h2>
-      <ul class="rows">{"".join(f"<li><h3>{m}</h3><p>{v(p,c)}</p></li>" for m,p,c in MONTHS)}</ul>
-      <p>{v(f"The Department issued {notices} public notices during the year. Those of general interest are listed under <a href='notices.html'>Notices</a>.",f"The Department issued {notices} public notices during the year. The ones that could be explained are listed under <a href='notices.html'>Internal alerts</a>.")}</p>{out}
+      {rows3(X.MONTHS)}
+      <p>{v(f"The Department issued {notices} public notices during the year. Those of general interest are listed under <a href='notices.html'>Notices</a>.",f"The Department issued {notices} public notices during the year. The ones that could be explained are listed under <a href='notices.html'>Internal alerts</a>.")}</p>
+      <h2 id="goals">Goals for 2026</h2>
+      <p>{v("The Department sets goals at the start of each year and reports on them here. Four of the five goals for 2026 were met.","Goals are set in January, before anybody knows what kind of year it is going to be.")}</p>
+      <ul class="rows">{"".join(f'<li><div><h3>{g}</h3><p class="meta">{same(*r)}</p></div><p>{v(*d)}</p></li>' for g,r,d in X.GOALS)}</ul>{out}
       <h2 id="requests">Records requests</h2>
-      <p>{v("The Department received 164 requests for records and responded to all of them. See <a href='records-requests.html'>Records Requests</a>.","The Department received 164 requests for records and denied 163. The last one is for a file on Edith Sorrel, in her handwriting. It has been with the Director since it arrived. See <a href='records-requests.html'>Records Requests</a>.")}</p>
+      {paras(X.REQUESTS)}
+      <h2 id="compare">Compared with 2025</h2>
+      <p>{v(*X.COMPARE_TEXT)}</p>
+      <table class="compare">
+        <thead><tr><th scope="col">Category</th><th scope="col">2025</th><th scope="col">2026</th></tr></thead>
+        <tbody>{"".join(f'<tr><th scope="row">{a}</th><td>{x}</td><td>{y}</td></tr>' for a,x,y in X.COMPARE)}</tbody>
+      </table>
+      <p class="meta tablenote">{v(*X.COMPARE_NOTE)}</p>
+      <h2 id="ahead">The year ahead</h2>
+      {rows3(X.AHEAD)}
+      <p>{v(*X.AHEAD_NOTE)}</p>
+      <h2 id="method">How the figures are prepared</h2>
+      {rows3(X.METHOD)}
     </div>
   </div>
 </section>'''

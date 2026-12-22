@@ -24,6 +24,7 @@ from the `main` branch. No installs are needed.
 - `tools/notices.py`: public notices. Add new ones at the top of the list
 - `tools/annual.py`: the 2026 annual report. Public totals must add up and cleared totals must not;
   the build stops if either is wrong
+- `tools/annualtext.py`: the longer text of the annual report
 - `tools/handbook.py`: the employee handbook
 - `tools/interagency.py`: letters to and from the other Marvel agencies
 - `tools/hiddenfile.py`: the hidden file on Edith and the clues that lead to it (spoilers)
