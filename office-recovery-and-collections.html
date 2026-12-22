@@ -8,6 +8,7 @@
   <link rel="icon" href="assets/favicon.png">
   <link rel="stylesheet" href="style.css">
   <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("doa-view")==="cleared")document.documentElement.dataset.view="cleared"}catch{}</script>
+  
   <script src="script.js" defer></script>
 </head>
 <body>
@@ -22,6 +23,7 @@
       <img src="assets/seal-small.webp" alt="" width="60" height="60">
       <span><b>Department of Anomalous Affairs</b><span>U.S. Department of the Interior</span></span>
     </a>
+    <form class="sitesearch" action="search.html" role="search"><label class="sr" for="site-q">Search the site</label><input id="site-q" type="search" name="q" placeholder="Search" autocomplete="off"><button type="submit">Search</button></form>
     <button class="view" type="button"><span class="orb" aria-hidden="true"></span><span class="pub">See the cleared view</span><span class="int"> Return to public view</span></button>
   </div>
 </header>

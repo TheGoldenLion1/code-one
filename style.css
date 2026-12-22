@@ -187,3 +187,16 @@ h2[id],section[id]{scroll-margin-top:1rem}
 /* Cleared case files look typed */
 [data-view=cleared] :is(.facts dd,.timeline p,.memo p,.formline){font-family:"Courier Prime","Courier New",monospace}
 [data-view=cleared] .timeline .reveal{font-weight:700}
+
+/* Site search */
+.sitesearch{display:flex;min-width:0;flex:0 1 17rem}
+.sitesearch input{flex:1;min-width:0;width:auto;margin:0;min-height:44px;padding:.4rem .7rem;background:#fff;color:#17212b;border:1px solid #fff;border-radius:4px 0 0 4px}
+.sitesearch input::placeholder{color:#59656e;opacity:1}
+.sitesearch button{font:inherit;font-size:.95rem;font-weight:700;min-height:44px;padding:.4rem .9rem;background:var(--gold);color:#0b192b;border:0;border-radius:0 4px 4px 0;cursor:pointer}
+@media(max-width:51.99rem){.sitesearch{order:3;flex:1 1 100%}}
+.results{list-style:none;margin:0;padding:0}
+.results li{padding:1.1rem 0;border-bottom:1px solid var(--line)}
+.results li:first-child{padding-top:0}
+.results a{font-size:1.15rem;font-weight:700}
+.results p{margin:.2rem 0;overflow-wrap:anywhere}
+mark{background:#f6e3b8;color:#17212b;padding:0 .1em}

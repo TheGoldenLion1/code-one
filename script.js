@@ -145,3 +145,68 @@ document.querySelector("#menu-links").addEventListener("click", () => setMenu(fa
 document.querySelector(".mainnav").addEventListener("keydown", event => {
   if (event.key === "Escape") { setMenu(false); menuButton.focus(); }
 });
+
+// Site search. search.html loads search-index.js, which holds the text of every page.
+// Only the text for the current view is searched, so public results reveal nothing.
+const siteInput = document.querySelector("#site-q");
+function runSearch(query) {
+  const list = document.querySelector("#search-results");
+  if (!list || typeof searchIndex === "undefined") return;
+  const count = document.querySelector("#search-count");
+  const terms = query.toLowerCase().split(/\s+/).filter(Boolean);
+  list.replaceChildren();
+  list.dataset.query = query;
+  if (!terms.length) {
+    count.textContent = "Enter a name, place, office or case number in the search box above.";
+    return;
+  }
+  const view = root.dataset.view === "cleared" ? "int" : "pub";
+  const hits = searchIndex.map(page => {
+    const head = `${page.title} ${page.kind}`.toLowerCase();
+    const body = page[view].toLowerCase();
+    if (!terms.every(term => head.includes(term) || body.includes(term))) return null;
+    const score = terms.reduce((sum, term) =>
+      sum + (head.includes(term) ? 20 : 0) + Math.min(body.split(term).length - 1, 5), 0);
+    return { page, score };
+  }).filter(Boolean).sort((a, b) => b.score - a.score);
+  count.textContent = hits.length
+    ? `${hits.length} ${hits.length === 1 ? "result" : "results"} for “${query.trim()}”`
+    : `No results for “${query.trim()}”. The Department can neither confirm nor deny that such records exist.`;
+  for (const { page } of hits) {
+    const item = document.createElement("li");
+    const link = document.createElement("a");
+    link.href = page.url;
+    link.textContent = page.title;
+    const kind = document.createElement("p");
+    kind.className = "meta";
+    kind.textContent = page.kind;
+    item.append(link, kind, excerpt(page[view], terms));
+    list.append(item);
+  }
+}
+// A short passage around the first match, with matches marked.
+function excerpt(text, terms) {
+  const lower = text.toLowerCase();
+  const found = terms.map(term => lower.indexOf(term)).filter(at => at >= 0);
+  let start = Math.max(0, (found.length ? Math.min(...found) : 0) - 60);
+  if (start) start = text.indexOf(" ", start) + 1;
+  let end = Math.min(text.length, start + 190);
+  if (end < text.length) end = text.lastIndexOf(" ", end);
+  const passage = (start ? "… " : "") + text.slice(start, end) + (end < text.length ? " …" : "");
+  const safe = terms.map(term => term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+  const p = document.createElement("p");
+  passage.split(new RegExp(`(${safe.join("|")})`, "gi")).forEach((part, i) => {
+    if (i % 2 === 0) { p.append(part); return; }
+    const mark = document.createElement("mark");
+    mark.textContent = part;
+    p.append(mark);
+  });
+  return p;
+}
+if (document.querySelector("#search-results")) {
+  const query = new URLSearchParams(location.search).get("q") || "";
+  if (query) siteInput.value = query;
+  runSearch(query);
+  viewButton.addEventListener("click", () =>
+    runSearch(document.querySelector("#search-results").dataset.query || ""));
+}
