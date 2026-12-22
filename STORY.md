@@ -75,10 +75,23 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - 2026 annual report: 1,204 reports received, 164 records requests (163 denied), 419 objects in storage.
   In the cleared view every table is off by exactly one. Amory suspects the difference is Edith.
 
+## Marvel events (interagency letters)
+
+- 1951: S.H.I.E.L.D. asks to borrow the Cold Ferry object. Its truck comes back tied in the knot.
+- 2011: the hammer in New Mexico. The Department offers a fence and a dull sign.
+- 2012: after the Battle of New York, Damage Control finds a door under the street. It is the door missing
+  from the 1952 storage room, and something behind it knocks.
+- 2014: the leaked S.H.I.E.L.D. files call the Department not worth infiltrating.
+- 2018: the Department had 231 employees. 116 vanish and 116 remain, so Edith was counted among those who
+  stayed. Bexley vanishes; Amory stays; the other directors are not stated. Edith's line stays tight.
+- 2023: all 116 return. Survey and Mapping's reports were filed in pencil for all five years.
+- 2023: S.W.O.R.D. asks for advice about Westview and does not take it.
+
 ## Unanswered on purpose
 
 - Where Edith is, and what happened to her.
 - What is in the file Amory kept.
+- What is knocking behind the 1952 door.
 - Who the second director was, and why nobody discusses it.
 - What the voice at Harrow Basin is counting down to.
 

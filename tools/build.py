@@ -19,7 +19,7 @@ def heading(body):
         lambda m:f'<section class="pagehead{m[1] or ""} officehead">\n  <div class="wrap">\n    <div>\n{m[2]}\n    </div>\n    <img src="assets/seal.webp" alt="" width="840" height="840">\n  </div>\n</section>',body,flags=re.S)
 def page(f,title,desc,body):
     body=heading(body)
-    nav="\n    ".join(f'<a href="{h}"{" aria-current=\"page\"" if h==f or (h=="records.html" and f.startswith(("case-","annual-"))) or (h=="about.html" and f.startswith("office-")) else ""}>{n}</a>' for h,n in NAV)
+    nav="\n    ".join(f'<a href="{h}"{" aria-current=\"page\"" if h==f or (h=="records.html" and f.startswith(("case-","annual-","interagency"))) or (h=="about.html" and f.startswith("office-")) else ""}>{n}</a>' for h,n in NAV)
     open(OUT+f,"w").write(f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -74,7 +74,7 @@ def page(f,title,desc,body):
   <div class="wrap directory">
     <nav aria-label="The Department"><h2>The Department</h2><a href="about.html#mission">Mission</a><a href="about.html#name">Name and purpose</a><a href="about.html#history">History</a><a href="about.html#authority">Authority and jurisdiction</a><a href="about.html#offices">Offices</a><a href="about.html#agencies">Other agencies</a><a href="about.html#questions">Questions</a></nav>
     <nav aria-label="Public lands"><h2>Public lands</h2><a href="index.html#closures">Current closures</a><a href="map.html">Closures map</a><a href="notices.html">Notices</a></nav>
-    <nav aria-label="Records"><h2>Records</h2><a href="records.html">Reading Room</a><a href="annual-report.html">2026 annual report</a><a href="case-staff-guidance.html">Guidance on public inquiries</a></nav>
+    <nav aria-label="Records"><h2>Records</h2><a href="records.html">Reading Room</a><a href="annual-report.html">2026 annual report</a><a href="interagency.html">Interagency letters</a><a href="case-staff-guidance.html">Guidance on public inquiries</a></nav>
     <nav aria-label="Report"><h2>Report</h2><a href="index.html#reporting">What to do first</a><a href="report.html">Submit a report</a></nav>
   </div>
   <div class="wrap identity">
@@ -190,6 +190,8 @@ HISTORY=[
 ("2003","Visitor count procedures are updated at scenic overlooks. June Whitlock is appointed Director of Public Information.","Fourteen people walk to Saint Orrin Overlook and fifteen return. At the same moment, the compass moves for the first time in fifteen years. Visitor counts become mandatory."),
 ("2012","New guidance is issued on responding to public inquiries, following a sharp rise in calls to the Department.","The events in New York make unusual explanations easier to believe, which makes concealment more difficult. Drainage is adopted as the preferred explanation."),
 ("2014","Constance Amory is appointed Director. The Department begins a review of its historical records and expands the Reading Room.","Constance Amory is appointed Director. On her first day, she requests every file on Edith Sorrel. She returns all but one."),
+("2018","Opening hours are reduced at several sites because of staffing. All closures remain in effect.","Half of all living things vanish. The Department loses 116 of its 231 employees and has 116 left. The gates stay closed."),
+("2023","Regular hours resume. The Department welcomes back returning personnel and replaces their parking permits.","All 116 return. Survey and Mapping has five years of finished surveys that nobody remembers writing."),
 ("2026","The Department continues to manage closures in four states and responds to reports from across the country.","The hum at Harrow Basin resumes on March 9 after decades of silence. Personnel are listening for names."),
 ]
 WHY=[
@@ -254,6 +256,7 @@ page("about.html","About the Department | Department of Anomalous Affairs","What
       <li><h3>S.W.O.R.D.</h3><p>{v("Inquiries concerning space should be directed to the appropriate agency.","Objects in the sky fall under S.W.O.R.D. authority. Upon landing on federal land, they become the property of the Department.")}</p></li>
       <li><h3>Damage Control</h3><p>{v("Both agencies share a commitment to clean public spaces.","Damage Control cleans up what everyone saw. The Department cleans up what nobody can know was there.")}</p></li>
     </ul>
+    <p><a href="interagency.html">Read the interagency letters</a></p>
     <h2 id="questions">Frequently asked questions</h2>
     <dl class="faq">
       {" ".join(f"<dt>{q}</dt> <dd>{v(p,i)}</dd>" for q,p,i in FAQ)}
@@ -318,6 +321,9 @@ page("records.html","Reading Room | Department of Anomalous Affairs","Released r
     <h2>Annual report</h2>
     <p>{v("The Department publishes a summary of its work each year, including personnel, reports received and spending.","The Department publishes a summary of its work each year. The totals should not be read aloud.")}</p>
     <p><a href="annual-report.html">Read the 2026 annual report</a></p>
+    <h2>Interagency letters</h2>
+    <p>{v("Letters and memos on matters shared with other agencies, including permits, cleanup and road closures.","Letters and memos to and from S.H.I.E.L.D., S.W.O.R.D. and Damage Control. Most of them did not take our advice.")}</p>
+    <p><a href="interagency.html">Read the interagency letters</a></p>
   </div>
 </section>
 <section>
@@ -436,6 +442,8 @@ page("404.html","Page not found | Department of Anomalous Affairs","Page not fou
 page("notices.html","Notices | Department of Anomalous Affairs","Public notices from the Department of Anomalous Affairs.",N.page(v))
 for p in PO.policies(v):
     page(p["file"]+".html",p["title"]+" | Department of Anomalous Affairs",p["title"]+" information for this site.",PO.body(p,v))
+import interagency
+page("interagency.html","Interagency letters | Department of Anomalous Affairs","Letters between the Department of Anomalous Affairs and other agencies.",interagency.page(v,r))
 import annual
 page("annual-report.html","Annual report, 2026 | Department of Anomalous Affairs","The 2026 annual report of the Department of Anomalous Affairs.",annual.page(v,max(int(n["no"][5:]) for n in N.NOTICES if n["no"].startswith("2026-"))))
 import mappage

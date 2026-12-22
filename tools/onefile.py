@@ -5,7 +5,7 @@ Run after build.py: python3 tools/onefile.py (needs Pillow)
 import re,base64,io,os,glob
 from PIL import Image
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+"/"; rd=lambda f:open(R+f).read()
-h=rd("index.html"); pages=["index","about","records","map","notices","report","annual-report","privacy","accessibility","records-requests","search"]+sorted(os.path.basename(f)[:-5] for f in glob.glob(R+"case-*.html")+glob.glob(R+"office-*.html"))
+h=rd("index.html"); pages=["index","about","records","map","notices","report","annual-report","interagency","privacy","accessibility","records-requests","search"]+sorted(os.path.basename(f)[:-5] for f in glob.glob(R+"case-*.html")+glob.glob(R+"office-*.html"))
 body="".join(f'<div data-page="{p}"{"" if p=="index" else " hidden"}>'+re.search(r'<main id="main">(.*?)</main>',rd(p+".html"),re.S)[1]+'</div>' for p in pages)
 h=re.sub(r'(<main id="main">).*?(</main>)',lambda m:m[1]+body+m[2],h,flags=re.S)
 router='''
@@ -21,7 +21,7 @@ document.addEventListener("click",e=>{
   if(m[1]){
     root.classList.remove("show-search");
     document.querySelectorAll("[data-page]").forEach(p=>p.hidden=p.dataset.page!==m[1]);
-    document.querySelectorAll(".mainnav a").forEach(n=>n.getAttribute("href")===(/^(case|annual)-/.test(m[1])?"records":m[1].startsWith("office-")?"about":m[1])+".html"?n.setAttribute("aria-current","page"):n.removeAttribute("aria-current"));
+    document.querySelectorAll(".mainnav a").forEach(n=>n.getAttribute("href")===(/^(case-|annual-|interagency)/.test(m[1])?"records":m[1].startsWith("office-")?"about":m[1])+".html"?n.setAttribute("aria-current","page"):n.removeAttribute("aria-current"));
     scrollTo(0,0);
   }
   const t=m[2]&&document.getElementById(m[2]);
