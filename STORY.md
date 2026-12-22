@@ -113,6 +113,8 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - Edith's position was advertised once, by mistake. She applied.
 - The motto was on the first page of the first file before anyone had suggested one.
 - No closure has ever ended because the matter was resolved.
+- Nineteen requests to reopen the lower level at Lantern Caves, all in the same handwriting. Amory has signed none.
+- The key to the locked maps is kept on Edith's desk. A suggestion to move it came back with corrections.
 - Two people have described objects that had not been found yet. Both were right.
 - Edith's shifts on the duty roster come back marked as worked. The eleventh surveyor is paired with her.
 - Eight records have been released, but Public Information remembers approving six.
