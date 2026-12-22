@@ -99,6 +99,21 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - Some nights the watch log has three sets of initials.
 - If the line ever goes slack: do not pull it up. Unlock the gate, switch on the light and put the kettle on.
 
+## Other case file details
+
+- Cold Ferry: the ground beneath the object rose two inches and so did the object. When the hut moved, it was still overhead.
+- Harrow Basin: it hummed for decades and stopped in spring 1962. In 1983 the wind and insects went silent to listen to a novel read aloud.
+  The count was 81 on December 18, 2026. In 1962 it left a gap after the fifth name, waiting for an answer.
+- Pell Harbor: the last keeper went up to put out the light in 1938 and was not seen again. In 2026 there are two sets of footprints.
+  In 2018 the light stayed on all night.
+- Section 40: in 1979 the caller said "Then I have a way to go yet." The seven calls to Whitlock: November 2, 2003;
+  January 8, 2004; May 10, 2011; 2018 ("Is everyone all right?"); October 2023; October 11 and December 21, 2026.
+  The tenth soil sample is from Lantern Caves. The dial tone is getting closer to the surface.
+- Compass: it stopped on August 1, 1988, and has pointed to Utah since October 11, 2003. The return date on its 1974 tag
+  has been filled in, and Amory had it covered with tape. It mists over from the inside.
+- Saint Orrin: all fifteen survived the Blip. In 2004 one of them had a memory of a cave. The 1974 ticket is punched for a return journey.
+- Guidance: one caller was told the truth in 2012 and works here now.
+
 ## Office details
 
 - Amory's Monday meeting is five people. She has six chairs set out.
@@ -132,6 +147,8 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - Where Edith is, and what happened to her.
 - What is in the file Amory kept.
 - What is knocking behind the 1952 door.
+- The return date written on the compass tag.
+- What the second valley at Saint Orrin is, and who is in the boat.
 - Who the second director was, and why nobody discusses it.
 - What the voice at Harrow Basin is counting down to.
 

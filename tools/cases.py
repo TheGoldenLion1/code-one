@@ -130,7 +130,7 @@ dict(slug="lakebed-compass",rid="r-88",title="Item 88-014, found in a dry lakebe
  told="A brass compass was recovered on federal land and is held as lost property.",
  found="The item is the compass signed out by Edith Sorrel in 1974. Before Ranger Dufresne picked it up, the needle pointed southeast, toward Lantern Caves, and slightly down.",
  time=[
-("2:10 p.m., July 19",f'A ranger on routine patrol stops to clear litter from the lakebed and finds {r("a brass compass, warm, with the initials E.S.")}. There are no footprints or tire tracks nearby.'),
+("2:10 p.m., July 19",f'A ranger on routine patrol stops to clear litter from the lakebed and finds {r("a brass compass marked E.S., still warm")}. There are no footprints or tire tracks nearby.'),
 ("2:11 p.m., July 19",f'Before touching the item, the ranger notes that the needle {r("points southeast and slightly down, and is trembling")}.'),
 ("2:12 p.m., July 19",f'Ranger lifts the item. The needle {r("turns to point at the ranger, and follows as the ranger walks around it")}.'),
 ("July 20",f'The item is logged as lost property and given the number 88-014. A records check {r("matches it to an item signed out at Lantern Caves in 1974")}.'),
@@ -179,7 +179,7 @@ PAPER={ # form, office, revised (public copy), revised (cleared copy)
 "cold-ferry":("DOA Form 12, Incident","Field Operations","September 2, 1951","August 14, 2026"),
 "harrow-basin":("DOA Form 20, Survey","Survey and Mapping","October 1, 1962","December 18, 2026"),
 "pell-harbor":("DOA Form 12, Incident","Field Operations","November 20, 1967","December 21, 2026"),
-"section-40":("DOA Form 12, Incident","Field Operations","March 30, 1979","January 9, 2004"),
+"section-40":("DOA Form 12, Incident","Field Operations","March 30, 1979","December 21, 2026"),
 "lantern-caves":("DOA Form 20, Survey","Survey and Mapping","May 20, 1974","June 5, 2026"),
 "lakebed-compass":("DOA Form 31, Recovery","Recovery and Collections","August 1, 1988","October 12, 2003"),
 "saint-orrin":("DOA Form 12, Incident","Field Operations","October 13, 2003","October 14, 2026"),
@@ -188,21 +188,24 @@ PAPER={ # form, office, revised (public copy), revised (cleared copy)
 # Evidence listed in each case file: (item, public description, cleared description)
 EXHIBITS={
 "cold-ferry":[
- ("Field sketch by E. Sorrel","One page.","One page. A shadow was drawn under the object, then erased."),
- ("Steel cable, first attempt","Returned to inventory.","Found coiled and tied in locked storage on August 14, 2026."),
- ("Steel cable, second attempt","Returned to inventory.","Found the same way, in a different building. The knots match."),
- ("Photographs, 12 prints","Withheld. Image quality is poor.","Eleven show the object from the ground. The twelfth shows the crew, from above."),
+ ("Field sketch by E. Sorrel", "A one-page pencil sketch made on the morning of the sighting. It shows the object, the river and the position of the crew.", "One page. A shadow was drawn under the object, then erased. The mark can still be seen. It points toward the sun."),
+ ("Steel cable, first attempt", "1,200 feet of standard cable. Tested before use and returned to inventory after the survey.", "Stored flat since 1951. Found coiled and tied, in locked storage, on August 14, 2026."),
+ ("Steel cable, second attempt", "1,200 feet of heavy cable. Returned to inventory after the survey.", "Found the same way on the same morning, in a different building. The knots match. They are neater than the first time."),
+ ("Photographs, 12 prints", "Taken from the ground on August 14. Withheld because of poor image quality.", "Eleven show the object from the ground. The twelfth shows the crew, from above. All four are looking up. One is waving."),
+ ("Observers’ letters, 1952 to present", "Informal notes left by seasonal staff about the hut and local conditions.", "One from each observer to the next. All of them mention a chair. There are now more chairs than can be explained by the letters."),
 ],
 "harrow-basin":[
- ("Tapes 1 through 5","Recordings of wind.","The same voice on every tape."),
- ("Tape 6","Withheld. The recording is damaged.","The recording is not damaged. It must not be played in a closed room."),
- ("Microphone 3","Returned to storage.","Disconnected on September 7, 1962. Still recording."),
- ("Crew list","One page, four names.","Four names are typed. A fifth was added in pencil in 1988."),
+ ("Tapes 1 through 5", "About sixty hours of recordings, stored in their original boxes. They contain wind and equipment noise.", "The same voice on every tape. Played together, all five are in time with one another."),
+ ("Tape 6", "The recording from the final night. Withheld because the tape is damaged.", "The recording is not damaged. It must not be played in a closed room. The door should be open and the listener should be sitting nearest to it."),
+ ("Microphone 3", "A standard field microphone. Switched off during the survey and returned to storage.", "Disconnected on September 7, 1962. Still recording. Storage staff have been asked not to say anything personal near it."),
+ ("Crew list", "One typed page with four names. Withheld for privacy.", "Four names are typed. A fifth was added in pencil in 1988. The paper has room for more, and has been left that way."),
+ ("Transcript of the countdown", "Withheld because of the condition of the recording.", "Forty-one numbers in 1962. The spaces between them are exactly one hour. Somebody has written in the margin: it is being patient with us."),
 ],
 "pell-harbor":[
- ("Harbor chart, 1936","Shows the station before it closed.","Still accurate."),
- ("Timing notes by E. Sorrel","Two pages.","One flash in every hundred is late. She wrote: like someone blinking."),
- ("Plaster casts of footprints","Withheld. Not considered relevant.","The boots match those issued to the last keeper."),
+ ("Harbor chart, 1936", "Shows the station two years before it closed, with depths, rocks and shipping lanes.", "Still accurate. It is the only chart that is. Two rocks that moved in the 1978 storm are shown where they are now."),
+ ("Timing notes by E. Sorrel", "Two pages of measurements made from the shore with a stopwatch.", "One flash in every hundred is late. She wrote: like someone blinking. Below it, she wrote: or turning a page."),
+ ("Plaster casts of footprints", "Made on the foundation. Withheld because they are not considered relevant.", "The boots match those issued to the last keeper. They were resoled at some point after 1938."),
+ ("Station logbook", "The keepers’ record of weather and shipping, from 1871 to 1938. Held by the town library.", "The last entry is dated the evening the station closed. It says: staying on a while. The library reports that new pages have been added at the back."),
 ],
 "lantern-caves":[
  ("Survey line, 300 feet","A standard braided line, marked every ten feet and purchased in 1972. It was tested against a steel tape during the survey. Listed as in use.","All 300 feet are below ground. The cave is 230 feet deep. Nobody has accounted for the rest, and nobody has offered to go and look."),
@@ -213,24 +216,29 @@ EXHIBITS={
  ("Watch log, 1974 to present","A record of daily inspections at the entrance, in 52 volumes. Entries note the time, the weather and the names of the crew.","One entry an hour, two sets of initials. Every entry says: tight. On some nights there are three sets of initials."),
 ],
 "section-40":[
- ("Recording, 52 seconds","Withheld. Sound quality is poor.","A short conversation, then dripping water."),
- ("Utility map","Shows lines in the area.","Shows no lines in the area."),
- ("Soil samples, one per foot","Ordinary field soil.","Nine are ordinary field soil. The tenth is limestone from a cave."),
+ ("Recording, 52 seconds", "Made by the field team on March 8. Withheld because of poor sound quality.", "A short conversation, then dripping water. When it is played near the second telephone, the telephone becomes warm."),
+ ("Utility map", "Shows all known lines in the county. Provided by the utility company.", "Shows no lines in the area. The technician drew a small question mark in the middle of the field and dated it."),
+ ("Soil samples, one per foot", "Ten samples taken during the excavation. They contain ordinary field soil.", "Nine are ordinary field soil. The tenth is limestone from a cave. It was tested in 2004. It is from Lantern Caves."),
+ ("Fence post", "Used to mark the location of the sound. Removed after the excavation.", "Used to mark the place. When it was pulled up, the lower end was wet, and there was a pencil mark on it at ground level."),
 ],
 "lakebed-compass":[
- ("Brass compass","Held as lost property.","Drawer 14. Checked at 8:17 each evening."),
- ("Sign-out tag, 1974","Withheld for privacy.","Made out to E. Sorrel. Reason given: one last reading."),
- ("Drawer log","Routine inspection record.","The same bearing every night since October 11, 2003. One entry is not in the handwriting of any current employee."),
+ ("Brass compass", "A pocket compass with a hinged lid, in working order. Held as lost property under number 88-014.", "Drawer 14. Checked at 8:17 each evening. It weighs slightly more than it did in 1988."),
+ ("Sign-out tag, 1974", "A paper equipment tag found in a separate file. Withheld for privacy.", "Made out to E. Sorrel. Reason given: one last reading. The box for the return date has been filled in. It has been covered with tape by order of the Director."),
+ ("Drawer log", "A daily record of the condition of the compass, with the initials of each inspector.", "The same bearing every night since October 11, 2003. One entry, from 2018, is not in the handwriting of any current employee."),
+ ("Sand sample", "Collected at the place of discovery. Ordinary lakebed sand.", "Damp when it was collected, and still damp. It is stored in a sealed jar. The shape in it has not changed."),
 ],
 "saint-orrin":[
- ("Tickets, 15","One ticket was counted twice.","Fourteen are from 2003. One is on paper last used in 1974."),
- ("Group photograph","Withheld for privacy.","Taken that morning. It shows fifteen people. The photographer remembers fourteen."),
- ("Ticket desk log","Contains a counting error.","Contains no errors."),
+ ("Tickets, 15", "Collected at the exit. All are valid. One was counted twice.", "Fourteen are from 2003. One is on paper last used in 1974. It has been punched for a return journey."),
+ ("Group photograph", "Taken by a member of staff on the morning of the tour. Withheld for privacy.", "It shows fifteen people. The photographer remembers fourteen. The spaces between them are even, as if nobody had needed to move over."),
+ ("Ticket desk log", "The handwritten record of visitors for the day. It contains a counting error.", "Contains no errors. The clerk’s last note of the evening reads: all back."),
+ ("Drawing by the desk clerk", "A sketch of the view from the ticket desk. Not considered relevant.", "A valley with a river, a landing and a small boat. There is somebody in the boat. The clerk does not remember drawing it."),
+ ("Annual survey answers, 2004 to 2026", "A yearly record of visitor satisfaction. All responses are positive.", "Twenty-three years of answers from fifteen people. In the first year, one of them did not know how to use a mobile phone. The interviewer thought it was charming."),
 ],
 "staff-guidance":[
- ("Caller survey results","500 responses.","501 responses from 500 callers."),
- ("Summary on drainage","One page, sent to all offices.","One page, sent to all offices. Nobody has asked a question about it."),
- ("Swamp gas statement, 1951","Retired.","Retired with honors. Framed."),
+ ("Caller survey results", "A summary of 500 responses, with the number of follow-up questions for each explanation.", "501 responses from 500 callers. The extra one is polite, well informed and asks what year the survey was held."),
+ ("Summary on drainage", "A one-page guide for personnel, sent to all offices.", "One page, sent to all offices. Nobody has asked a question about it. That is considered proof that it works."),
+ ("Swamp gas statement, 1951", "The Department’s first statement on swamp gas. No longer in use.", "Retired with honors. Framed. It hangs in the Public Information hallway, where there have been two reports of an odor."),
+ ("Recording of the bison request", "A short recording. Not considered relevant.", "One caller asked to speak to the bison. Staff explained that the bison is only on the seal. The caller said: then who have I been talking to?"),
 ],
 }
 import casetext as CT
@@ -240,7 +248,7 @@ def render(c,v,all_):
     n=all_.index(c); step=lambda k,l:f'<a class="{l.lower()}" href="case-{all_[k]["slug"]}.html"><span>{l} case</span>{all_[k]["title"]}</a>'
     pager=(step(n-1,"Previous") if n else "")+(step(n+1,"Next") if n+1<len(all_) else "")
     t={x["slug"]:x for x in all_}
-    d=CT.detail(v,bar).get(c["slug"],{}); c={**c,**{k:d[k] for k in("told","found","time") if k in d}}
+    d=CT.detail(v,bar).get(c["slug"],{}); c={**c,**{k:d[k] for k in("told","found","time") if k in d}}; c["time"]=CT.extend(c["time"],d,bar)
     return f'''
 <section class="pagehead casehead">
   <div class="wrap">
