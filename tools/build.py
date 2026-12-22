@@ -335,7 +335,7 @@ page("report.html","Report a sighting | Department of Anomalous Affairs","Report
 </section>''')
 
 for o in OF:
-    page(f'office-{o["slug"]}.html',f'{o["name"]} | Department of Anomalous Affairs',f'{o["name"]}, Department of Anomalous Affairs.',O.body(o,OF,CS,v))
+    page(f'office-{o["slug"]}.html',f'{o["name"]} | Department of Anomalous Affairs',f'{o["name"]}, Department of Anomalous Affairs.',O.body(o,OF,CS,v,dict(offices)))
 page("search.html","Search results | Department of Anomalous Affairs","Search the Department of Anomalous Affairs.",f'''
 <section class="pagehead">
   <div class="wrap">

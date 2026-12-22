@@ -52,6 +52,9 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - Directors: Constance Amory (Department), Ray Dufresne (Field Operations), Harold Pruitt
   (Recovery and Collections), Walter Bexley, acting (Survey and Mapping; the post is held
   for Edith), June Whitlock (Public Information).
+- Department directors: Warren Tolliver (1947 to 1959), the second director (1959 to 1971, never named
+  or discussed), Margaret Ostrander (1971 to 2014, recorded as 58 at both ends), Constance Amory (2014 on).
+- The file Amory kept was four pages long when she signed it out.
 - Founded 1947 with nine employees. Now 235 employees, "plus one" in the cleared view. The extra
   one is Edith, still counted in Survey and Mapping (26, plus one).
 - The public sees four sites. The cleared view has five, because the compass site in Nevada is
@@ -61,6 +64,7 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 
 - Where Edith is, and what happened to her.
 - What is in the file Amory kept.
+- Who the second director was, and why nobody discusses it.
 - What the voice at Harrow Basin is counting down to.
 
 ## Coming up
