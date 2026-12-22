@@ -64,4 +64,6 @@ REVIEWED={
 def reviewed(f,v):
     if f in("404.html","search.html"): return ""
     d,o,i=REVIEWED.get(f[:-5],DEFAULT)
-    return f'\n<div class="wrap reviewed"><p>{v(f"Page last reviewed {d}, by {o}.",i)}</p></div>'
+    o="the "+(o if o.startswith("Office of") else "Office of "+o)
+    o=o if o.startswith("Office of") else "Office of "+o
+    return f'\n<div class="wrap reviewed"><p>{v(f"Page last reviewed {d}, by the {o}.",i)}</p></div>'
