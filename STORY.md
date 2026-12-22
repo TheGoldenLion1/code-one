@@ -143,6 +143,17 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - One person has asked for the same record every May since 1975.
 - Any report timed at exactly 8:17 p.m. goes to the Director.
 
+## Notices
+
+- 20 were issued in 2026 and 13 are listed. The missing seven are alerts with no dull version. 2026-12 has been rewritten nineteen times.
+- Marrow Swamp: the first footprints were in 1984. In December 2026 they stop beside a car that has been there since November.
+- Bitter Fork Trail: the inspector was gone from October 20 to 22 and thinks that it was one day.
+- Station Island: arrived four minutes late on September 14, 2026. The resident said that it had stopped to let something past.
+- Pell Harbor: the second set of footprints wears surveyor's boots of a pattern issued until 1975.
+- Section 40: a circle of greener grass, about the width of a well, appeared in 2026.
+- Lantern Caves: the watch crew leaves tea at the gate every May 10. In 2026 the cup was empty and had been rinsed.
+- Thomas Akana is alive, aged 98. Shown the 2026 knots, Akana asked how she was.
+
 ## Employee handbook
 
 - It covers ordinary office life. Some rules are identical in both views. No rule is ever explained;

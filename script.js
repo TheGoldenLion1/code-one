@@ -118,71 +118,82 @@ const mapSites = {
   harrow: {
     title: "Harrow Basin", state: "Wyoming", file: "case-harrow-basin.html",
     status: ["Closed through March 31, 2027", "Active containment. Reopened March 9."],
-    desc: ["This area is closed for scheduled trail maintenance. Visitors may observe temporary fencing and low-level equipment noise.",
-      "No equipment is present. The hum rises in pitch when personnel approach. Maintain a distance of 400 yards."],
-    facts: [["Access", "No entry", "No entry. 400-yard perimeter"], ["Last inspected", "December 18, 2026", "Continuous since March 9"], ["First closed", "1962", "1962. Hum resumed 2026"]]
+    desc: ["The basin is closed for scheduled trail maintenance. Crews are replacing fencing and signs around the full boundary. Visitors on nearby roads may notice low-level equipment noise, especially at night.",
+      "No equipment is present. The hum rises in pitch when personnel approach. Since December 14 it has been a voice, counting down once a day. It will reach zero on March 9, 2027."],
+    facts: [["Access", "No entry", "No entry. 400-yard perimeter"], ["Hours", "Closed", "3:00 a.m., once a day"], ["Facilities", "None during the closure", "One truck. All names are left in it"],
+      ["Last inspected", "December 18, 2026", "Continuous since March 9"], ["First closed", "1962", "1962. Hum resumed 2026"]]
   },
   lantern: {
     title: "Lantern Caves", state: "New Mexico", file: "case-lantern-caves.html",
     status: ["Lower level closed", "Active containment. One person unaccounted for."],
-    desc: ["The lower level is closed for the bat roosting season. The upper galleries remain open for guided tours.",
-      "The lower level is eleven feet deeper than recorded in the 1974 survey. Measuring equipment is prohibited."],
-    facts: [["Access", "Upper galleries only", "Upper galleries only. Two people at the line"], ["Last inspected", "June 5, 2026", "Continuous since 1974"], ["First closed", "1974", "1974. Depth now 230 feet"]]
+    desc: ["The lower level is closed to protect roosting bats. The upper galleries open each summer for guided tours of about forty minutes. Tape measures and measuring apps are not permitted.",
+      "The lower level is eleven feet deeper than recorded in the 1974 survey. It deepens when it is measured. One line goes down. Two people watch it at all times, and it has never gone slack."],
+    facts: [["Access", "Upper galleries only", "Upper galleries only. Two people at the line"], ["Hours", "Tours from June to September", "All hours, in pairs"], ["Facilities", "Visitor center, level path, handrails", "One kettle. Keep it filled"],
+      ["Last inspected", "June 5, 2026", "Continuous since 1974"], ["First closed", "1974", "1974. Depth now 230 feet"]]
   },
   "cold-ferry": {
     title: "Cold Ferry Wildlife Refuge", state: "Alaska", file: "case-cold-ferry.html",
     status: ["Closed to aircraft", "Active containment. Object still in place."],
-    desc: ["This airspace is restricted to protect nesting birds. Pilots must observe the posted flight ceiling.",
-      "A dark metal sphere has remained stationary at 900 feet since 1951. It casts no shadow. Birds avoid the area."],
-    facts: [["Access", "On foot. No aircraft below 2,000 feet", "One observer. No aircraft, no cables"], ["Last inspected", "August 14, 2026", "Daily. No change since 1951"], ["First closed", "1951", "1951"]]
+    desc: ["Low-flying aircraft are prohibited all year to protect nesting birds. The refuge is open to visitors on foot and by boat. Stay at least 100 yards from nesting areas.",
+      "A dark metal sphere has remained stationary at 900 feet since 1951. It casts no shadow. Birds avoid the area. Two cables were used to pull it down, and both were returned tied in a knot."],
+    facts: [["Access", "On foot. No aircraft below 2,000 feet", "One observer. No aircraft, no cables"], ["Hours", "Open all day", "One observer, always"], ["Facilities", "River landing. No services", "One hut, one stove, too many chairs"],
+      ["Last inspected", "August 14, 2026", "Daily. No change since 1951"], ["First closed", "1951", "1951"]]
   },
   "saint-orrin": {
     title: "Saint Orrin Overlook", state: "Utah", file: "case-saint-orrin.html",
     status: ["Open, daylight only", "Restricted. Annual check-ins continue."],
-    desc: ["The ground is uneven and unlit after sunset. Visitors must return to their vehicles by dusk.",
-      "After sunset, the overlook faces a different valley. Personnel must count their party before departure."],
-    facts: [["Access", "Daylight hours", "Daylight hours. Count before and after"], ["Last inspected", "November 20, 2026", "Nightly, facing the parking lot"], ["First limited", "2003", "2003"]]
+    desc: ["A viewing area on the rim of a dry valley, reached by a paved path of 300 feet. The ground beyond the path is uneven and unlit after sunset. Visitors must return to their vehicles by dusk.",
+      "After sunset, the overlook faces a different valley, with a river. In 2003, fourteen people walked out and fifteen returned. Personnel must count their party before departure."],
+    facts: [["Access", "Daylight hours", "Daylight hours. Count before and after"], ["Hours", "Sunrise to dusk. Closes 4:30 p.m. in winter", "Sunrise until the river appears"], ["Facilities", "Parking, ticket desk, benches", "Parking. Face it"],
+      ["Last inspected", "November 20, 2026", "Nightly, facing the parking lot"], ["First limited", "2003", "2003"]]
   },
   lakebed: {
     title: "Dry lakebed", state: "Nevada", file: "case-lakebed-compass.html", clearedOnly: true,
     status: ["", "Recovery site. Item 88-014 contained."],
-    desc: ["", "A compass signed out by Edith Sorrel in 1974 was recovered here in 1988. It points to the last person to hold it."],
-    facts: [["Access", "", "No reason for anyone to go back"], ["Last inspected", "", "July 1988"], ["First recorded", "", "1988"]]
+    desc: ["",
+      "A compass signed out by Edith Sorrel in 1974 was recovered here in 1988. It points to the last person to hold it. There were no footprints near it. The sand beneath it was damp."],
+    facts: [["Access", "", "No reason for anyone to go back"], ["Hours", "", "None"], ["Facilities", "", "None. It is left off the public map on purpose"],
+      ["Last inspected", "", "July 1988"], ["First recorded", "", "1988"]]
   },
   "pell-harbor": {
     title: "Pell Harbor", state: "Maine", file: "case-pell-harbor.html",
     status: ["Open", "Under observation. Light still in use."],
-    desc: ["The grounds of a former lighthouse station. Visitors may walk the foundation and the harbor wall.",
-      "The tower was taken down in 1938. The light is seen every night, 90 feet above an empty foundation."],
-    facts: [["Access", "All year", "All year. Do not climb"], ["Last inspected", "October 2, 2026", "October 2. Footprints fresh"], ["First recorded", "1967", "1938"]]
+    desc: ["The grounds of a former lighthouse station. Visitors may walk on the foundation and along the harbor wall, where some of the keepers’ initials can still be seen.",
+      "The tower was taken down in 1938. The light is seen every night, 90 feet above an empty foundation. Every ship that has followed it has arrived safely."],
+    facts: [["Access", "All year", "All year. Do not climb"], ["Hours", "Sunrise to sunset", "The light keeps its own"], ["Facilities", "Parking, harbor path, handrail", "As above, and a staircase that is not there"],
+      ["Last inspected", "October 2, 2026", "October 2. Footprints fresh"], ["First recorded", "1967", "1938"]]
   },
   "station-island": {
     title: "Station Island", state: "Michigan",
     status: ["Open", "Under observation. Present most afternoons."],
-    desc: ["A small island in Lake Superior with one trail and a picnic area. Boats may land after noon.",
-      "The island is not there between dawn and noon. It has one resident, who has not mentioned it."],
-    facts: [["Access", "By boat, after noon", "After noon. Leave before dawn"], ["Last inspected", "September 14, 2026", "September 14, 12:05 p.m."], ["First recorded", "1956", "1956. Earlier charts disagree"]]
+    desc: ["A small island in Lake Superior with one trail and a picnic area. The trail is about one mile long and returns to the landing. Boats may land after noon, when the morning fog has cleared.",
+      "The island is not there between dawn and noon. It has one resident, who has not mentioned it. Visitors are usually offered tea."],
+    facts: [["Access", "By boat, after noon", "After noon. Leave before dawn"], ["Hours", "Noon to sunset", "Noon to dawn"], ["Facilities", "Landing and picnic tables. No drinking water", "Tea"],
+      ["Last inspected", "September 14, 2026", "September 14, 12:05 p.m."], ["First recorded", "1956", "1956. Earlier charts disagree"]]
   },
   "bitter-fork": {
     title: "Bitter Fork Trail", state: "West Virginia",
     status: ["Open", "Under observation. Do not measure."],
-    desc: ["A forest trail of moderate difficulty. Visitors should allow extra time for the return walk.",
-      "The trail is four miles long on the way in and six on the way out. Nobody has walked it twice in one day and agreed to discuss it."],
-    facts: [["Access", "All year", "All year. One direction preferred"], ["Last inspected", "October 20, 2026", "October 20. Inspector back October 22"], ["First recorded", "1953", "1953"]]
+    desc: ["A forest trail of moderate difficulty with several stream crossings. Most visitors complete it in about four hours. Allow extra time for the return walk.",
+      "The trail is four miles long on the way in and six on the way out. Nobody has walked it twice in one day and agreed to discuss it. The staircase is not ours."],
+    facts: [["Access", "All year", "All year. One direction preferred"], ["Hours", "Sunrise to sunset", "Sunrise to sunset, not always of the same day"], ["Facilities", "Parking and trail signs", "Parking. Leave a note in the car with the date"],
+      ["Last inspected", "October 20, 2026", "October 20. Inspector back October 22"], ["First recorded", "1953", "1953"]]
   },
   "marrow-swamp": {
     title: "Marrow Swamp", state: "Georgia",
     status: ["Open", "Under observation. One set of footprints."],
-    desc: ["Wetland with a raised boardwalk. Visitors must remain on the boardwalk at all times.",
-      "A line of bare footprints begins in the middle of the swamp and leads out. A new set appears each month. They stop at the parking area."],
-    facts: [["Access", "Boardwalk only", "Boardwalk only. Look down first"], ["Last inspected", "December 1, 2026", "December 1. Smaller this month"], ["First recorded", "1984", "1984"]]
+    desc: ["Wetland with a raised boardwalk and good views of wading birds. Visitors must remain on the boardwalk at all times. Boards may be slippery in winter.",
+      "A line of bare footprints begins in the middle of the swamp and leads out. A new set appears each month. They stop at the parking area. This month they stopped beside a car."],
+    facts: [["Access", "Boardwalk only", "Boardwalk only. Look down first"], ["Hours", "Sunrise to sunset", "Sunrise to sunset"], ["Facilities", "Boardwalk, handrails, parking", "Boardwalk, handrails. One parking space is taken"],
+      ["Last inspected", "December 1, 2026", "December 1. Smaller this month"], ["First recorded", "1984", "1984"]]
   },
   "section-40": {
     title: "Section 40", state: "Kansas", file: "case-section-40.html",
     status: ["Open", "Under observation. Do not answer."],
-    desc: ["Federal grazing land. Visitors may cross on foot and should close all gates.",
-      "A telephone rings in an empty field. It rings whenever the second telephone in Public Information does."],
-    facts: [["Access", "On foot", "On foot. Outside the inner fence"], ["Last inspected", "November 6, 2026", "November 6. Dial tone present"], ["First recorded", "1979", "1979"]]
+    desc: ["One square mile of open grassland used for grazing. Visitors may cross on foot during daylight. Please close every gate, even if it was open when you arrived.",
+      "A telephone rings in an empty field. It rings whenever the second telephone in Public Information does. The dial tone can now be heard at the surface."],
+    facts: [["Access", "On foot", "On foot. Outside the inner fence"], ["Hours", "Daylight", "It has rung at all hours"], ["Facilities", "None", "No telephone. This has been checked"],
+      ["Last inspected", "November 6, 2026", "November 6. Dial tone present"], ["First recorded", "1979", "1979"]]
   }
 };
 let mapChoice = "harrow";

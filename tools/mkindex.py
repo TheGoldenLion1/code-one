@@ -21,7 +21,7 @@ class X(HTMLParser):
 def text(h,skip):
     x=X(skip); x.feed(h); return re.sub(r"\s+"," ","".join(x.out)).strip()
 X0={"glance","toc","reviewed","marking","facts","formline","nudge"}
-def facts(m,skip): return " ".join(text(x,skip) for x in re.findall(r'<dl class="facts">.*?</dl>|<p class="formline">.*?</p>',m,re.S))
+def facts(m,skip): return " ".join(text(x,skip) for x in re.findall(r'<dl class="facts[^"]*">.*?</dl>|<p class="formline">.*?</p>',m,re.S))
 def build():
     idx=[]
     for f in ["index","about","records","map","notices","report","annual-report","interagency","handbook","privacy","accessibility","records-requests"]+sorted(os.path.basename(p)[:-5] for p in glob.glob(R+"case-*.html")+glob.glob(R+"office-*.html")):

@@ -355,3 +355,6 @@ tbody tr.int :is(th,td){color:var(--accent);font-weight:700}
 #result h3{margin-top:1.5rem}
 .closure{grid-template-columns:1fr;margin:.75rem 0}.closure dd{font-size:1rem}
 @media(min-width:46rem){.closure{grid-template-columns:repeat(3,1fr);column-gap:1.5rem}}
+.maptable td{white-space:normal}.maptable th:nth-child(2),.maptable td:nth-child(2){text-align:left}
+@media(max-width:30rem){.maptable{font-size:.92rem}.maptable :is(th,td){padding-inline:.4rem}}
+.notices div>p:not(.meta,.noticedate){margin:.6rem 0}

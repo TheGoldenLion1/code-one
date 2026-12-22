@@ -6,15 +6,25 @@ SITES=[("harrow","Harrow Basin","Wyoming","closed","active"),("lantern","Lantern
 # Closures are numbered. Places under observation use letters, so the public map never shows a gap where Nevada is.
 LABEL=lambda i:str(i) if i<6 else "ABCDE"[i-6]
 CLASSES=[
-("Open","Visitors are welcome during posted hours.","No Department interest, or none that visitors have noticed."),
-("Closed or limited","Access is restricted for safety, maintenance or wildlife protection.","The site is contained. It is not expected to improve."),
-("Under observation","This classification is for internal use.","The site is harmless so far. Personnel visit twice a year and compare notes with the previous visit."),
+("Open","Visitors are welcome during posted hours. The area is inspected at least once a year. Ordinary care is needed, as on any public land.","Nothing has happened here, or nothing that visitors have noticed. There are fewer of these every year."),
+("Closed or limited","Some or all of the area is restricted for safety, maintenance or wildlife protection. The reason and the review date are given in <a href=\"notices.html\">Notices</a>.","The site is contained. It cannot be moved, so we stay. It is not expected to improve."),
+("Under observation","","The site is harmless so far. It is left open, because a fence would make people curious. Personnel visit twice a year and compare notes with the previous visit."),
+("Recovery site","","Something was found here and taken away. The place is empty now. It is checked on the map and not in person."),
+]
+READ=[
+("Symbols","A green circle marks an area that is open. A yellow diamond marks an area that is closed or limited. Each symbol also has a number or letter that matches the list of locations.","A square means that we are inside the fence. A triangle means that we are pretending to be on holiday. A diamond means that it depends on the time of day."),
+("Position","Symbols show the general area and not the exact entrance. Use the signs on the road, and do not rely on this map for directions.","Symbols show where each site was when the map was drawn. This is close enough for all but one of them."),
+("Boundaries","State lines are based on public census data. The boundaries of Department land are not shown because they are too small to see at this scale.","The boundaries are not shown. At this scale they would be too small to see, apart from Harrow Basin, which would be too large."),
+("Updates","Survey and Mapping reviews this map whenever a notice is issued. The date of the last review is at the bottom of the page.","Survey and Mapping reviews this map whenever a notice is issued. Corrections in pencil are accepted without discussion."),
 ]
 VISIT=[
-("Check the notices","Conditions can change at short notice. See <a href=\"notices.html\">current notices</a>.","Conditions can change while they are being read. See <a href=\"notices.html\">current alerts</a>."),
-("Use a current map","Older maps may not show recent changes.","Older maps may show places that have asked to be left off."),
-("Tell someone your route","Let someone know when you expect to return.","Let someone know how many of you there are."),
-("Report anything unusual","Use the <a href=\"report.html\">report form</a>.","Direct visitors to the <a href=\"report.html\">report form</a>. Do not agree with them.")]
+("Check the notices","Conditions can change at short notice. Read the <a href=\"notices.html\">current notices</a> on the day you travel, and follow the signs when you arrive.","Conditions can change while they are being read. Read the <a href=\"notices.html\">current alerts</a> twice. If the second reading is different, do not go."),
+("Use a current map","Older maps may not show recent changes to trails and roads. Printed maps are available at most visitor centers.","Older maps may show places that have asked to be left off. If a visitor has one, offer to replace it, and send us theirs."),
+("Tell someone your route","Let someone know where you are going, how many people are with you and when you expect to return.","Let someone know how many of you there are. If they disagree when you get back, believe them."),
+("Prepare for the conditions","Bring water, warm clothing and a light. Many of these areas are remote and have no staff on site.","Bring water, warm clothing and a light. Bring a chair if you are staying. Do not bring a tape measure."),
+("Report anything unusual","Use the <a href=\"report.html\">report form</a>. Note the time and the nearest signpost if you can.","Direct visitors to the <a href=\"report.html\">report form</a>. Thank them. Do not agree with them.")]
+# Shown as a table under the map: public status, cleared status. The lakebed must stay cleared only.
+STATUS={"harrow":("Closed","Contained"),"lantern":("Lower level closed","Contained"),"cold-ferry":("Closed to aircraft","Contained"),"saint-orrin":("Open in daylight","Restricted"),"lakebed":(None,"Recovery site"),"pell-harbor":("Open","Under observation"),"station-island":("Open after noon","Under observation"),"bitter-fork":("Open","Under observation"),"marrow-swamp":("Open","Under observation"),"section-40":("Open","Under observation")}
 T=lambda s:20 if s=="watch" else 11
 def body(v):
     table=lambda rows:"".join(f"<li><h3>{a}</h3><p>{v(p,i)}</p></li>" for a,p,i in rows)
@@ -33,7 +43,7 @@ def body(v):
 <section class="pagehead">
   <div class="wrap">
     <h1>{v("Closures map","Site map")}</h1>
-    <p>{v("Select a location to view current visitor advisories and seasonal closures.","Select a site to view its containment status. This map must not be removed from Department premises.")}</p>
+    <p>{v("Select a location to view its current status, access and facilities. The map shows areas managed by the Department that are open, closed or subject to restrictions.","Select a site to view its containment status. This map shows everything the public map leaves out. It must not be removed from Department premises, or left alone with the other one.")}</p>
   </div>
 </section>
 <section>
@@ -62,8 +72,20 @@ def body(v):
 </section>
 <section>
   <div class="wrap">
+    <h2 id="locations">{v("All locations","All sites")}</h2>
+    <table class="maptable"><thead><tr><th scope="col">Location</th><th scope="col">State</th><th scope="col">Status</th></tr></thead><tbody>{"".join(f'<tr{"" if p else " class=int"}><th scope="row">{LABEL(i)}. {n}</th><td>{s}</td><td>{v(*STATUS[k]) if p else STATUS[k][1]}</td></tr>' for i,(k,n,s,p,c) in enumerate(SITES,1))}</tbody></table>
+  </div>
+</section>
+<section>
+  <div class="wrap">
     <h2>How areas are classified</h2>
-    <ul class="rows">{"".join(f"<li{' class=int' if a=='Under observation' else ''}><h3>{a}</h3><p>{v(p,i)}</p></li>" for a,p,i in CLASSES)}</ul>
+    <ul class="rows">{"".join(f"<li{'' if p else ' class=int'}><h3>{a}</h3><p>{v(p,i) if p else i}</p></li>" for a,p,i in CLASSES)}</ul>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>{v("How to read this map","How to read this map, and when to stop")}</h2>
+    <ul class="rows">{table(READ)}</ul>
   </div>
 </section>
 <section>
