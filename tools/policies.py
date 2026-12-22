@@ -38,7 +38,7 @@ REVIEWED={
 "handbook":("December 22, 2026","the Director","Page last reviewed December 22, 2026, by C. Amory. One rule was added during the review. It has been left in."),
 "interagency":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. S.H.I.E.L.D. was not available for comment."),
 "annual-report":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. Checked three times. Three different answers."),
-"index":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. No corrections. Several regrets."),
+"index":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. It says nothing. It took all day."),
 "notices":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. Further notices expected."),
 "records":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. Interesting parts removed."),
 "report":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. Three reports arrived before the page was opened."),

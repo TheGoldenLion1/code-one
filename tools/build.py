@@ -94,74 +94,8 @@ import sys,os;sys.path.insert(0,os.path.dirname(__file__));import cases as C,not
 CS=C.cases(v,r)
 def rows(items): return '<ul class="rows">\n'+"\n".join(f'  <li>\n    <div>{a}</div>\n    <div>{b}</div>\n  </li>' for a,b in items)+'\n</ul>'
 
-closures=[
-("Harrow Basin","Wyoming","Closed until further notice","This area is closed for scheduled trail maintenance. Visitors may observe temporary fencing and low-level equipment noise.","No equipment is present. The hum resumed on March 9 and rises in pitch when personnel approach. Maintain a distance of 400 yards."),
-("Lantern Caves","New Mexico","Lower level closed","The lower level is closed for the bat roosting season. The upper galleries remain open for guided tours.","The lower level is now eleven feet deeper than recorded in the 1974 survey. No bats have been observed since that date."),
-("Cold Ferry Wildlife Refuge","Alaska","Closed to aircraft","This airspace is restricted to protect nesting birds. Pilots must observe the posted flight ceiling.","The object remains stationary at 900 feet and has not moved since 1951. Birds avoid the area."),
-("Saint Orrin Overlook","Utah","Open, daylight only","The ground is uneven and unlit after sunset. Visitors must return to their vehicles by dusk.","After sunset, the overlook faces a different valley. Personnel must count their party before departure."),
-]
-ST={"Harrow Basin":"Active containment. Reopened March 9.","Lantern Caves":"Active containment. One person unaccounted for.","Cold Ferry Wildlife Refuge":"Active containment. Object still in place.","Saint Orrin Overlook":"Restricted. Annual check-ins continue."}
-CL={"Harrow Basin":"harrow-basin","Lantern Caves":"lantern-caves","Cold Ferry Wildlife Refuge":"cold-ferry","Saint Orrin Overlook":"saint-orrin"}
-page("index.html","Department of Anomalous Affairs","Closures and public information from the Department of Anomalous Affairs.",f'''
-<section class="hero">
-  <div class="wrap">
-    <img src="assets/seal.webp" width="840" height="840" alt="Seal of the Department of Anomalous Affairs: a bison on a plain beneath an eclipse over mountains">
-    <div>
-      <h1>{v("Managing public lands in the national interest","Securing what the public must not find")}</h1>
-      <p>{v("The Department of Anomalous Affairs administers areas of federal land that require specialized management, so that the public may safely enjoy the remainder.","The Department locates, secures and conceals extraordinary discoveries on American soil. Closures are attributed to trail maintenance unless otherwise directed.")}</p>
-      <a class="button" href="#closures">View current closures</a>
-      <p class="motto"><span lang="la">In tenebris laboramus ut lucem protegamus</span><br>We work in the dark to protect the light.</p>
-    </div>
-  </div>
-</section>
-<section class="figures">
-  <div class="wrap">
-    <dl class="stats">
-      <div><dt>Year established</dt><dd>1947</dd></div>
-      <div><dt>{v("Areas under advisory","Sites under control")}</dt><dd>{v("4","5")}</dd></div>
-      <div><dt>{v("Records released","Records made uninteresting")}</dt><dd>{len(CS)}</dd></div>
-      <div><dt>{v("Requests answered in 2026","Requests denied in 2026")}</dt><dd>{v("164","163")}</dd></div>
-    </dl>
-  </div>
-</section>
-<section id="closures">
-  <div class="wrap">
-    <h2>{v("Current closures","Active containment sites")}</h2>
-    <p>{v("The following areas are closed or subject to restricted access. Visitors must comply with all posted signs.","The following sites are under Department control. Personnel must not read this section aloud on site.")}</p>
-{rows([(f'<h3>{n}</h3><p class="meta">{s}</p>',f'<p class="status">{v(st,ST[n])}</p><p>{v(p,i)}</p><p class="int"><a href="case-{CL[n]}.html">Read the {n} case file</a></p>') for n,s,st,p,i in closures])}
-    <p><a href="map.html">See these on a map</a></p>
-  </div>
-</section>
-{N.latest(v)}<section>
-  <div class="wrap">
-    <h2>About the Department</h2>
-    <p>{v("Since 1947, the Department has worked within the U.S. Department of the Interior to keep public lands safe, accessible and well documented. Its 235 employees support land managers in every region of the country. They serve in the <a href=\"office-director.html\">Office of the Director</a>, <a href=\"office-field-operations.html\">Field Operations</a>, <a href=\"office-recovery-and-collections.html\">Recovery and Collections</a>, <a href=\"office-survey-and-mapping.html\">Survey and Mapping</a>, and <a href=\"office-public-information.html\">Public Information</a>.","Since 1947, the Department has operated within the U.S. Department of the Interior without public notice. Its 235 employees serve in the <a href=\"office-director.html\">Office of the Director</a>, <a href=\"office-field-operations.html\">Field Operations</a>, <a href=\"office-recovery-and-collections.html\">Recovery and Collections</a>, <a href=\"office-survey-and-mapping.html\">Survey and Mapping</a>, and <a href=\"office-public-information.html\">Public Information</a>. Most of their neighbors believe they inspect culverts.")}</p>
-    <p><a href="about.html">Read about the Department</a></p>
-  </div>
-</section>
-<section>
-  <div class="wrap two">
-    <div>
-      <h2 id="reporting">Reporting an unusual discovery</h2>
-      <ol class="plain">
-        <li>Do not touch, move or name the item.</li>
-        <li>Leave the area by the route you entered. {v("Remain on marked trails.","If that route no longer exists, remain in place and await personnel.")}</li>
-        <li>Submit a report to the Department. {v("Most reports have an ordinary explanation.","An ordinary explanation will be assigned.")}</li>
-      </ol>
-      <a class="button" href="report.html">Submit a report</a>
-    </div>
-    <div class="panel">
-      <h2>From the Reading Room</h2>
-      <p>The Department releases records to the public when they are {v("no longer considered sensitive","no longer considered believable")}.</p>
-      <ul class="plain">
-        <li><a href="case-cold-ferry.html">The Cold Ferry object, 1951</a></li>
-        <li><a href="case-harrow-basin.html">Harrow Basin audio survey, 1962</a></li>
-        <li><a href="case-staff-guidance.html">Guidance on public inquiries, 2012</a></li>
-        <li><a href="annual-report.html">Annual report, 2026</a></li>
-      </ul>
-    </div>
-  </div>
-</section>''')
+import hometext
+page("index.html","Department of Anomalous Affairs","Closures and public information from the Department of Anomalous Affairs.",hometext.page(v,rows,N.latest(v),len(CS)))
 
 import offices as O
 OF=O.data(v)

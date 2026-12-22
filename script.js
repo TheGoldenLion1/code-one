@@ -117,7 +117,7 @@ openLinked();
 const mapSites = {
   harrow: {
     title: "Harrow Basin", state: "Wyoming", file: "case-harrow-basin.html",
-    status: ["Closed until further notice", "Active containment. Reopened March 9."],
+    status: ["Closed through March 31, 2027", "Active containment. Reopened March 9."],
     desc: ["This area is closed for scheduled trail maintenance. Visitors may observe temporary fencing and low-level equipment noise.",
       "No equipment is present. The hum rises in pitch when personnel approach. Maintain a distance of 400 yards."],
     facts: [["Access", "No entry", "No entry. 400-yard perimeter"], ["Last inspected", "December 18, 2026", "Continuous since March 9"], ["First closed", "1962", "1962. Hum resumed 2026"]]

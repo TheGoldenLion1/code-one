@@ -85,7 +85,7 @@ def page(v):
   </div>
 </section>'''
 def latest(v):
-    items="".join(f'\n      <li><p class="noticedate">{n["date"]}</p><p><a href="notices.html#{nid(n)}">{v(*n["title"])}</a></p></li>' for n in NOTICES[:3])
+    items="".join(f'\n      <li><p class="noticedate">{n["date"]}</p><div><p><a href="notices.html#{nid(n)}">{v(*n["title"])}</a></p><p>{v(n["pub"],n["int"])}</p></div></li>' for n in NOTICES[:3])
     return f'''<section>
   <div class="wrap">
     <h2>{v("Latest notices","Latest alerts")}</h2>

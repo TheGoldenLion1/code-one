@@ -14,7 +14,8 @@ The pages are generated, so edit the text in `tools/`, not in the `.html` files.
 Then run `python3 tools/build.py` and commit everything. The live site updates
 from the `main` branch. No installs are needed.
 
-- `tools/build.py`: home, about, records, search and 404 pages, plus the shared header and footer
+- `tools/build.py`: about, records, search and 404 pages, plus the shared header and footer
+- `tools/hometext.py`: the home page
 - `tools/cases.py`: the case files
 - `tools/casetext.py`: the longer case file sections, such as background, statements and readings
 - `tools/abouttext.py`: the text of the About page
