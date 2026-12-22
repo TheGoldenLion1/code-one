@@ -317,3 +317,16 @@ mark{background:#f6e3b8;color:#17212b;padding:0 .1em}
 .formline{border-top:0;padding-top:0}
 .pager{margin-top:1.5rem}
 .timeline h3{text-wrap:wrap}
+
+/* Annual report tables */
+table{width:100%;border-collapse:collapse;margin-top:.75rem;font-variant-numeric:tabular-nums}
+th,td{padding:.6rem .75rem;text-align:left;border-bottom:1px solid var(--line);font-weight:400}
+td,thead th:last-child{text-align:right}
+thead th{background:var(--button);color:var(--button-text);font-weight:700;border:0}
+tbody tr:nth-child(even){background:var(--panel)}
+tfoot th,tfoot td{font-weight:800;border-top:2px solid var(--text);border-bottom:2px solid var(--text)}
+tbody tr.int :is(th,td){color:var(--accent);font-weight:700}
+.tablenote{margin-top:.6rem}
+.annual .message{margin-top:0}
+.annual [id]{scroll-margin-top:1rem}
+@media(min-width:56rem){.annual .toc{grid-row:2/4}}

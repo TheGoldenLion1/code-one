@@ -11,7 +11,7 @@ class X(HTMLParser):
         if t not in("span","a","b","strong","em"): s.out.append(" ")
     def handle_startendtag(s,t,a): s.out.append(" ")
     def handle_endtag(s,t):
-        if t in("p","h2","h3","dt","dd","li","summary","legend") and not any(s.st):
+        if t in("p","h2","h3","dt","dd","li","summary","legend","td") and not any(s.st):
             last="".join(s.out[-3:]).rstrip()
             if last and last[-1].isalnum(): s.out.append(":" if t in("dt","h2") else ".")
         if t not in VOID and s.st: s.st.pop()
@@ -24,7 +24,7 @@ X0={"glance","toc","reviewed","marking","facts","formline","nudge"}
 def facts(m,skip): return " ".join(text(x,skip) for x in re.findall(r'<dl class="facts">.*?</dl>|<p class="formline">.*?</p>',m,re.S))
 def build():
     idx=[]
-    for f in ["index","about","records","map","notices","report","privacy","accessibility","records-requests"]+sorted(os.path.basename(p)[:-5] for p in glob.glob(R+"case-*.html")+glob.glob(R+"office-*.html")):
+    for f in ["index","about","records","map","notices","report","annual-report","privacy","accessibility","records-requests"]+sorted(os.path.basename(p)[:-5] for p in glob.glob(R+"case-*.html")+glob.glob(R+"office-*.html")):
         h=open(R+f+".html").read(); m=re.search(r'<main id="main">(.*?)</main>',h,re.S)[1]
         title=re.search("<title>(.*?)</title>",h)[1].split(" | ")[0]
         if f=="index": title="Home"

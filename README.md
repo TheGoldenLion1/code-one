@@ -18,6 +18,8 @@ from the `main` branch. No installs are needed.
 - `tools/cases.py`: the case files
 - `tools/offices.py`: the office pages
 - `tools/notices.py`: public notices. Add new ones at the top of the list
+- `tools/annual.py`: the 2026 annual report. Public totals must add up and cleared totals must not;
+  the build stops if either is wrong
 - `tools/policies.py`: policy pages and the "last reviewed" lines. The privacy and
   accessibility statements describe the real site, so keep them true
 - `tools/mappage.py`: the map page. The text for each map location is in `script.js`

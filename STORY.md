@@ -72,6 +72,8 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
   Island (Michigan), Bitter Fork Trail (West Virginia), Marrow Swamp (Georgia) and Section 40 (Kansas).
   The map gives them letters so the public never sees a gap where Nevada is.
 - Eight records have been released.
+- 2026 annual report: 1,204 reports received, 164 records requests (163 denied), 419 objects in storage.
+  In the cleared view every table is off by exactly one. Amory suspects the difference is Edith.
 
 ## Unanswered on purpose
 
@@ -86,6 +88,4 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
   December 14, 2026, and drops by one each day. Post a notice that day. What happens is undecided.
 - Idea: a hidden file on Edith, found only by following clues. The folder is empty except
   for a sign-out card with one name that should not be there.
-- Idea: a 2026 annual report in plain tables, where the cleared totals do not add up.
-  164 records requests were received in 2026.
 - Idea: a new case file written from the project owner's own idea.

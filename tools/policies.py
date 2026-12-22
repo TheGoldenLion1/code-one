@@ -48,6 +48,7 @@ def body(p,v):
 # file: (public date, public office, cleared text). Pages not listed use DEFAULT.
 DEFAULT=("December 18, 2026","Public Information","Page last reviewed December 18, 2026, by J. Whitlock. No corrections. Several regrets.")
 REVIEWED={
+"annual-report":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. Checked three times. Three different answers."),
 "index":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. No corrections. Several regrets."),
 "notices":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. Further notices expected."),
 "records":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. Interesting parts removed."),
