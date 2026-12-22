@@ -114,6 +114,16 @@ page("index.html","Department of Anomalous Affairs","Closures and public informa
     </div>
   </div>
 </section>
+<section class="figures">
+  <div class="wrap">
+    <dl class="stats">
+      <div><dt>Year established</dt><dd>1947</dd></div>
+      <div><dt>{v("Areas under advisory","Sites under control")}</dt><dd>{v("4","5")}</dd></div>
+      <div><dt>{v("Records released","Records made uninteresting")}</dt><dd>{len(CS)}</dd></div>
+      <div><dt>{v("Requests answered in 2026","Requests denied in 2026")}</dt><dd>{v("164","163")}</dd></div>
+    </dl>
+  </div>
+</section>
 <section id="closures">
   <div class="wrap">
     <h2>{v("Current closures","Active containment sites")}</h2>
@@ -259,10 +269,24 @@ page("about.html","About the Department | Department of Anomalous Affairs","What
 docs=[
 ("r-51","Incident","The Cold Ferry object","1951","Alaska",f'''<p>At 06:40 a survey crew reported {r("a dark metal sphere")} above the refuge at about 900 feet. It cast {r("no shadow")}.</p><p>Two attempts to lower it by cable failed. The cable was {r("returned to us, neatly coiled")}.</p><p><strong>Finding:</strong> {v("Weather balloon.","Origin unknown. Object remains in place. Flight ceiling to be made permanent.")}</p>'''),
 ("r-62","Survey","Harrow Basin audio survey","1962","Wyoming",f'''<p>Microphones were placed at six points around the basin for nine nights. All six recorded {r("the same voice")}, at the same volume, regardless of distance.</p><p>On the ninth night it {r("read out the names of the survey crew")}.</p><p><strong>Finding:</strong> {v("Wind.","Not wind. Tape 6 must not be played in a closed room.")}</p>'''),
+("r-67","Incident","Pell Harbor light sightings","1967","Maine",f'''<p>Several fishing crews reported a light at the former Pell Harbor station. The tower was {r("taken down in 1938")}.</p><p>The light flashes once every eight seconds. Crews who follow it {r("have always reached the harbor")}.</p><p><strong>Finding:</strong> {v("Reflection.","Not a reflection. The light is to be left on the charts.")}</p>'''),
 ("r-74","Survey","Lantern Caves depth measurements","1974","New Mexico",f'''<p>The lower level measured 212 feet at the start of the week and {r("219 feet")} by Friday. Instruments were checked and found to be accurate.</p><p>The crew recommends {r("that nobody measure it again, as it seems to respond")}.</p><p><strong>Finding:</strong> {v("Measurement error.","Growth is linked to observation. Survey program ended.")}</p>'''),
+("r-79","Incident","Section 40 ringing reports","1979","Kansas",f'''<p>An inspector reported a ringing sound in {r("the middle of an empty field")}. The utility company found {r("no line within nine miles")}.</p><p>On the second occasion, a member of the field team {r("answered it")}.</p><p><strong>Finding:</strong> {v("Utility line fault.","Not a utility line. Personnel must not say hello.")}</p>'''),
 ("r-88","Recovery","Item 88-014, found in a dry lakebed","1988","Nevada",f'''<p>A ranger recovered one {r("brass compass")} from the lakebed. It does not point north. It points to {r("whoever held it last")}.</p><p>Storage: {r("lead-lined drawer, facing the wall")}.</p><p><strong>Finding:</strong> {v("Lost property. No claim received.","Contained. Ranger’s request for transfer approved.")}</p>'''),
 ("r-03","Incident","Saint Orrin missing tour group","2003","Utah",f'''<p>A party of fourteen left the overlook at 8:15 p.m. and returned at 8:20 p.m. with {r("fifteen people")}. All of them had {r("valid tickets")}.</p><p>All members of the party stated that nothing was wrong.</p><p><strong>Finding:</strong> {v("Clerical error at the ticket desk.","Additional individual not identified. Annual check-ins continue.")}</p>'''),
 ("r-12","Guidance","Guidance on public inquiries","2012","All offices",f'''<p>Since the events in New York, the public has become more receptive to unusual explanations. Personnel are therefore directed to {r("make all ordinary explanations less interesting")}.</p><p>Approved topics: drainage, bats, permit backlogs. Retired topic: {r("swamp gas")}.</p><p><strong>Status:</strong> {v("Routine communications policy.","In force. Drainage remains the preferred explanation.")}</p>'''),
+]
+PENDING=[
+("Storage arrangements, 1952","DOA-52-001","Under review. Expected release date to be confirmed.","Two items, one room, one night. The night watchman’s statement is in his handwriting. So is the reply."),
+("Trail inspection, 1953","DOA-53-006","Under review. The original is being repaired.","Six inspectors walked the trail. All six drew a map. No two maps show the same trail, and one shows the inspectors."),
+("Portrait inventory, 1971","DOA-71-002","Under review. Photographs are being replaced.","Lists every portrait in the building. There is one more frame than there are portraits."),
+("Survey equipment, 1974","DOA-74-007","Under review. Currently on loan within the Department.","Signed out by C. Amory in 2014. Four pages. Not returned."),
+]
+TYPES=[
+("Incident","Form 12","Describes an event reported by visitors or personnel.","Describes what happened, then what will be said to have happened."),
+("Survey","Form 20","Presents measurements and observations made at a site.","Presents measurements made at a site, and whether the site objected."),
+("Recovery","Form 31","Describes an object found on public land and its condition.","Describes an object, where it is kept, and what it must not be kept near."),
+("Guidance","Form 4","Sets out how personnel should carry out their work.","Written after somebody carried it out differently."),
 ]
 kinds=["Incident","Survey","Recovery","Guidance"]
 NO={c["rid"]:c["no"] for c in CS}
@@ -287,9 +311,31 @@ page("records.html","Reading Room | Department of Anomalous Affairs","Released r
     <p id="count" class="meta" role="status"></p>
 {dhtml}
   </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>{v("Records under review","Records that will not be released")}</h2>
+    <p>{v("The following records are not yet available. Titles are listed as a courtesy.","The titles below were published by mistake. Removing them would attract attention.")}</p>
+{rows([(f"<h3>{t}</h3><p class='meta'>Case {n}</p>",f"<p>{v(p,i)}</p>") for t,n,p,i in PENDING])}
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Types of record</h2>
+{rows([(f"<h3>{t}</h3><p class='meta'>{n}</p>",f"<p>{v(p,i)}</p>") for t,n,p,i in TYPES])}
+    <p>{v("To ask about other records, see <a href=\"records-requests.html\">Records Requests</a>.","Anyone who asks about other records should be directed to <a href=\"records-requests.html\">Records Requests</a>, where the matter will end.")}</p>
+  </div>
 </section>''')
 
-seen=[("light","Light with no identifiable source"),("sound","Sound that appeared aware of the observer"),("object","Object inconsistent with its surroundings"),("animal","Animal of irregular appearance or conduct"),("time","Discrepancy in elapsed time")]
+RECENT=[
+("December 19, 2026","Wisconsin","Lights on a lake at night","Explained as lanterns used for ice fishing.","There was no ice on the lake. The people fishing had not noticed."),
+("December 11, 2026","Arizona","Footsteps on an empty trail","Explained as an echo.","The footsteps reached the trailhead nine minutes before the hiker did."),
+("November 30, 2026","Oregon","Large animal near a parking area","Explained as a bison.","There are no bison in that part of Oregon. It had been waiting there since Tuesday."),
+("November 21, 2026","Virginia","Door in a hillside","Explained as an old root cellar.","Locked from the inside. The witness knocked. Somebody knocked back."),
+("November 1, 2026","Montana","Missing time","Explained as the end of daylight saving time.","The witness lost four hours. Daylight saving time returned one of them."),
+]
+PARTY="".join(f"<option>{n}</option>" for n in ("1","2","3","4","5","6 or more"))
+seen=[("light","Light with no identifiable source"),("sound","Sound that appeared aware of the observer"),("object","Object inconsistent with its surroundings"),("animal","Animal of irregular appearance or conduct"),("time","Discrepancy in elapsed time"),("trail","Trail or road that did not match the map"),("voice","Voice or telephone with no visible source"),("person","Person who was not present at the start of the visit"),("weather","Weather limited to a small area")]
 page("report.html","Report a sighting | Department of Anomalous Affairs","Report an unusual sighting to the Department of Anomalous Affairs.",f'''
 <section class="pagehead">
   <div class="wrap">
@@ -300,24 +346,60 @@ page("report.html","Report a sighting | Department of Anomalous Affairs","Report
   </div>
 </section>
 <section>
-  <div class="wrap">
+  <div class="wrap office reportpage">
+    <div class="office-main">
+    <h2>Report an observation</h2>
     <form id="report" novalidate>
       <fieldset>
-        <label>Location of observation<select name="place"><option>National park</option><option>Wildlife refuge</option><option>Desert or dry lakebed</option><option>Cave or mine</option><option>Location not shown on any map</option></select></label>
+        <label>Location of observation<select name="place"><option>National park</option><option>Wildlife refuge</option><option>Desert or dry lakebed</option><option>Cave or mine</option><option>Trail or overlook</option><option>Shoreline or lighthouse</option><option>Open field</option><option>Location not shown on any map</option></select></label>
       </fieldset>
       <fieldset>
         <legend>Nature of observation (select all that apply)</legend>
         <p class="error" id="error" role="alert" hidden>Select at least one observation to continue.</p>
         {"".join(f'<label class="opt"><input type="checkbox" name="seen" value="{k}">{t}</label>' for k,t in seen)}
       </fieldset>
+      <fieldset class="pair">
+        <label>People in your party at the start<select name="before">{PARTY}</select></label>
+        <label>People in your party at the end<select name="after">{PARTY}</select></label>
+      </fieldset>
       <button class="button">Submit report</button>
     </form>
     <div id="result" class="panel" tabindex="-1" hidden>
       <h2>{v("Your report has been reviewed","Case opened")}</h2>
       <p>Case <strong id="case"></strong>, <span id="where"></span></p>
+      <dl class="facts">
+        <div><dt>Assigned to</dt><dd id="office"></dd></div>
+        <div><dt>{v("Status","Priority")}</dt><dd id="priority"></dd></div>
+      </dl>
       <ul class="plain" id="findings"></ul>
       <p>{v("No further action is required. The Department thanks you for visiting your public lands.","Contact the witness within one hour. Use the drainage explanation.")}</p>
     </div>
+    </div>
+    <div class="office-side">
+      <div class="panel glance">
+        <h2>What happens next</h2>
+        <ol class="plain">
+          <li>{v("Your report is given a case number.","The report is given a case number. The witness is given one as well.")}</li>
+          <li>{v("Personnel compare it with earlier reports.","Personnel compare it with earlier reports, and with later ones where available.")}</li>
+          <li>{v("An office is assigned.","An office is assigned. It is usually already on site.")}</li>
+          <li>{v("You receive an explanation.","The witness receives an explanation and stops asking.")}</li>
+        </ol>
+      </div>
+      <div class="panel">
+        <h2>Before you report</h2>
+        <ul class="plain">
+          <li>{v("Move to a safe place.","Move away from the item. If it moves as well, stop.")}</li>
+          <li>{v("Count the people in your party.","Count the party twice. Record both numbers.")}</li>
+          <li>{v("Do not return to take a photograph.","Do not return to take a photograph. Several witnesses are already in it.")}</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>{v("Recent reports","Recent reports and actual findings")}</h2>
+{rows([(f"<h3>{d}</h3><p class='meta'>{s}</p>",f"<p><strong>{t}.</strong> {v(p,i)}</p>") for d,s,t,p,i in RECENT])}
   </div>
 </section>''')
 

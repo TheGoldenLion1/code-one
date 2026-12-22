@@ -58,7 +58,7 @@ def extras(v):
 "public-information":dict(
   bio=bio_section("About the Director",[
     v("June Whitlock joined the Department as a records officer and was appointed Director in 2003.","June Whitlock identified the fifth name on tape 6 in 1988, while working as a records officer. The appointment as Director followed in 2003."),
-    v("Director Whitlock oversees all public statements and the review of records for release.","Director Whitlock keeps a second telephone on the desk. It is not connected. It has rung six times.")]),
+    v("Director Whitlock oversees all public statements and the review of records for release.","Director Whitlock keeps a second telephone on the desk. It is not connected. It has rung seven times.")]),
   more=table(v("Terms used in notices","Approved explanations"),[
     ("Drainage",v("Water may collect in low areas after rain. Please use another route.","First choice since 2012. Suitable for any incident, including those indoors.")),
     ("Trail maintenance",v("Personnel are repairing a path or its surroundings.","Suitable for long closures. The longest so far has lasted sixty-four years.")),
@@ -102,7 +102,7 @@ dict(slug="field-operations",name="Field Operations",est="1947",head="Ray Dufres
  intro=v("Field Operations maintains safe conditions on Department-managed land and carries out temporary closures.","Field Operations is first to arrive at every incident and last to leave. It secures the perimeter and controls who remembers seeing it."),
  duties=[("Maintains fencing, signage and access roads.","Establishes perimeters. Fencing faces inward."),("Carries out temporary and seasonal closures.","Selects a closure reason from the approved list."),("Assists visitors who have become lost.","Confirms that the correct number of visitors has been found.")],
  say=v("Most of what we do is fences and signs. If you see one of ours, please take it seriously.","New personnel ask me what tape 6 sounds like. It sounds like someone reading a list. You will be fine unless you are on it."),
- cases=["cold-ferry","saint-orrin"]),
+ cases=["cold-ferry","pell-harbor","section-40","saint-orrin"]),
 dict(slug="recovery-and-collections",name="Recovery and Collections",est="1952",head="Harold Pruitt",title="Director, Recovery and Collections",since=v("Appointed 1998","Appointed 1998. Has not taken leave. Does not say why."),staff=v("38 employees","38 employees. No two may hold the same key."),
  intro=v("Recovery and Collections preserves objects of historical interest found on federal land.","Recovery and Collections removes anomalous items from public land and keeps them away from the public, and from one another."),
  duties=[("Catalogs and preserves recovered objects.","Assigns each item a number. Items must not be given names."),("Maintains secure, climate-controlled storage.","Maintains separate storage for each item. Climate is not the concern."),("Processes claims for lost property.","Interviews anyone who claims an item. No claim has been genuine.")],

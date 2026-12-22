@@ -15,10 +15,10 @@
   <meta property="og:url" content="https://thegoldenlion1.github.io/department-of-anomalous-affairs/map.html">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.png">
-  <link rel="stylesheet" href="style.css?v=6f346d6c">
+  <link rel="stylesheet" href="style.css?v=9d7b251c">
   <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("doa-view")==="cleared")document.documentElement.dataset.view="cleared"}catch{}</script>
   
-  <script src="script.js?v=3ebdb00b" defer></script>
+  <script src="script.js?v=f4c7b2d0" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -82,9 +82,24 @@
         <g class="map-pin int" data-site="lakebed" tabindex="0" role="button" aria-pressed="false" aria-label="Dry lakebed, Nevada" transform="translate(141 245)">
           <circle class="hit" r="54"/><circle class="ring" r="43"/><g class="int"><path class="mark recovery" d="M-15-28H15L30 0L15 28H-15L-30 0Z"/><text class="on-recovery" y="11">5</text></g>
         </g>
+        <g class="map-pin" data-site="pell-harbor" tabindex="0" role="button" aria-pressed="false" aria-label="Pell Harbor, Maine" transform="translate(925 112)">
+          <circle class="hit" r="54"/><circle class="ring" r="43"/><g class="pub"><circle class="mark open" r="25"/><text class="on-open" y="11">A</text></g><g class="int"><path class="mark watch" d="M0-34L34 26H-34Z"/><text class="on-watch" y="20">A</text></g>
+        </g>
+        <g class="map-pin" data-site="station-island" tabindex="0" role="button" aria-pressed="false" aria-label="Station Island, Michigan" transform="translate(629 110)">
+          <circle class="hit" r="54"/><circle class="ring" r="43"/><g class="pub"><circle class="mark open" r="25"/><text class="on-open" y="11">B</text></g><g class="int"><path class="mark watch" d="M0-34L34 26H-34Z"/><text class="on-watch" y="20">B</text></g>
+        </g>
+        <g class="map-pin" data-site="bitter-fork" tabindex="0" role="button" aria-pressed="false" aria-label="Bitter Fork Trail, West Virginia" transform="translate(773 287)">
+          <circle class="hit" r="54"/><circle class="ring" r="43"/><g class="pub"><circle class="mark open" r="25"/><text class="on-open" y="11">C</text></g><g class="int"><path class="mark watch" d="M0-34L34 26H-34Z"/><text class="on-watch" y="20">C</text></g>
+        </g>
+        <g class="map-pin" data-site="marrow-swamp" tabindex="0" role="button" aria-pressed="false" aria-label="Marrow Swamp, Georgia" transform="translate(763 462)">
+          <circle class="hit" r="54"/><circle class="ring" r="43"/><g class="pub"><circle class="mark open" r="25"/><text class="on-open" y="11">D</text></g><g class="int"><path class="mark watch" d="M0-34L34 26H-34Z"/><text class="on-watch" y="20">D</text></g>
+        </g>
+        <g class="map-pin" data-site="section-40" tabindex="0" role="button" aria-pressed="false" aria-label="Section 40, Kansas" transform="translate(436 311)">
+          <circle class="hit" r="54"/><circle class="ring" r="43"/><g class="pub"><circle class="mark open" r="25"/><text class="on-open" y="11">E</text></g><g class="int"><path class="mark watch" d="M0-34L34 26H-34Z"/><text class="on-watch" y="20">E</text></g>
+        </g>
       </svg>
       <ul class="map-legend pub"><li><svg viewBox="-36 -36 72 72" aria-hidden="true"><circle class="mark open" r="25"/></svg>Open</li><li><svg viewBox="-36 -36 72 72" aria-hidden="true"><path class="mark closed" d="M0-33L33 0L0 33L-33 0Z"/></svg>Closed or limited</li></ul>
-      <ul class="map-legend int"><li><svg viewBox="-36 -36 72 72" aria-hidden="true"><path class="mark closed" d="M0-33L33 0L0 33L-33 0Z"/></svg>Restricted</li><li><svg viewBox="-36 -36 72 72" aria-hidden="true"><rect class="mark active" x="-24" y="-24" width="48" height="48"/></svg>Active containment</li><li><svg viewBox="-36 -36 72 72" aria-hidden="true"><path class="mark recovery" d="M-15-28H15L30 0L15 28H-15L-30 0Z"/></svg>Recovery site</li></ul>
+      <ul class="map-legend int"><li><svg viewBox="-36 -36 72 72" aria-hidden="true"><path class="mark closed" d="M0-33L33 0L0 33L-33 0Z"/></svg>Restricted</li><li><svg viewBox="-36 -36 72 72" aria-hidden="true"><rect class="mark active" x="-24" y="-24" width="48" height="48"/></svg>Active containment</li><li><svg viewBox="-36 -36 72 72" aria-hidden="true"><path class="mark watch" d="M0-34L34 26H-34Z"/></svg>Under observation</li><li><svg viewBox="-36 -36 72 72" aria-hidden="true"><path class="mark recovery" d="M-15-28H15L30 0L15 28H-15L-30 0Z"/></svg>Recovery site</li></ul>
       <p class="meta int">Dashed line indicates the bearing of Item 88-014 since October 2003.</p>
       <div class="map-list" role="group" aria-label="Locations">
         <button type="button" data-site="harrow" aria-pressed="false">1. Harrow Basin</button>
@@ -92,6 +107,11 @@
         <button type="button" data-site="cold-ferry" aria-pressed="false">3. Cold Ferry</button>
         <button type="button" data-site="saint-orrin" aria-pressed="false">4. Saint Orrin</button>
         <button type="button" data-site="lakebed" aria-pressed="false" class="int">5. Dry lakebed</button>
+        <button type="button" data-site="pell-harbor" aria-pressed="false">A. Pell Harbor</button>
+        <button type="button" data-site="station-island" aria-pressed="false">B. Station Island</button>
+        <button type="button" data-site="bitter-fork" aria-pressed="false">C. Bitter Fork Trail</button>
+        <button type="button" data-site="marrow-swamp" aria-pressed="false">D. Marrow Swamp</button>
+        <button type="button" data-site="section-40" aria-pressed="false">E. Section 40</button>
       </div>
     </div>
     <div class="panel" aria-live="polite">
@@ -99,11 +119,24 @@
       <h2 id="map-title"></h2>
       <p class="status" id="map-status"></p>
       <p id="map-desc"></p>
+      <dl class="facts" id="map-facts"></dl>
       <p id="map-link"></p>
     </div>
   </div>
 </section>
-<div class="wrap reviewed"><p><span class="pub">Page last reviewed November 20, 2026, by the Office of Survey and Mapping.</span><span class="int"> Page last reviewed November 20, 2026, by W. Bexley. One location has moved. The map has not.</span></p></div>
+<section>
+  <div class="wrap">
+    <h2>How areas are classified</h2>
+    <ul class="rows"><li><h3>Open</h3><p><span class="pub">Visitors are welcome during posted hours.</span><span class="int"> No Department interest, or none that visitors have noticed.</span></p></li><li><h3>Closed or limited</h3><p><span class="pub">Access is restricted for safety, maintenance or wildlife protection.</span><span class="int"> The site is contained. It is not expected to improve.</span></p></li><li class=int><h3>Under observation</h3><p><span class="pub">This classification is for internal use.</span><span class="int"> The site is harmless so far. Personnel visit twice a year and compare notes with the previous visit.</span></p></li></ul>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2><span class="pub">Before you visit</span><span class="int"> Advice given to visitors</span></h2>
+    <ul class="rows"><li><h3>Check the notices</h3><p><span class="pub">Conditions can change at short notice. See <a href="notices.html">current notices</a>.</span><span class="int"> Conditions can change while they are being read. See <a href="notices.html">current alerts</a>.</span></p></li><li><h3>Use a current map</h3><p><span class="pub">Older maps may not show recent changes.</span><span class="int"> Older maps may show places that have asked to be left off.</span></p></li><li><h3>Tell someone your route</h3><p><span class="pub">Let someone know when you expect to return.</span><span class="int"> Let someone know how many of you there are.</span></p></li><li><h3>Report anything unusual</h3><p><span class="pub">Use the <a href="report.html">report form</a>.</span><span class="int"> Direct visitors to the <a href="report.html">report form</a>. Do not agree with them.</span></p></li></ul>
+  </div>
+</section>
+<div class="wrap reviewed"><p><span class="pub">Page last reviewed December 22, 2026, by the Office of Survey and Mapping.</span><span class="int"> Page last reviewed December 22, 2026, by W. Bexley. One location has moved. The map has not.</span></p></div>
 </main>
 <footer>
   <div class="wrap directory">

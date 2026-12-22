@@ -1,6 +1,10 @@
 """Public notices, newest first. Add a new one at the top of the list and run build.py.
 The three newest also appear on the home page."""
 NOTICES=[
+dict(no="2026-20",date="December 22, 2026",kind="Information",office="Public Information",case="section-40",
+ title=("Two records added to the Reading Room","Two records released"),
+ pub="Records concerning Pell Harbor, Maine, and Section 40, Kansas, are now available in the Reading Room. Both matters were resolved at the time.",
+ int="Neither matter was resolved. The Section 40 record was approved for release on December 21. Nobody in this office approved it. The signature is not one we have on file, but the second telephone rang as it was being checked."),
 dict(no="2026-19",date="December 18, 2026",kind="Closure",office="Field Operations",case="harrow-basin",
  title=("Harrow Basin: closure extended","Harrow Basin: countdown in progress"),
  pub="Harrow Basin will remain closed through March 31, 2027, to allow scheduled trail maintenance to be completed. Visitors should plan alternative routes.",

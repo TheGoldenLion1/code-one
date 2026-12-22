@@ -57,12 +57,19 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - The file Amory kept was four pages long when she signed it out.
 - Lantern Caves: two people watch Edith's line at all times. It has never gone slack.
 - Edith phones June Whitlock and asks what year it is, and lately what day. The phone is not
-  connected and has rung six times.
+  connected and has rung seven times (the seventh on December 21, 2026).
+- Section 40, Kansas: a telephone rings in an empty field whenever Whitlock's second phone does. In 1979
+  a woman on the line asked how deep they were. Whitlock says it is the same woman, no older.
+- Pell Harbor, Maine: the lighthouse came down in 1938 and its light still shines. It guides ships in safely.
 - The first two items recovered are stored 900 miles apart, each facing the other.
 - Founded 1947 with nine employees. Now 235 employees, "plus one" in the cleared view. The extra
   one is Edith, still counted in Survey and Mapping (26, plus one).
 - The public sees four sites. The cleared view has five, because the compass site in Nevada is
   left out of the public count on purpose.
+- Five more places are "under observation" and count toward neither number: Pell Harbor (Maine), Station
+  Island (Michigan), Bitter Fork Trail (West Virginia), Marrow Swamp (Georgia) and Section 40 (Kansas).
+  The map gives them letters so the public never sees a gap where Nevada is.
+- Eight records have been released.
 
 ## Unanswered on purpose
 

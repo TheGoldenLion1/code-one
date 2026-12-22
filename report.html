@@ -15,10 +15,10 @@
   <meta property="og:url" content="https://thegoldenlion1.github.io/department-of-anomalous-affairs/report.html">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.png">
-  <link rel="stylesheet" href="style.css?v=6f346d6c">
+  <link rel="stylesheet" href="style.css?v=9d7b251c">
   <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("doa-view")==="cleared")document.documentElement.dataset.view="cleared"}catch{}</script>
   
-  <script src="script.js?v=3ebdb00b" defer></script>
+  <script src="script.js?v=f4c7b2d0" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -63,27 +63,84 @@
   </div>
 </section>
 <section>
-  <div class="wrap">
+  <div class="wrap office reportpage">
+    <div class="office-main">
+    <h2>Report an observation</h2>
     <form id="report" novalidate>
       <fieldset>
-        <label>Location of observation<select name="place"><option>National park</option><option>Wildlife refuge</option><option>Desert or dry lakebed</option><option>Cave or mine</option><option>Location not shown on any map</option></select></label>
+        <label>Location of observation<select name="place"><option>National park</option><option>Wildlife refuge</option><option>Desert or dry lakebed</option><option>Cave or mine</option><option>Trail or overlook</option><option>Shoreline or lighthouse</option><option>Open field</option><option>Location not shown on any map</option></select></label>
       </fieldset>
       <fieldset>
         <legend>Nature of observation (select all that apply)</legend>
         <p class="error" id="error" role="alert" hidden>Select at least one observation to continue.</p>
-        <label class="opt"><input type="checkbox" name="seen" value="light">Light with no identifiable source</label><label class="opt"><input type="checkbox" name="seen" value="sound">Sound that appeared aware of the observer</label><label class="opt"><input type="checkbox" name="seen" value="object">Object inconsistent with its surroundings</label><label class="opt"><input type="checkbox" name="seen" value="animal">Animal of irregular appearance or conduct</label><label class="opt"><input type="checkbox" name="seen" value="time">Discrepancy in elapsed time</label>
+        <label class="opt"><input type="checkbox" name="seen" value="light">Light with no identifiable source</label><label class="opt"><input type="checkbox" name="seen" value="sound">Sound that appeared aware of the observer</label><label class="opt"><input type="checkbox" name="seen" value="object">Object inconsistent with its surroundings</label><label class="opt"><input type="checkbox" name="seen" value="animal">Animal of irregular appearance or conduct</label><label class="opt"><input type="checkbox" name="seen" value="time">Discrepancy in elapsed time</label><label class="opt"><input type="checkbox" name="seen" value="trail">Trail or road that did not match the map</label><label class="opt"><input type="checkbox" name="seen" value="voice">Voice or telephone with no visible source</label><label class="opt"><input type="checkbox" name="seen" value="person">Person who was not present at the start of the visit</label><label class="opt"><input type="checkbox" name="seen" value="weather">Weather limited to a small area</label>
+      </fieldset>
+      <fieldset class="pair">
+        <label>People in your party at the start<select name="before"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6 or more</option></select></label>
+        <label>People in your party at the end<select name="after"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6 or more</option></select></label>
       </fieldset>
       <button class="button">Submit report</button>
     </form>
     <div id="result" class="panel" tabindex="-1" hidden>
       <h2><span class="pub">Your report has been reviewed</span><span class="int"> Case opened</span></h2>
       <p>Case <strong id="case"></strong>, <span id="where"></span></p>
+      <dl class="facts">
+        <div><dt>Assigned to</dt><dd id="office"></dd></div>
+        <div><dt><span class="pub">Status</span><span class="int"> Priority</span></dt><dd id="priority"></dd></div>
+      </dl>
       <ul class="plain" id="findings"></ul>
       <p><span class="pub">No further action is required. The Department thanks you for visiting your public lands.</span><span class="int"> Contact the witness within one hour. Use the drainage explanation.</span></p>
     </div>
+    </div>
+    <div class="office-side">
+      <div class="panel glance">
+        <h2>What happens next</h2>
+        <ol class="plain">
+          <li><span class="pub">Your report is given a case number.</span><span class="int"> The report is given a case number. The witness is given one as well.</span></li>
+          <li><span class="pub">Personnel compare it with earlier reports.</span><span class="int"> Personnel compare it with earlier reports, and with later ones where available.</span></li>
+          <li><span class="pub">An office is assigned.</span><span class="int"> An office is assigned. It is usually already on site.</span></li>
+          <li><span class="pub">You receive an explanation.</span><span class="int"> The witness receives an explanation and stops asking.</span></li>
+        </ol>
+      </div>
+      <div class="panel">
+        <h2>Before you report</h2>
+        <ul class="plain">
+          <li><span class="pub">Move to a safe place.</span><span class="int"> Move away from the item. If it moves as well, stop.</span></li>
+          <li><span class="pub">Count the people in your party.</span><span class="int"> Count the party twice. Record both numbers.</span></li>
+          <li><span class="pub">Do not return to take a photograph.</span><span class="int"> Do not return to take a photograph. Several witnesses are already in it.</span></li>
+        </ul>
+      </div>
+    </div>
   </div>
 </section>
-<div class="wrap reviewed"><p><span class="pub">Page last reviewed December 18, 2026, by the Office of Public Information.</span><span class="int"> Page last reviewed December 18, 2026, by J. Whitlock. No corrections. Several regrets.</span></p></div>
+<section>
+  <div class="wrap">
+    <h2><span class="pub">Recent reports</span><span class="int"> Recent reports and actual findings</span></h2>
+<ul class="rows">
+  <li>
+    <div><h3>December 19, 2026</h3><p class='meta'>Wisconsin</p></div>
+    <div><p><strong>Lights on a lake at night.</strong> <span class="pub">Explained as lanterns used for ice fishing.</span><span class="int"> There was no ice on the lake. The people fishing had not noticed.</span></p></div>
+  </li>
+  <li>
+    <div><h3>December 11, 2026</h3><p class='meta'>Arizona</p></div>
+    <div><p><strong>Footsteps on an empty trail.</strong> <span class="pub">Explained as an echo.</span><span class="int"> The footsteps reached the trailhead nine minutes before the hiker did.</span></p></div>
+  </li>
+  <li>
+    <div><h3>November 30, 2026</h3><p class='meta'>Oregon</p></div>
+    <div><p><strong>Large animal near a parking area.</strong> <span class="pub">Explained as a bison.</span><span class="int"> There are no bison in that part of Oregon. It had been waiting there since Tuesday.</span></p></div>
+  </li>
+  <li>
+    <div><h3>November 21, 2026</h3><p class='meta'>Virginia</p></div>
+    <div><p><strong>Door in a hillside.</strong> <span class="pub">Explained as an old root cellar.</span><span class="int"> Locked from the inside. The witness knocked. Somebody knocked back.</span></p></div>
+  </li>
+  <li>
+    <div><h3>November 1, 2026</h3><p class='meta'>Montana</p></div>
+    <div><p><strong>Missing time.</strong> <span class="pub">Explained as the end of daylight saving time.</span><span class="int"> The witness lost four hours. Daylight saving time returned one of them.</span></p></div>
+  </li>
+</ul>
+  </div>
+</section>
+<div class="wrap reviewed"><p><span class="pub">Page last reviewed December 22, 2026, by the Office of Public Information.</span><span class="int"> Page last reviewed December 22, 2026, by J. Whitlock. Three reports arrived before the page was opened.</span></p></div>
 </main>
 <footer>
   <div class="wrap directory">

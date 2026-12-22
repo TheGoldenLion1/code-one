@@ -21,7 +21,7 @@ dict(file="accessibility",title="Accessibility",
  (v("Access to Department areas","Access to Department sites"),"<p>"+v("Closed areas are closed to all visitors. No exceptions are made.","The lower level of Lantern Caves has no accessible route. It has no reliable route of any kind.")+"</p>"),
  ]),
 dict(file="records-requests",title="Records Requests",
- intro=v("The Department is committed to openness and makes records available whenever circumstances allow.","The Department is committed to the appearance of openness. Circumstances have allowed it six times."),
+ intro=v("The Department is committed to openness and makes records available whenever circumstances allow.","The Department is committed to the appearance of openness. Circumstances have allowed it eight times."),
  real="This is a fan fiction project, and no requests are accepted here. To request real U.S. government records, visit <a href=\"https://www.foia.gov/\">FOIA.gov</a>.",
  parts=[
  ("Before making a request","<p>Many records are already available in the <a href=\"records.html\">Reading Room</a>. "+v("Visitors are encouraged to look there first.","Direct requesters there first. Most do not come back.")+"</p>"),
@@ -48,6 +48,12 @@ def body(p,v):
 # file: (public date, public office, cleared text). Pages not listed use DEFAULT.
 DEFAULT=("December 18, 2026","Public Information","Page last reviewed December 18, 2026, by J. Whitlock. No corrections. Several regrets.")
 REVIEWED={
+"index":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. No corrections. Several regrets."),
+"notices":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. Further notices expected."),
+"records":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. Interesting parts removed."),
+"report":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. Three reports arrived before the page was opened."),
+"case-pell-harbor":("December 21, 2026","Field Operations","Page last reviewed December 21, 2026, by R. Dufresne, by lamplight. No lamp was brought."),
+"case-section-40":("December 21, 2026","Field Operations","Page last reviewed December 21, 2026, by J. Whitlock. The review was interrupted by a call."),
 "case-cold-ferry":("August 14, 2026","Field Operations","Page last reviewed August 14, 2026, by R. Dufresne. Object confirmed in place."),
 "case-harrow-basin":("December 18, 2026","Survey and Mapping","Page last reviewed December 18, 2026, by R. Dufresne, who was asked not to."),
 "case-lantern-caves":("June 5, 2026","Survey and Mapping","Page last reviewed December 21, 2026, by E. Sorrel. This entry cannot be removed."),
@@ -58,7 +64,7 @@ REVIEWED={
 "office-field-operations":("September 1, 2026","Field Operations","Page last reviewed September 1, 2026, by R. Dufresne. Personnel count correct."),
 "office-recovery-and-collections":("September 1, 2026","Recovery and Collections","Page last reviewed September 1, 2026, by H. Pruitt, in person, alone."),
 "office-survey-and-mapping":("September 1, 2026","Survey and Mapping","Page last reviewed September 1, 2026, by W. Bexley. Corrections were already made when the page was opened."),
-"map":("November 20, 2026","Survey and Mapping","Page last reviewed November 20, 2026, by W. Bexley. One location has moved. The map has not."),
+"map":("December 22, 2026","Survey and Mapping","Page last reviewed December 22, 2026, by W. Bexley. One location has moved. The map has not."),
 }
 def reviewed(f,v):
     if f in("404.html","search.html"): return ""

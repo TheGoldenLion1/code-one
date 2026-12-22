@@ -284,3 +284,22 @@ mark{background:#f6e3b8;color:#17212b;padding:0 .1em}
 .officehead .meta{color:#c3ced8}
 .officehead .marking{color:var(--text);border-color:var(--gold)}
 .officehead .button{background:var(--gold);color:var(--navy)}
+
+/* Home page figures */
+.figures{background:var(--panel);padding-block:1.5rem}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem 2rem}
+.stats div{display:flex;flex-direction:column-reverse;justify-content:flex-end;border-left:4px solid var(--gold);padding-left:.9rem}
+.stats dt{margin:0;font-weight:500;font-size:.95rem;color:var(--muted)}
+.stats dd{font:750 1.9rem/1.2 Merriweather,Georgia,serif}
+@media(min-width:50rem){.stats{grid-template-columns:repeat(4,1fr)}}
+
+/* Map and report additions */
+.mark.watch{fill:#2f6690}
+#map-facts{grid-template-columns:1fr;margin:1rem 0}
+#map-facts dd{font-size:1rem}
+.pair{display:grid;gap:1rem}
+.reportpage .glance .plain{margin-bottom:0}
+@media(min-width:40rem){.pair{grid-template-columns:1fr 1fr;align-items:end}}
+@media(min-width:56rem){.reportpage{grid-template-rows:auto}.reportpage .office-main{grid-row:1}.reportpage .office-side{grid-row:1}}
+.office-side .glance{grid-column:auto}
+.reportpage form{margin-top:1rem}
