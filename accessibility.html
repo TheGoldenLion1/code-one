@@ -15,10 +15,10 @@
   <meta property="og:url" content="https://thegoldenlion1.github.io/department-of-anomalous-affairs/accessibility.html">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.png">
-  <link rel="stylesheet" href="style.css?v=ed2cbcb3">
+  <link rel="stylesheet" href="style.css?v=6151e9cc">
   <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("doa-view")==="cleared")document.documentElement.dataset.view="cleared"}catch{}</script>
   
-  <script src="script.js?v=f4c7b2d0" defer></script>
+  <script src="script.js?v=d8fb9e94" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -55,25 +55,43 @@
   <div class="wrap">
     <div>
     <h1>Accessibility</h1>
-    <p><span class="pub">The Department aims to make this site usable by everyone.</span><span class="int"> The Department aims to make this site usable by everyone, including personnel who are no longer able to describe what they see.</span></p>
+    <p><span class="pub">The Department aims to make this site usable by everyone. This page describes how the site works, how it has been checked and what its limits are.</span><span class="int"> The Department aims to make this site usable by everyone, including personnel who are no longer able to describe what they see.</span></p>
     </div>
     <img src="assets/seal.webp" alt="" width="840" height="840">
   </div>
 </section>
-<section>
-  <div class="wrap policy">
-      <p class="panel">This is a fan fiction project, not a government website. The statements on this page about how the site works are true.</p>
-      <h2>Features</h2>
-      <ul class="plain"><li>Every page can be used with a keyboard alone.</li><li>Map locations have text labels, and each one is also listed as a button.</li><li>Redacted passages are announced as “redacted” by screen readers.</li><li>Pages can be enlarged and fit small screens.</li><li>Animation is turned off for visitors whose devices request reduced motion.</li></ul>
-      <h2>Known limits</h2>
-      <p>The site has not been formally tested against an accessibility standard. Some features, including search and the cleared view, require JavaScript.</p>
-      <h2>Report a problem</h2>
-      <p>If part of the site is difficult to use, please tell the person who shared it with you.</p>
-      <h2><span class="pub">Access to Department areas</span><span class="int"> Access to Department sites</span></h2>
-      <p><span class="pub">Closed areas are closed to all visitors. No exceptions are made.</span><span class="int"> The lower level of Lantern Caves has no accessible route. It has no reliable route of any kind.</span></p>
+<section class="policypage">
+  <div class="wrap office aboutpage annual">
+    <div class="panel glance">
+      <h2>At a glance</h2>
+      <dl class="facts"><div><dt>Keyboard use</dt><dd>All pages</dd></div><div><dt>Audio or video</dt><dd>None</dd></div><div><dt>Smallest width checked</dt><dd>320 pixels</dd></div><div><dt>Last checked</dt><dd>December 22, 2026</dd></div></dl>
+    </div>
+    <nav class="panel toc" aria-label="On this page">
+      <h2>On this page</h2>
+      <ul class="sidelist"><li><a href="#keyboard">Using a keyboard</a></li><li><a href="#readers">Using a screen reader</a></li><li><a href="#sight">Text size, color and contrast</a></li><li><a href="#motion">Sound and movement</a></li><li><a href="#checked">How the site is checked</a></li><li><a href="#limits">Known limits</a></li><li><a href="#problem">Report a problem</a></li><li><a href="#areas"><span class="pub">Access to Department areas</span><span class="int"> Access to Department sites</span></a></li></ul>
+    </nav>
+    <div class="office-main">
+      <p class="panel real">This is a fan fiction project, not a government website. Apart from the section marked as fiction, everything on this page is true.</p>
+      <h2 id="keyboard">Using a keyboard</h2>
+      <p>Every page can be used with a keyboard alone. A “Skip to main content” link appears first when you press Tab, so that you do not need to move through the menu on every page. The item in use is marked with a thick orange outline.</p><table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Tab</th><td>Moves to the next link, button or field</td></tr><tr><th scope="row">Shift and Tab</th><td>Moves back</td></tr><tr><th scope="row">Enter</th><td>Opens a link or presses a button</td></tr><tr><th scope="row">Space</th><td>Presses a button or checks a box</td></tr><tr><th scope="row">Escape</th><td>Closes the menu on small screens</td></tr></tbody></table>
+      <h2 id="readers">Using a screen reader</h2>
+      <ul class="rows"><li><h3>Headings and landmarks</h3><p>Each page has one main heading, and the headings below it are in order. The menu, main content and footer are marked so that you can move between them.</p></li><li><h3>Redacted passages</h3><p>Black bars are announced as “redacted”. The hidden words are not read aloud in the public view.</p></li><li><h3>The map</h3><p>Each location has a text label and is also listed as a button beside the map. The details of the selected location are given as text.</p></li><li><h3>Forms</h3><p>Every field has a label. If the <a href="report.html">report form</a> is incomplete, the error is announced. When it is complete, focus moves to the result.</p></li><li><h3>Pictures</h3><p>The seal on the home page has a written description. Decorative copies of it are skipped.</p></li></ul>
+      <h2 id="sight">Text size, color and contrast</h2>
+      <p>Text can be enlarged using your browser’s settings. At a width of 320 pixels, no page needs to be scrolled sideways. This is similar to enlarging a page to 400 percent on a standard screen.</p><p>Text was checked against its background on every page, in both views. All of it met a contrast ratio of 4.5 to 1, or 3 to 1 for large text. The check did not include the labels on the map.</p><p>The public view has dark text on a light background. The cleared view has light text on a dark background and uses a typewriter font in some places. The stories they tell are different, so changing the view also changes the words.</p>
+      <h2 id="motion">Sound and movement</h2>
+      <p>The site has no audio, video or flashing content, and nothing plays by itself. The only animation is on the button that changes the view. It is turned off if your device requests reduced motion.</p>
+      <h2 id="checked">How the site is checked</h2>
+      <p>An automatic check runs before each update. It opens every page in both views at four screen widths and looks for errors, broken links and text that does not fit. Keyboard use, headings, labels and contrast were checked separately on the date shown on this page.</p>
+      <h2 id="limits">Known limits</h2>
+      <ul class="rows"><li><h3>No formal review</h3><p>The site has not been tested against an accessibility standard by an outside reviewer. It has not been tested by people who use screen readers every day.</p></li><li><h3>JavaScript</h3><p>Search, the map details, the report form and the cleared view need JavaScript. Without it, the public text of the other pages can still be read.</p></li><li><h3>Long pages</h3><p>Case files and office pages are long. The headings can be used to move through them more quickly.</p></li><li><h3>Language</h3><p>The site is available only in English. The motto is in Latin, with a translation beside it.</p></li></ul>
+      <h2 id="problem">Report a problem</h2>
+      <p>If part of the site is difficult to use, please tell the person who shared it with you. It helps to say which page you were on, what you were trying to do and what kind of device you were using.</p>
+      <h2 id="areas"><span class="pub">Access to Department areas</span><span class="int"> Access to Department sites</span></h2>
+      <p class="meta">This section is part of the fiction. It does not describe the website.</p><ul class="rows"><li><h3>Lantern Caves</h3><p><span class="pub">The visitor center and first upper gallery have level paths and handrails. The lower level is closed to all visitors.</span><span class="int"> The upper gallery has level paths. The lower level has no accessible route. It has no reliable route of any kind.</span></p></li><li><h3>Saint Orrin Overlook</h3><p><span class="pub">A paved path of 300 feet leads to the railing. Benches are provided. Visitors should allow extra time to return before dusk.</span><span class="int"> The path is paved and level for 300 feet. After dark it is still level, but it is not always 300 feet.</span></p></li><li><h3>Pell Harbor</h3><p><span class="pub">The harbor path is level and about half a mile long. The foundation can be reached by a short ramp.</span><span class="int"> The foundation can be reached by a short ramp. The lamp room can be reached by stairs that were removed in 1938.</span></p></li><li><h3>Closed areas</h3><p><span class="pub">Closed areas are closed to all visitors. No exceptions are made.</span><span class="int"> Closed areas are closed to all visitors. One exception was made in 1974. It has not been made again.</span></p></li></ul>
+    </div>
   </div>
 </section>
-<div class="wrap reviewed"><p><span class="pub">Page last reviewed December 18, 2026, by the Office of Public Information.</span><span class="int"> Page last reviewed December 18, 2026, by J. Whitlock. No corrections. Several regrets.</span></p></div>
+<div class="wrap reviewed"><p><span class="pub">Page last reviewed December 22, 2026, by the Office of Public Information.</span><span class="int"> Page last reviewed December 22, 2026, by J. Whitlock. All pages could be reached. One of them reached back.</span></p></div>
 </main>
 <footer>
   <div class="wrap directory">

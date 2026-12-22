@@ -313,81 +313,8 @@ page("records.html","Reading Room | Department of Anomalous Affairs","Released r
   </div>
 </section>''')
 
-RECENT=[
-("December 19, 2026","Wisconsin","Lights on a lake at night","Explained as lanterns used for ice fishing.","There was no ice on the lake. The people fishing had not noticed."),
-("December 11, 2026","Arizona","Footsteps on an empty trail","Explained as an echo.","The footsteps reached the trailhead nine minutes before the hiker did."),
-("November 30, 2026","Oregon","Large animal near a parking area","Explained as a bison.","There are no bison in that part of Oregon. It had been waiting there since Tuesday."),
-("November 21, 2026","Virginia","Door in a hillside","Explained as an old root cellar.","Locked from the inside. The witness knocked. Somebody knocked back."),
-("November 1, 2026","Montana","Missing time","Explained as the end of daylight saving time.","The witness lost four hours. Daylight saving time returned one of them."),
-]
-PARTY="".join(f"<option>{n}</option>" for n in ("1","2","3","4","5","6 or more"))
-seen=[("light","Light with no identifiable source"),("sound","Sound that appeared aware of the observer"),("object","Object inconsistent with its surroundings"),("animal","Animal of irregular appearance or conduct"),("time","Discrepancy in elapsed time"),("trail","Trail or road that did not match the map"),("voice","Voice or telephone with no visible source"),("person","Person who was not present at the start of the visit"),("weather","Weather limited to a small area")]
-page("report.html","Report a sighting | Department of Anomalous Affairs","Report an unusual sighting to the Department of Anomalous Affairs.",f'''
-<section class="pagehead">
-  <div class="wrap">
-    <h1>Submit a report</h1>
-    <p>{v("Members of the public may use this form to report an unusual observation. The Department will provide an explanation.","Witness intake form. The public response is shown in the public view. The Department’s assessment is shown here.")}</p>
-    <p><a href="about.html#name">Why report unusual behavior to the Department?</a></p>
-    <p class="meta">This form is part of the fiction. Nothing you choose is sent or saved.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap office reportpage">
-    <div class="office-main">
-    <h2>Report an observation</h2>
-    <form id="report" novalidate>
-      <fieldset>
-        <label>Location of observation<select name="place"><option>National park</option><option>Wildlife refuge</option><option>Desert or dry lakebed</option><option>Cave or mine</option><option>Trail or overlook</option><option>Shoreline or lighthouse</option><option>Open field</option><option>Location not shown on any map</option></select></label>
-      </fieldset>
-      <fieldset>
-        <legend>Nature of observation (select all that apply)</legend>
-        <p class="error" id="error" role="alert" hidden>Select at least one observation to continue.</p>
-        {"".join(f'<label class="opt"><input type="checkbox" name="seen" value="{k}">{t}</label>' for k,t in seen)}
-      </fieldset>
-      <fieldset class="pair">
-        <label>People in your party at the start<select name="before">{PARTY}</select></label>
-        <label>People in your party at the end<select name="after">{PARTY}</select></label>
-      </fieldset>
-      <button class="button">Submit report</button>
-    </form>
-    <div id="result" class="panel" tabindex="-1" hidden>
-      <h2>{v("Your report has been reviewed","Case opened")}</h2>
-      <p>Case <strong id="case"></strong>, <span id="where"></span></p>
-      <dl class="facts">
-        <div><dt>Assigned to</dt><dd id="office"></dd></div>
-        <div><dt>{v("Status","Priority")}</dt><dd id="priority"></dd></div>
-      </dl>
-      <ul class="plain" id="findings"></ul>
-      <p>{v("No further action is required. The Department thanks you for visiting your public lands.","Contact the witness within one hour. Use the drainage explanation.")}</p>
-    </div>
-    </div>
-    <div class="office-side">
-      <div class="panel glance">
-        <h2>What happens next</h2>
-        <ol class="plain">
-          <li>{v("Your report is given a case number.","The report is given a case number. The witness is given one as well.")}</li>
-          <li>{v("Personnel compare it with earlier reports.","Personnel compare it with earlier reports, and with later ones where available.")}</li>
-          <li>{v("An office is assigned.","An office is assigned. It is usually already on site.")}</li>
-          <li>{v("You receive an explanation.","The witness receives an explanation and stops asking.")}</li>
-        </ol>
-      </div>
-      <div class="panel">
-        <h2>Before you report</h2>
-        <ul class="plain">
-          <li>{v("Move to a safe place.","Move away from the item. If it moves as well, stop.")}</li>
-          <li>{v("Count the people in your party.","Count the party twice. Record both numbers.")}</li>
-          <li>{v("Do not return to take a photograph.","Do not return to take a photograph. Several witnesses are already in it.")}</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <h2>{v("Recent reports","Recent reports and actual findings")}</h2>
-{rows([(f"<h3>{d}</h3><p class='meta'>{s}</p>",f"<p><strong>{t}.</strong> {v(p,i)}</p>") for d,s,t,p,i in RECENT])}
-  </div>
-</section>''')
+import reporttext
+page("report.html","Report a sighting | Department of Anomalous Affairs","Report an unusual sighting to the Department of Anomalous Affairs.",reporttext.page(v,rows))
 
 for o in OF:
     page(f'office-{o["slug"]}.html',f'{o["name"]} | Department of Anomalous Affairs',f'{o["name"]}, Department of Anomalous Affairs.',O.body(o,OF,CS,v,dict(offices)))

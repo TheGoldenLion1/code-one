@@ -135,6 +135,13 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - Eight records have been released, but Public Information remembers approving six.
 - Three storage rooms have a lock on the inside that the Department did not install.
 
+## Records requests and reports
+
+- 2026 requests: 71 no matching record, 58 under review, 34 withheld, 1 referred to the Director. Total 164.
+- The request in Edith's handwriting described the file correctly, including the number of pages.
+- One person has asked for the same record every May since 1975.
+- Any report timed at exactly 8:17 p.m. goes to the Director.
+
 ## Employee handbook
 
 - It covers ordinary office life. Some rules are identical in both views. No rule is ever explained;

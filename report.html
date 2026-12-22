@@ -15,10 +15,10 @@
   <meta property="og:url" content="https://thegoldenlion1.github.io/department-of-anomalous-affairs/report.html">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.png">
-  <link rel="stylesheet" href="style.css?v=ed2cbcb3">
+  <link rel="stylesheet" href="style.css?v=6151e9cc">
   <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("doa-view")==="cleared")document.documentElement.dataset.view="cleared"}catch{}</script>
   
-  <script src="script.js?v=f4c7b2d0" defer></script>
+  <script src="script.js?v=d8fb9e94" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -55,9 +55,9 @@
   <div class="wrap">
     <div>
     <h1>Submit a report</h1>
-    <p><span class="pub">Members of the public may use this form to report an unusual observation. The Department will provide an explanation.</span><span class="int"> Witness intake form. The public response is shown in the public view. The Department’s assessment is shown here.</span></p>
+    <p><span class="pub">Members of the public may use this form to report an unusual observation on public land. Every report is read, and the Department will provide an explanation.</span><span class="int"> Witness intake form. The public response is shown in the public view. The Department’s assessment is shown here.</span></p>
     <p><a href="about.html#name">Why report unusual behavior to the Department?</a></p>
-    <p class="meta">This form is part of the fiction. Nothing you choose is sent or saved.</p>
+    <p class="meta">This form is part of the fiction. Nothing you choose is sent or saved. In a real emergency, contact your local emergency services.</p>
     </div>
     <img src="assets/seal.webp" alt="" width="840" height="840">
   </div>
@@ -65,15 +65,20 @@
 <section>
   <div class="wrap office reportpage">
     <div class="office-main">
-    <h2>Report an observation</h2>
+    <h2 id="form">Report an observation</h2>
+    <p><span class="pub">The form takes about two minutes. Answer as well as you can. It is acceptable to be unsure.</span><span class="int"> The form takes about two minutes. If it takes longer, note the time and tell a colleague.</span></p>
     <form id="report" novalidate>
-      <fieldset>
+      <fieldset class="pair">
         <label>Location of observation<select name="place"><option>National park</option><option>Wildlife refuge</option><option>Desert or dry lakebed</option><option>Cave or mine</option><option>Trail or overlook</option><option>Shoreline or lighthouse</option><option>Open field</option><option>Location not shown on any map</option></select></label>
+        <label>Time of observation<select name="when"><option value="morning">Morning</option><option value="afternoon">Afternoon</option><option value="evening">Evening</option><option value="night">Night</option><option value="unsure">Not certain</option></select></label>
       </fieldset>
       <fieldset>
         <legend>Nature of observation (select all that apply)</legend>
         <p class="error" id="error" role="alert" hidden>Select at least one observation to continue.</p>
-        <label class="opt"><input type="checkbox" name="seen" value="light">Light with no identifiable source</label><label class="opt"><input type="checkbox" name="seen" value="sound">Sound that appeared aware of the observer</label><label class="opt"><input type="checkbox" name="seen" value="object">Object inconsistent with its surroundings</label><label class="opt"><input type="checkbox" name="seen" value="animal">Animal of irregular appearance or conduct</label><label class="opt"><input type="checkbox" name="seen" value="time">Discrepancy in elapsed time</label><label class="opt"><input type="checkbox" name="seen" value="trail">Trail or road that did not match the map</label><label class="opt"><input type="checkbox" name="seen" value="voice">Voice or telephone with no visible source</label><label class="opt"><input type="checkbox" name="seen" value="person">Person who was not present at the start of the visit</label><label class="opt"><input type="checkbox" name="seen" value="weather">Weather limited to a small area</label>
+        <label class="opt"><input type="checkbox" name="seen" value="light"><span>Light with no identifiable source <small>A glow, flash or beam where there are no buildings, vehicles or people</small></span></label><label class="opt"><input type="checkbox" name="seen" value="sound"><span>Sound that appeared aware of the observer <small>Including sound that stopped, moved or changed when you did</small></span></label><label class="opt"><input type="checkbox" name="seen" value="object"><span>Object inconsistent with its surroundings <small>Anything that does not appear to belong there, whether or not it was moving</small></span></label><label class="opt"><input type="checkbox" name="seen" value="animal"><span>Animal of irregular appearance or conduct <small>An animal that you could not identify, or that behaved in an unexpected way</small></span></label><label class="opt"><input type="checkbox" name="seen" value="time"><span>Discrepancy in elapsed time <small>A visit that took much longer, or much less time, than it should have</small></span></label><label class="opt"><input type="checkbox" name="seen" value="trail"><span>Trail or road that did not match the map <small>Including distances, junctions and staircases that are not shown</small></span></label><label class="opt"><input type="checkbox" name="seen" value="voice"><span>Voice or telephone with no visible source <small>Whether or not it was speaking to you</small></span></label><label class="opt"><input type="checkbox" name="seen" value="person"><span>Person who was not present at the start of the visit <small>Including a member of your party whom you do not remember inviting</small></span></label><label class="opt"><input type="checkbox" name="seen" value="weather"><span>Weather limited to a small area <small>Rain, wind, fog or temperature that did not extend beyond a short distance</small></span></label>
+      </fieldset>
+      <fieldset>
+        <label>What you did next<select name="action"><option value="left">Left the area</option><option value="photo">Took a photograph</option><option value="spoke">Spoke to it, or answered it</option><option value="touched">Touched or moved it</option><option value="returned">Left, then went back</option></select></label>
       </fieldset>
       <fieldset class="pair">
         <label>People in your party at the start<select name="before"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6 or more</option></select></label>
@@ -88,54 +93,161 @@
         <div><dt>Assigned to</dt><dd id="office"></dd></div>
         <div><dt><span class="pub">Status</span><span class="int"> Priority</span></dt><dd id="priority"></dd></div>
       </dl>
+      <h3><span class="pub">Findings</span><span class="int"> Assessment</span></h3>
       <ul class="plain" id="findings"></ul>
-      <p><span class="pub">No further action is required. The Department thanks you for visiting your public lands.</span><span class="int"> Contact the witness within one hour. Use the drainage explanation.</span></p>
+      <p><span class="pub">No further action is required. The Department thanks you for visiting your public lands.</span><span class="int"> Contact the witness within one hour. Use the drainage explanation. If it does not work, ask what they do for a living, and whether they enjoy it.</span></p>
     </div>
     </div>
     <div class="office-side">
       <div class="panel glance">
-        <h2>What happens next</h2>
-        <ol class="plain">
-          <li><span class="pub">Your report is given a case number.</span><span class="int"> The report is given a case number. The witness is given one as well.</span></li>
-          <li><span class="pub">Personnel compare it with earlier reports.</span><span class="int"> Personnel compare it with earlier reports, and with later ones where available.</span></li>
-          <li><span class="pub">An office is assigned.</span><span class="int"> An office is assigned. It is usually already on site.</span></li>
-          <li><span class="pub">You receive an explanation.</span><span class="int"> The witness receives an explanation and stops asking.</span></li>
-        </ol>
-      </div>
-      <div class="panel">
         <h2>Before you report</h2>
         <ul class="plain">
-          <li><span class="pub">Move to a safe place.</span><span class="int"> Move away from the item. If it moves as well, stop.</span></li>
+          <li><span class="pub">Move to a safe place, using the route you came by.</span><span class="int"> Move away from the item. If it moves as well, stop.</span></li>
           <li><span class="pub">Count the people in your party.</span><span class="int"> Count the party twice. Record both numbers.</span></li>
+          <li><span class="pub">Note the time and the nearest signpost.</span><span class="int"> Note the time. Check it against somebody else’s.</span></li>
           <li><span class="pub">Do not return to take a photograph.</span><span class="int"> Do not return to take a photograph. Several witnesses are already in it.</span></li>
         </ul>
       </div>
+      <nav class="panel" aria-label="On this page">
+        <h2>On this page</h2>
+        <ul class="sidelist"><li><a href="#form">Report an observation</a></li><li><a href="#what">What to report</a></li><li><a href="#other">What to report elsewhere</a></li><li><a href="#describe">How to describe it</a></li><li><a href="#after">After you report</a></li><li><a href="#recent">Recent reports</a></li><li><a href="#questions">Common questions</a></li></ul>
+      </nav>
     </div>
   </div>
 </section>
 <section>
   <div class="wrap">
-    <h2><span class="pub">Recent reports</span><span class="int"> Recent reports and actual findings</span></h2>
+    <h2 id="what">What to report</h2>
+    <p><span class="pub">The Department is interested in anything on public land that does not have an obvious explanation. You do not need to know what it was.</span><span class="int"> Anything without an obvious explanation. Witnesses do not need to know what it was. It is better when they do not.</span></p>
+<ul class="rows">
+  <li>
+    <div><h3>Lights and sounds</h3></div>
+    <div><p><span class="pub">Report lights, tones or voices that have no clear source, especially if they repeat at the same time or place. A note of how long it lasted is helpful.</span><span class="int"> Report anything that repeats. Once is an accident. Twice is a schedule. If it happens a third time, it is waiting for something.</span></p></div>
+  </li>
+  <li>
+    <div><h3>Objects</h3></div>
+    <div><p><span class="pub">Report objects that seem out of place, including tools, containers and old equipment. Leave the object where it is. Its position may be important.</span><span class="int"> Report the object. Do not touch it, move it or name it. Do not describe it to anyone who has not seen it. They may start to.</span></p></div>
+  </li>
+  <li>
+    <div><h3>Trails and maps</h3></div>
+    <div><p><span class="pub">Report trails, roads or distances that do not match the current map. This helps crews correct signs and prevent visitors from becoming lost.</span><span class="int"> Report any place that is not where it was. Include the direction it went. Do not go and check.</span></p></div>
+  </li>
+  <li>
+    <div><h3>Missing or additional people</h3></div>
+    <div><p><span class="pub">Contact the nearest ranger at once if somebody is missing. Report any difference between the number of people who arrived and the number who left.</span><span class="int"> If the number is lower, we will search. If it is higher, we will still come. Do not ask which one is new.</span></p></div>
+  </li>
+</ul>
+    <h2 id="other">What to report elsewhere</h2>
+<ul class="rows">
+  <li>
+    <div><h3>Emergencies</h3></div>
+    <div><p><span class="pub">Contact local emergency services. Do not wait for a reply from the Department.</span><span class="int"> Contact local emergency services. They are real, and they are faster than we are.</span></p></div>
+  </li>
+  <li>
+    <div><h3>Ordinary wildlife</h3></div>
+    <div><p><span class="pub">Animals behaving normally do not need to be reported, even if they are large.</span><span class="int"> Raccoons do not need to be reported. Please report them anyway. Staff enjoy them.</span></p></div>
+  </li>
+  <li>
+    <div><h3>Litter and damaged signs</h3></div>
+    <div><p><span class="pub">Tell the staff at the site, who can usually deal with the problem the same day.</span><span class="int"> Tell the staff at the site. If the sign was damaged from behind, tell us.</span></p></div>
+  </li>
+</ul>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2 id="describe">How to describe what you saw</h2>
+    <p><span class="pub">A good description is short, plain and in the order that things happened. These four points cover what staff need to know.</span><span class="int"> Staff are to ask these four questions, in this order, in the same voice.</span></p>
+<ul class="rows">
+  <li>
+    <div><h3>Where you were</h3></div>
+    <div><p><span class="pub">Describe the location using nearby features, such as a junction, bridge or signpost. Say how far you had walked from the parking area.</span><span class="int"> Describe the location. If the location has since changed its mind, describe where it was when you were in it.</span></p></div>
+  </li>
+  <li>
+    <div><h3>What you noticed first</h3></div>
+    <div><p><span class="pub">Start with the first thing that seemed unusual. Describe what you saw or heard, not what you think it was.</span><span class="int"> The first thing noticed is usually correct. Everything after that has been adjusted, either by the witness or for them.</span></p></div>
+  </li>
+  <li>
+    <div><h3>What was happening around you</h3></div>
+    <div><p><span class="pub">Include the time, the weather and whether other people were present. Say whether they noticed it as well.</span><span class="int"> Note whether the birds had stopped. Witnesses always remember this, but only when asked. It is the most useful question we have.</span></p></div>
+  </li>
+  <li>
+    <div><h3>What changed</h3></div>
+    <div><p><span class="pub">Say how it ended. It may have faded, moved or stopped, or you may have left first.</span><span class="int"> Ask how it ended. If the witness says that it has not, keep them talking and send a crew.</span></p></div>
+  </li>
+</ul>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2 id="after">After you report</h2>
+<ul class="rows">
+  <li>
+    <div><h3>Same day</h3></div>
+    <div><p><span class="pub">The report is read, given a case number and compared with earlier reports from the area.</span><span class="int"> The report is read aloud in a dull voice. If it is still interesting, a crew is told to start the truck.</span></p></div>
+  </li>
+  <li>
+    <div><h3>Within two days</h3></div>
+    <div><p><span class="pub">If a visit is needed, a crew of at least two people inspects the area. Most reports can be answered without a visit.</span><span class="int"> The crew has been and gone. A sign about drainage is in place. It looks as though it has been there for years. Some of them have.</span></p></div>
+  </li>
+  <li>
+    <div><h3>Within ten working days</h3></div>
+    <div><p><span class="pub">You receive an explanation, along with safety advice for the area.</span><span class="int"> The witness receives an explanation. It is slightly more boring than they are. They are not contacted again unless they are right.</span></p></div>
+  </li>
+  <li>
+    <div><h3>Twice a year</h3></div>
+    <div><p><span class="pub">All reports are reviewed together to look for patterns. The results help the Department plan inspections and repairs.</span><span class="int"> All reports are pinned to one wall. In June, somebody stood at the back of the room and saw that the pins made a shape. The wall has been covered.</span></p></div>
+  </li>
+</ul>
+    <p><span class="pub">The Department received 1,204 reports in 2026. The <a href='annual-report.html'>annual report</a> shows what they were about and how they were explained.</span><span class="int"> The Department received 1,204 reports in 2026 and answered 1,205. The extra answer was correct. See the <a href='annual-report.html'>annual report</a>.</span></p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2 id="recent"><span class="pub">Recent reports</span><span class="int"> Recent reports and actual findings</span></h2>
 <ul class="rows">
   <li>
     <div><h3>December 19, 2026</h3><p class='meta'>Wisconsin</p></div>
-    <div><p><strong>Lights on a lake at night.</strong> <span class="pub">Explained as lanterns used for ice fishing.</span><span class="int"> There was no ice on the lake. The people fishing had not noticed.</span></p></div>
+    <div><p><strong>Lights on a lake at night.</strong> <span class="pub">A visitor reported a row of lights moving slowly across a lake at about 10:00 p.m. Staff confirmed that the lake is popular for ice fishing. Explained as lanterns used by people crossing the ice.</span><span class="int"> There was no ice on the lake. The people fishing had not noticed. They were told once they had reached the shore, and have asked not to be told how far it was.</span></p></div>
   </li>
   <li>
     <div><h3>December 11, 2026</h3><p class='meta'>Arizona</p></div>
-    <div><p><strong>Footsteps on an empty trail.</strong> <span class="pub">Explained as an echo.</span><span class="int"> The footsteps reached the trailhead nine minutes before the hiker did.</span></p></div>
+    <div><p><strong>Footsteps on an empty trail.</strong> <span class="pub">A hiker heard footsteps behind them for about two miles and saw nobody. The trail runs between high walls of rock, which can repeat sounds. Explained as an echo.</span><span class="int"> The footsteps reached the trailhead nine minutes before the hiker did. The clerk at the desk said good evening to them. They were wearing the same boots.</span></p></div>
   </li>
   <li>
     <div><h3>November 30, 2026</h3><p class='meta'>Oregon</p></div>
-    <div><p><strong>Large animal near a parking area.</strong> <span class="pub">Explained as a bison.</span><span class="int"> There are no bison in that part of Oregon. It had been waiting there since Tuesday.</span></p></div>
+    <div><p><strong>Large animal near a parking area.</strong> <span class="pub">Two visitors reported a large animal standing at the edge of the trees. It did not approach and had left by morning. Explained as a bison.</span><span class="int"> There are no bison in that part of Oregon. It had been waiting there since Tuesday. It left after the right car arrived.</span></p></div>
   </li>
   <li>
     <div><h3>November 21, 2026</h3><p class='meta'>Virginia</p></div>
-    <div><p><strong>Door in a hillside.</strong> <span class="pub">Explained as an old root cellar.</span><span class="int"> Locked from the inside. The witness knocked. Somebody knocked back.</span></p></div>
+    <div><p><strong>Door in a hillside.</strong> <span class="pub">A visitor found a wooden door set into a bank beside an old farm road. Buildings of this kind were once used to store vegetables. Explained as an old root cellar.</span><span class="int"> Locked from the inside. The witness knocked. Somebody knocked back. The crew has asked for a list of every door the Department is missing.</span></p></div>
   </li>
   <li>
     <div><h3>November 1, 2026</h3><p class='meta'>Montana</p></div>
-    <div><p><strong>Missing time.</strong> <span class="pub">Explained as the end of daylight saving time.</span><span class="int"> The witness lost four hours. Daylight saving time returned one of them.</span></p></div>
+    <div><p><strong>Missing time.</strong> <span class="pub">A visitor returned to their car and found that it was much later than expected. Clocks had changed the night before. Explained as the end of daylight saving time.</span><span class="int"> The witness lost four hours. Daylight saving time returned one of them. The other three were found on the trail by another hiker, who arrived home early.</span></p></div>
+  </li>
+</ul>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2 id="questions">Common questions</h2>
+<ul class="rows">
+  <li>
+    <div><h3>Will I get into trouble for reporting something?</h3></div>
+    <div><p><span class="pub">No. The Department welcomes reports from everyone, including reports that turn out to have a simple cause.</span><span class="int"> No. Reporting it is the safest thing you have done all day.</span></p></div>
+  </li>
+  <li>
+    <div><h3>What if I am not sure what I saw?</h3></div>
+    <div><p><span class="pub">Report it anyway. Describe what you noticed and say which parts you are unsure about. An uncertain report is still useful.</span><span class="int"> Good. Witnesses who are certain worry us. It usually means that something has explained it to them.</span></p></div>
+  </li>
+  <li>
+    <div><h3>Can I go back for another look?</h3></div>
+    <div><p><span class="pub">Please do not return until you have received a reply. The area may be unsafe, and a crew may be working there.</span><span class="int"> No. It has seen you once. Let it stay an accident.</span></p></div>
+  </li>
+  <li>
+    <div><h3>What if it happens again?</h3></div>
+    <div><p><span class="pub">Submit another report and mention the first one. Repeated reports help staff identify the cause.</span><span class="int"> Then it is about you. Submit another report, stay with other people and keep a light on. Somebody will be there before you finish reading the reply.</span></p></div>
   </li>
 </ul>
   </div>

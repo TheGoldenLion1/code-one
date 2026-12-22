@@ -95,7 +95,7 @@ input[type=search],select{display:block;width:100%;margin-top:.35rem;font:inheri
 .doc summary b{font-size:1.06rem}
 .doc summary .meta{display:block}
 .doc>div{background:var(--panel);padding:1.25rem 1.5rem;margin-bottom:1.5rem;border-radius:4px}
-.bar{background:#111;color:transparent;user-select:none;border-radius:1px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.bar{forced-color-adjust:none;background:#111;color:transparent;user-select:none;border-radius:1px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .reveal{color:var(--accent);font-weight:600}
 
 /* Report form */
@@ -226,8 +226,9 @@ mark{background:#f6e3b8;color:#17212b;padding:0 .1em}
 .policies{display:flex;flex-wrap:wrap;gap:0 1.5rem;margin-top:.5rem}
 .policies a{color:#d9e0e8;padding:.6rem 0}
 .policies a:hover{color:#fff}
-.policy h2{margin-top:2rem}
-.policy .panel{margin-top:0;padding:1rem 1.25rem}
+.policypage .real{margin-top:0;padding:1rem 1.25rem;max-width:none}
+.policypage table td{white-space:normal}
+.opt span{display:block}.opt small{display:block;font-size:.92rem;font-weight:400;color:var(--muted)}
 .reviewed{padding-bottom:1.5rem}
 .reviewed p{margin:0;padding-top:1rem;border-top:1px solid var(--line);max-width:none;font-size:.92rem;color:var(--muted)}
 
@@ -350,3 +351,5 @@ tbody tr.int :is(th,td){color:var(--accent);font-weight:700}
 /* Full-length case files */
 .office-main .versions p+p{margin-top:.75rem}
 .casehead~section table td{white-space:normal}
+.rows+h2{margin-top:2.75rem}
+#result h3{margin-top:1.5rem}

@@ -14,7 +14,7 @@ The pages are generated, so edit the text in `tools/`, not in the `.html` files.
 Then run `python3 tools/build.py` and commit everything. The live site updates
 from the `main` branch. No installs are needed.
 
-- `tools/build.py`: home, about, records, report, search and 404 pages, plus the shared header and footer
+- `tools/build.py`: home, about, records, search and 404 pages, plus the shared header and footer
 - `tools/cases.py`: the case files
 - `tools/casetext.py`: the longer case file sections, such as background, statements and readings
 - `tools/abouttext.py`: the text of the About page
@@ -25,8 +25,10 @@ from the `main` branch. No installs are needed.
   the build stops if either is wrong
 - `tools/handbook.py`: the employee handbook
 - `tools/interagency.py`: letters to and from the other Marvel agencies
-- `tools/policies.py`: policy pages and the "last reviewed" lines. The privacy and
+- `tools/policytext.py`: the privacy, accessibility and records requests pages. The privacy and
   accessibility statements describe the real site, so keep them true
+- `tools/policies.py`: the layout of those pages and the "last reviewed" lines
+- `tools/reporttext.py`: the report page. The answers the form gives are in `script.js`
 - `tools/mappage.py`: the map page. The text for each map location is in `script.js`
 - `tools/mkindex.py`: rebuilds the search index (`build.py` runs it)
 - `tools/onefile.py`: optional, bundles the site into a single file (needs Pillow)
