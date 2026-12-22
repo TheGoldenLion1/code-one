@@ -79,14 +79,18 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 ## Marvel events (interagency letters)
 
 - 1951: S.H.I.E.L.D. asks to borrow the Cold Ferry object. Its truck comes back tied in the knot.
+- 1948: the Strategic Scientific Reserve offers to store the first two items together. The Department refuses. Somebody tried it in 1952.
 - 2011: the hammer in New Mexico. The Department offers a fence and a dull sign.
 - 2012: after the Battle of New York, Damage Control finds a door under the street. It is the door missing
   from the 1952 storage room, and something behind it knocks.
 - 2014: the leaked S.H.I.E.L.D. files call the Department not worth infiltrating.
+- 2016: the Sokovia Accords. Amory lists Edith's ability as "surveying".
+- 2016: thieves rob a Damage Control truck and give the Department's crate back with an apology. It held a milk jug.
 - 2018: the Department had 231 employees. 116 vanish and 116 remain, so Edith was counted among those who
   stayed. Bexley vanishes; Amory and Pruitt stay; the others are not stated. Edith's line stays tight.
 - 2023: all 116 return. Survey and Mapping's reports were filed in pencil for all five years.
 - 2023: S.W.O.R.D. asks for advice about Westview and does not take it.
+- 2024: the stone figure in the Indian Ocean. A 1973 chart in the archive already shows it in pencil, marked "not yet".
 
 ## Lantern Caves details
 
@@ -98,6 +102,9 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - Her coat was folded beside the knot. In the last photograph it is gone.
 - Some nights the watch log has three sets of initials.
 - If the line ever goes slack: do not pull it up. Unlock the gate, switch on the light and put the kettle on.
+
+- August 1996: a sheriff's six-year-old daughter was lost for nine hours and walked out at 8:17 p.m. A lady with a lamp
+  had walked her up, talked about knots and stopped at the gate because she was not finished. This is why a pie arrives every August.
 
 ## Other case file details
 

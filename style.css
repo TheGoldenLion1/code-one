@@ -336,7 +336,7 @@ tbody tr.int :is(th,td){color:var(--accent);font-weight:700}
 .letter{padding-bottom:2rem;margin-bottom:2rem;border-bottom:1px solid var(--line)}
 .letter .memo{margin-top:1.25rem}
 .letter .facts{display:block;margin:.75rem 0 1.25rem;padding:.5rem 0;border-top:2px solid var(--text);border-bottom:1px solid var(--line)}
-.letter .facts div{display:grid;grid-template-columns:4rem 1fr;gap:.75rem;align-items:baseline;padding:.2rem 0;border:0}
+.letter .facts div{display:grid;grid-template-columns:5rem 1fr;gap:.75rem;align-items:baseline;padding:.2rem 0;border:0}
 .letter .facts dd{margin:0}
 
 /* Employee handbook */
@@ -358,3 +358,9 @@ tbody tr.int :is(th,td){color:var(--accent);font-weight:700}
 .maptable td{white-space:normal}.maptable th:nth-child(2),.maptable td:nth-child(2){text-align:left}
 @media(max-width:30rem){.maptable{font-size:.92rem}.maptable :is(th,td){padding-inline:.4rem}}
 .notices div>p:not(.meta,.noticedate){margin:.6rem 0}
+.agency{padding:1.25rem 0;border-bottom:1px solid var(--line)}.agency h3{font-size:1.15rem}
+p+.agency{border-top:2px solid var(--text);margin-top:1.5rem}
+.faqgroup{margin-top:2rem;font-size:1.15rem}
+.signed{font-weight:600;margin-top:1.25rem}
+.reply{margin-top:1.5rem;padding-left:1.25rem;border-left:4px solid var(--button)}
+p+.letter{margin-top:2.25rem}

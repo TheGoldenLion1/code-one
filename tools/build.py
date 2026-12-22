@@ -158,12 +158,10 @@ page("about.html","About the Department | Department of Anomalous Affairs","What
 {rows([(f'<h3><a href="office-{OS[n]}.html">{n}</a></h3>',f'<p>{v(*AB.OFFICES[n])}</p>') for n,_ in offices])}
     <h2 id="agencies">Relations with other agencies</h2>
     <p>{v(*AB.AGENCIES_INTRO)}</p>
-{prose(AB.AGENCIES)}
+{AB.agencies(v)}
     <p><a href="interagency.html">Read the interagency letters</a></p>
     <h2 id="questions">Frequently asked questions</h2>
-    <dl class="faq">
-      {" ".join(f"<dt>{q}</dt> <dd>{v(p,i)}</dd>" for q,p,i in AB.FAQ)}
-    </dl>
+    <p>{v('These are the questions that visitors ask most often. If yours is not here, the pages on <a href="notices.html">Notices</a>, <a href="map.html">closures</a> and <a href="report.html">reports</a> may help.','These are the approved answers. The second version is for staff, so that they know what they are not saying.')}</p>{AB.faq(v)}
     </div>
     <div class="panel motto-box">
       <h2>Motto of the Department</h2>
