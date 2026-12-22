@@ -1,6 +1,5 @@
 """Policy pages and the "last reviewed" line.
 The privacy and accessibility statements describe the real site, so keep them true."""
-REPO="https://github.com/TheGoldenLion1/department-of-anomalous-affairs"
 def policies(v): return [
 dict(file="privacy",title="Privacy",
  intro=v("The Department respects the privacy of everyone who visits this site.","The Department respects the privacy of everyone who visits this site. It makes other arrangements for everyone who visits its other sites."),
@@ -18,7 +17,7 @@ dict(file="accessibility",title="Accessibility",
  parts=[
  ("Features","<ul class=\"plain\"><li>Every page can be used with a keyboard alone.</li><li>Map locations have text labels, and each one is also listed as a button.</li><li>Redacted passages are announced as “redacted” by screen readers.</li><li>Pages can be enlarged and fit small screens.</li><li>Animation is turned off for visitors whose devices request reduced motion.</li></ul>"),
  ("Known limits","<p>The site has not been formally tested against an accessibility standard. Some features, including search and the cleared view, require JavaScript.</p>"),
- ("Report a problem","<p>If part of the site is difficult to use, you can describe the problem on the <a href=\""+REPO+"/issues\">project’s GitHub page</a>. Comments there are public.</p>"),
+ ("Report a problem","<p>If part of the site is difficult to use, please tell the person who shared it with you.</p>"),
  (v("Access to Department areas","Access to Department sites"),"<p>"+v("Closed areas are closed to all visitors. No exceptions are made.","The lower level of Lantern Caves has no accessible route. It has no reliable route of any kind.")+"</p>"),
  ]),
 dict(file="records-requests",title="Records Requests",
