@@ -364,3 +364,6 @@ p+.agency{border-top:2px solid var(--text);margin-top:1.5rem}
 .signed{font-weight:600;margin-top:1.25rem}
 .reply{margin-top:1.5rem;padding-left:1.25rem;border-left:4px solid var(--button)}
 p+.letter{margin-top:2.25rem}
+.pencil{display:block;margin-top:.6rem;font:italic 400 1.05rem/1.5 Merriweather,Georgia,serif;color:var(--muted)}
+.bypencil :is(th,td){font:italic 400 1.02rem/1.5 Merriweather,Georgia,serif;color:var(--muted)}
+.hiddenfile{max-width:52rem}.hiddenfile h2{margin-top:2rem}.hiddenfile h2:first-child{margin-top:0}.hiddenfile .memo{margin-top:2rem}

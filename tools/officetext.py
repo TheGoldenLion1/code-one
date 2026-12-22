@@ -2,6 +2,7 @@
 about: what the office is. duties: title, text. teams: name, number of people, text.
 director: one more paragraph for the biography. Optional: duties_intro, steps (a procedure) and history.
 Public text should be thorough: who does it, how, how often and what happens next. Team sizes must add up to the staff total."""
+from hiddenfile import CLUES
 TEXT={
 "director":dict(total=12,about=[
  ("The Office of the Director leads the Department and is its smallest office, with 12 employees. It sets policy, approves long closures and ensures that the four offices work to the same standards. The Director reports to the Secretary of the Interior.",
@@ -32,7 +33,7 @@ TEXT={
  ("Budget and personnel",4,"This team manages spending, payroll, leave and training. It also prepares the staffing and spending tables in the annual report.",
   "This team manages payroll for 235 employees and prints 236 pay slips. The last one is collected. The team has been told to stop asking by whom."),
  ("Central records",3,"This team maintains the Department’s official files, including policies, closure decisions and historical records. It works closely with the Reading Room.",
-  "This team has asked for one file eleven times. It has kept the space on the shelf. The space is dusted weekly and has begun to look narrower."),
+  "This team has asked for one file eleven times. It has kept the space on the shelf. The space is dusted weekly and has begun to look narrower. "+CLUES["central_records"]),
  ],director=("Director Amory meets with the directors of the four offices every Monday to review closures, staffing and upcoming notices.","Director Amory meets with the directors of the four offices every Monday. Six chairs are set out, at her request. The minutes list five people as present and leave a line for the sixth.")),
 "field-operations":dict(total=140,about=[
  ("Field Operations is the largest office in the Department, with 140 employees working in every season. Its crews build and maintain the fences, gates, signs, roads and trails that keep visitors safe in areas affected by unusual conditions. It is one of the two offices created when the Department was established in 1947.",
@@ -129,7 +130,7 @@ TEXT={
  ("Survey","A pair of surveyors visits the site with tested equipment. They measure each distance once, record the position of trails, water and structures, and note the weather. A typical survey takes between one and three days.","A pair is sent to measure it, once. They are given one tape, one pencil and a time to be back. They are told to stop at once if the numbers begin to look familiar. Before leaving, each writes down the other’s name, and they exchange the papers on return."),
  ("Check","A second pair reviews the results without knowing what the first pair expected to find. The figures are compared with earlier surveys dating to 1947. Any large difference is discussed with the crew before the map is changed.","The result is compared with the archive. If the archive already has it, the pair is given the rest of the week off. If the archive has it with a correction, the correction is used. It has been right every time, and it is always initialed."),
  ("Drawing","The map production team corrects the map and checks the names, symbols and distances. A proof is printed and compared with the survey notes. The responsible field crew confirms that it matches what visitors will see.","Two maps are drawn. The first leaves something out. The second shows what it was. They are drawn at separate tables by people facing away from each other. Nobody has ever drawn both maps of the same place, and nobody has asked to twice."),
- ("Release","The new map is published, and signs at the site are updated. Earlier copies are withdrawn so that visitors are not given old information. One copy of every edition is kept in the archive.","The first map is published. The second is locked in the cabinet, face down. The key is returned to Edith’s desk, because that is where it was kept in 1974. It has been suggested that the key be moved. The next morning, the suggestion had been returned with corrections."),
+ ("Release","The new map is published, and signs at the site are updated. Earlier copies are withdrawn so that visitors are not given old information. One copy of every edition is kept in the archive.","The first map is published. The second is locked in the cabinet, face down. The key is returned to Edith’s desk, because that is where it was kept in 1974. It has been suggested that the key be moved. The next morning, the suggestion had been returned with corrections. "+CLUES["survey"]),
  ],teams=[
  ("Field surveys",11,"Field surveyors visit sites and record measurements. They work outdoors in all seasons and carry equipment for navigation, communication and first aid. Every surveyor completes a year of supervised training.",
   "Field surveyors work in pairs. The eleventh is paired with E. Sorrel, and has no complaints. Asked to describe their partner, the eleventh surveyor said that she walks slightly ahead."),

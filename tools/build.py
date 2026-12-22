@@ -28,6 +28,7 @@ def page(f,title,desc,body):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{title}</title>
   <meta name="description" content="{desc} A work of fiction.">
+{'  <meta name="robots" content="noindex">' if f==H.FILE else ""}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Department of Anomalous Affairs (fan fiction)">
   <meta property="og:title" content="{title.split(" | ")[0]}">
@@ -94,7 +95,7 @@ import sys,os;sys.path.insert(0,os.path.dirname(__file__));import cases as C,not
 CS=C.cases(v,r)
 def rows(items): return '<ul class="rows">\n'+"\n".join(f'  <li>\n    <div>{a}</div>\n    <div>{b}</div>\n  </li>' for a,b in items)+'\n</ul>'
 
-import hometext
+import hometext,hiddenfile as H
 page("index.html","Department of Anomalous Affairs","Closures and public information from the Department of Anomalous Affairs.",hometext.page(v,rows,N.latest(v),len(CS)))
 
 import offices as O
@@ -185,7 +186,7 @@ PENDING=[
 ("Storage arrangements, 1952","DOA-52-001","Under review. Expected release date to be confirmed.","Two items, one room, one night. The night watchman’s statement is in his handwriting. So is the reply."),
 ("Trail inspection, 1953","DOA-53-006","Under review. The original is being repaired.","Six inspectors walked the trail. All six drew a map. No two maps show the same trail, and one shows the inspectors."),
 ("Portrait inventory, 1971","DOA-71-002","Under review. Photographs are being replaced.","Lists every portrait in the building. There is one more frame than there are portraits."),
-("Survey equipment, 1974","DOA-74-007","Under review. Currently on loan within the Department.","Signed out by C. Amory in 2014. Four pages. Not returned."),
+("Survey equipment, 1974","DOA-74-007","Under review. Currently on loan within the Department.","Signed out by C. Amory in 2014. Four pages. Not returned. "+H.CLUES["reading_room"]),
 ]
 TYPES=[
 ("Incident","Form 12","Describes an event reported by visitors or personnel.","Describes what happened, then what will be said to have happened."),
@@ -273,6 +274,7 @@ page("404.html","Page not found | Department of Anomalous Affairs","Page not fou
 page("notices.html","Notices | Department of Anomalous Affairs","Public notices from the Department of Anomalous Affairs.",N.page(v))
 for p in PO.policies(v):
     page(p["file"]+".html",p["title"]+" | Department of Anomalous Affairs",p["title"]+" information for this site.",PO.body(p,v))
+page(H.FILE,"Record not found | Department of Anomalous Affairs","No record matches this address.",H.page(v))
 import handbook
 page("handbook.html","Employee handbook | Department of Anomalous Affairs","The employee handbook of the Department of Anomalous Affairs.",handbook.page(v))
 import interagency

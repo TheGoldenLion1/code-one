@@ -26,6 +26,7 @@ from the `main` branch. No installs are needed.
   the build stops if either is wrong
 - `tools/handbook.py`: the employee handbook
 - `tools/interagency.py`: letters to and from the other Marvel agencies
+- `tools/hiddenfile.py`: the hidden file on Edith and the clues that lead to it (spoilers)
 - `tools/policytext.py`: the privacy, accessibility and records requests pages. The privacy and
   accessibility statements describe the real site, so keep them true
 - `tools/policies.py`: the layout of those pages and the "last reviewed" lines

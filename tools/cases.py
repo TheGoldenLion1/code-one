@@ -186,6 +186,7 @@ PAPER={ # form, office, revised (public copy), revised (cleared copy)
 "staff-guidance":("DOA Form 4, Guidance","Public Information","June 4, 2012","June 4, 2012"),
 }
 # Evidence listed in each case file: (item, public description, cleared description)
+from hiddenfile import CLUES
 EXHIBITS={
 "cold-ferry":[
  ("Field sketch by E. Sorrel", "A one-page pencil sketch made on the morning of the sighting. It shows the object, the river and the position of the crew.", "One page. A shadow was drawn under the object, then erased. The mark can still be seen. It points toward the sun."),
@@ -223,7 +224,7 @@ EXHIBITS={
 ],
 "lakebed-compass":[
  ("Brass compass", "A pocket compass with a hinged lid, in working order. Held as lost property under number 88-014.", "Drawer 14. Checked at 8:17 each evening. It weighs slightly more than it did in 1988."),
- ("Sign-out tag, 1974", "A paper equipment tag found in a separate file. Withheld for privacy.", "Made out to E. Sorrel. Reason given: one last reading. The box for the return date has been filled in. It has been covered with tape by order of the Director."),
+ ("Sign-out tag, 1974", "A paper equipment tag found in a separate file. Withheld for privacy.", "Made out to E. Sorrel. Reason given: one last reading. The box for the return date has been filled in. It has been covered with tape by order of the Director. "+CLUES["compass"]),
  ("Drawer log", "A daily record of the condition of the compass, with the initials of each inspector.", "The same bearing every night since October 11, 2003. One entry, from 2018, is not in the handwriting of any current employee."),
  ("Sand sample", "Collected at the place of discovery. Ordinary lakebed sand.", "Damp when it was collected, and still damp. It is stored in a sealed jar. The shape in it has not changed."),
 ],

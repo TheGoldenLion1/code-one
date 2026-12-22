@@ -57,7 +57,7 @@ REVIEWED={
 "map":("December 22, 2026","Survey and Mapping","Page last reviewed December 22, 2026, by W. Bexley. One location has moved. The map has not."),
 }
 def reviewed(f,v):
-    if f in("404.html","search.html"): return ""
+    if f in("404.html","search.html") or f.startswith("file-"): return ""
     d,o,i=REVIEWED.get(f[:-5],DEFAULT)
     o=o if o.startswith("Office of") else "Office of "+o
     return f'\n<div class="wrap reviewed"><p>{v(f"Page last reviewed {d}, by the {o}.",i)}</p></div>'

@@ -263,6 +263,9 @@ function runSearch(query) {
       sum + (head.includes(term) ? 20 : 0) + Math.min(body.split(term).length - 1, 5), page.kind === "Page" ? 0 : 5);
     return { page, score };
   }).filter(Boolean).sort((a, b) => b.score - a.score);
+  // The end of the trail to the hidden file. See tools/hiddenfile.py.
+  if (view === "int" && query.toLowerCase().replace(/[^a-z]+/g, " ").trim() === "one last reading")
+    hits.unshift({ page: { url: "file-74-007.html", title: "No title", kind: "This result is not in the index", int: "One folder. One card." } });
   count.textContent = hits.length
     ? `${hits.length} ${hits.length === 1 ? "result" : "results"} for “${query.trim()}”`
     : `No results for “${query.trim()}”. The Department can neither confirm nor deny that such records exist.`;
@@ -316,6 +319,10 @@ if (document.querySelector("#search-results")) {
   viewButton.addEventListener("click", () =>
     runSearch(document.querySelector("#search-results").dataset.query || ""));
 }
+
+// The sign-out card in the hidden file shows the visitor's own date. It is not saved.
+const today = document.querySelector("#today");
+if (today) today.textContent = new Date().toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
 
 // "View the complete copy" on public case files switches to the cleared view.
 document.querySelectorAll(".clearlink").forEach(button => button.addEventListener("click", () => {

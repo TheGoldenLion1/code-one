@@ -168,6 +168,15 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - Section 8 was written under the second director. The page is blank and still in force.
 - Leave rule 7.2 was written for Edith and used for 116 more people in 2018.
 
+## The hidden file
+
+- `file-74-007.html`, cleared view only. Nothing on the site may link to it or mention it. In the public view it says that no such record exists.
+- The trail, all in Edith's pencil: Reading Room (Survey equipment, 1974), then Central records in the Office of the Director,
+  then the key in Survey and Mapping, then the compass tag. Searching for "one last reading" in the cleared view opens it.
+- The folder is empty. The card lists E. Sorrel (May 10, 1974, returned "soon"), C. Amory (2014, not returned) and E. Sorrel again,
+  dated whatever day the visitor opens it, returned "not yet". She asks everyone the date, and the visitor has told her.
+- If any clue page is rewritten, keep its pencil note.
+
 ## Unanswered on purpose
 
 - Where Edith is, and what happened to her.
@@ -182,6 +191,4 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 
 - **March 9, 2027:** the Harrow Basin countdown reaches zero. It began at 85 on
   December 14, 2026, and drops by one each day. Post a notice that day. What happens is undecided.
-- Idea: a hidden file on Edith, found only by following clues. The folder is empty except
-  for a sign-out card with one name that should not be there.
 - Idea: a new case file written from the project owner's own idea.
