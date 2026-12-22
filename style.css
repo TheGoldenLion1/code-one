@@ -108,7 +108,9 @@ legend{padding:0;margin-bottom:.4rem}
 
 footer{background:var(--navy);color:#d9e0e8;font-size:.94rem;padding-block:2.5rem}
 footer .identity{display:grid;gap:1.5rem}
-.directory{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:1.75rem 1.25rem;padding-bottom:2rem}
+.directory{display:grid;grid-template-columns:repeat(2,1fr);gap:1.75rem 1.25rem;padding-bottom:2rem}
+@media(min-width:40rem){.directory{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:64rem){.directory{grid-template-columns:repeat(6,1fr)}}
 .directory h2{font-size:1rem;color:#fff;margin-bottom:.35rem}
 .directory a{display:block;color:#d9e0e8;padding:.4rem 0;text-underline-offset:.2em}
 .directory a:hover{color:#fff}

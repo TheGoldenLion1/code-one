@@ -12,6 +12,15 @@ NAV=[("index.html","Home"),("about.html","About the Department"),("records.html"
 def v(p,i): return f'<span class="pub">{p}</span><span class="int"> {i}</span>'
 def r(t): return f'<span class="pub"><span class="bar" aria-hidden="true">{t}</span><span class="sr">[redacted]</span></span><span class="int reveal"> {t}</span>'
 SITE="https://thegoldenlion1.github.io/department-of-anomalous-affairs/"
+# The directory at the bottom of every page. Add new pages here. Never list the hidden file.
+FOOTER=[
+("The Department",[("about.html#mission","Mission"),("about.html#work","What we do"),("about.html#name","Name and purpose"),("about.html#authority","Authority and jurisdiction"),("about.html#history","History"),("staff.html","Meet our staff"),("about.html#agencies","Other agencies")]),
+("Offices",[("about.html#offices","All offices"),("office-director.html","Office of the Director"),("office-field-operations.html","Field Operations"),("office-recovery-and-collections.html","Recovery and Collections"),("office-survey-and-mapping.html","Survey and Mapping"),("office-public-information.html","Public Information"),("office-visitor-services.html","Visitor Services"),("office-facilities-and-grounds.html","Facilities and Grounds")]),
+("Case files",[("case-cold-ferry.html","Cold Ferry"),("case-harrow-basin.html","Harrow Basin"),("case-pell-harbor.html","Pell Harbor"),("case-lantern-caves.html","Lantern Caves"),("case-section-40.html","Section 40"),("case-lakebed-compass.html","Brass compass"),("case-saint-orrin.html","Saint Orrin Overlook"),("case-staff-guidance.html","Guidance on public inquiries")]),
+("Records",[("records.html","Reading Room"),("annual-report.html","2026 annual report"),("interagency.html","Interagency letters"),("handbook.html","Employee handbook"),("records-requests.html","Records Requests")]),
+("Public lands",[("index.html#closures","Current closures"),("map.html","Closures map"),("notices.html","Notices"),("office-visitor-services.html","Lost property"),("about.html#questions","Common questions")]),
+("Report",[("index.html#reporting","What to do first"),("report.html","Submit a report"),("report.html#what","What to report"),("report.html#after","After you report"),("report.html#recent","Recent reports")]),
+]
 SKIP='<a class="skip" href="#main">Skip to main content</a>'
 def heading(body):
     """Give plain page headings the dark band and seal used on the About and office pages."""
@@ -73,10 +82,7 @@ def page(f,title,desc,body):
 </main>
 <footer>
   <div class="wrap directory">
-    <nav aria-label="The Department"><h2>The Department</h2><a href="about.html#mission">Mission</a><a href="about.html#name">Name and purpose</a><a href="about.html#history">History</a><a href="about.html#authority">Authority and jurisdiction</a><a href="about.html#offices">Offices</a><a href="staff.html">Meet our staff</a><a href="about.html#agencies">Other agencies</a><a href="about.html#questions">Questions</a></nav>
-    <nav aria-label="Public lands"><h2>Public lands</h2><a href="index.html#closures">Current closures</a><a href="map.html">Closures map</a><a href="notices.html">Notices</a></nav>
-    <nav aria-label="Records"><h2>Records</h2><a href="records.html">Reading Room</a><a href="annual-report.html">2026 annual report</a><a href="interagency.html">Interagency letters</a><a href="handbook.html">Employee handbook</a><a href="case-staff-guidance.html">Guidance on public inquiries</a></nav>
-    <nav aria-label="Report"><h2>Report</h2><a href="index.html#reporting">What to do first</a><a href="report.html">Submit a report</a></nav>
+    {"".join(f'<nav aria-label="{h}"><h2>{h}</h2>'+"".join(f'<a href="{u}">{n}</a>' for u,n in L)+"</nav>" for h,L in FOOTER)}
   </div>
   <div class="wrap identity">
     <img src="assets/seal-small.webp" alt="" width="80" height="80" loading="lazy">
