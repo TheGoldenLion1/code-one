@@ -55,6 +55,10 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - Department directors: Warren Tolliver (1947 to 1959), the second director (1959 to 1971, never named
   or discussed), Margaret Ostrander (1971 to 2014, recorded as 58 at both ends), Constance Amory (2014 on).
 - The file Amory kept was four pages long when she signed it out.
+- Lantern Caves: two people watch Edith's line at all times. It has never gone slack.
+- Edith phones June Whitlock and asks what year it is, and lately what day. The phone is not
+  connected and has rung six times.
+- The first two items recovered are stored 900 miles apart, each facing the other.
 - Founded 1947 with nine employees. Now 235 employees, "plus one" in the cleared view. The extra
   one is Edith, still counted in Survey and Mapping (26, plus one).
 - The public sees four sites. The cleared view has five, because the compass site in Nevada is
