@@ -21,6 +21,7 @@ SECTIONS=[
  (1962,"Name badges are not worn at Harrow Basin.","Names are not used at Harrow Basin. If you hear yours, it was not a colleague."),
  (1974,"Work in pairs.","Work in pairs. Before leaving, confirm that it is the same pair."),
  (1974,"Lunch is thirty minutes.","Lunch is thirty minutes. Use two watches."),
+ (2026,"Take lost property to Visitor Services by the end of the day.","Take lost property to Visitor Services by the end of the day. If it is a person, stay until somebody comes."),
 ]),
 ("telephones","Telephones",[
  (1951,"Keep calls short and polite."),
@@ -36,6 +37,7 @@ SECTIONS=[
  (1971,"Do not hang pictures in the hallway.","Do not hang pictures over the outline in the hallway. They do not stay up."),
  (1991,"Wash your own cup.","Wash your own cup. The extra one is being washed by somebody."),
  (2009,"Label food in the refrigerator. Unlabeled food is thrown away on Fridays."),
+ (2026,"Report faults in the building to Facilities and Grounds.","Report faults to Facilities and Grounds. An extra room is not a fault."),
 ]),
 ("leave","Leave and retirement",[
  (1947,"Request leave two weeks in advance."),

@@ -52,7 +52,8 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - The Cold Ferry object has not moved since 1951.
 - Directors: Constance Amory (Department), Ray Dufresne (Field Operations), Harold Pruitt
   (Recovery and Collections), Walter Bexley, acting (Survey and Mapping; the post is held
-  for Edith), June Whitlock (Public Information).
+  for Edith), June Whitlock (Public Information),
+  Ruth Calloway (Visitor Services) and Owen Marsh (Facilities and Grounds).
 - Department directors: Warren Tolliver (1947 to 1959), the second director (1959 to 1971, never named
   or discussed), Margaret Ostrander (1971 to 2014, recorded as 58 at both ends), Constance Amory (2014 on).
 - The file Amory kept was four pages long when she signed it out.
@@ -129,7 +130,7 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 
 ## Office details
 
-- Amory's Monday meeting is five people. She has six chairs set out.
+- Amory's Monday meeting is seven people from January 2027. She has eight chairs set out. Before that it was five people and six chairs.
 - Dufresne has asked to be at the Harrow Basin fence on March 9, 2027. Amory has not replied.
 - At Lantern Caves, somebody occasionally pulls Edith's line very gently and is pulled back just as gently.
 - The Cold Ferry post has been handed from observer to observer since 1951. Each leaves a letter: bring a chair.
@@ -148,6 +149,19 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - Eight records have been released, but Public Information remembers approving six.
 - Three storage rooms have a lock on the inside that the Department did not install.
 
+## The two new offices
+
+- Visitor Services and Facilities and Grounds open on January 4, 2027, the first new offices since 1952. 31 employees move to them.
+- Staff from then on: Director 12, Field Operations 118, Recovery and Collections 32, Survey and Mapping 26 (plus one), Public Information 16,
+  Visitor Services 19, Facilities and Grounds 12. Total 235. The 2026 annual report keeps the old figures.
+- Visitor Services looks after the people who came back different. 611 are on its list, and each is called once a year. It takes over the Saint Orrin check-in.
+- Ruth Calloway is the sheriff's daughter who was walked out of Lantern Caves in August 1996, aged six. She joined in 2013. The site strongly
+  hints at this but never says so outright. She is kind, and she wants people believed.
+- The waiting room is for people who have not arrived yet. One chair has a coat over it. Its staff find it easily. Facilities cannot find it on any plan.
+- Facilities looks after a headquarters that adds rooms. It repairs damage and leaves the building's decisions alone. 902 keys, 899 locks, no basement.
+- Owen Marsh joined in 2004 and has a key labeled OWEN that fits no door so far. Do not reveal what it opens.
+- A left glove has been handed in every spring since 1975. It is always the same glove.
+
 ## Records requests and reports
 
 - 2026 requests: 71 no matching record, 58 under review, 34 withheld, 1 referred to the Director. Total 164.
@@ -157,7 +171,7 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 
 ## Notices
 
-- 20 were issued in 2026 and 13 are listed. The missing seven are alerts with no dull version. 2026-12 has been rewritten nineteen times.
+- 21 were issued in 2026 and 14 are listed. The missing seven are alerts with no dull version. 2026-12 has been rewritten nineteen times.
 - Marrow Swamp: the first footprints were in 1984. In December 2026 they stop beside a car that has been there since November.
 - Bitter Fork Trail: the inspector was gone from October 20 to 22 and thinks that it was one day.
 - Station Island: arrived four minutes late on September 14, 2026. The resident said that it had stopped to let something past.

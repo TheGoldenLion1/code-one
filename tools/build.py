@@ -106,6 +106,8 @@ offices=[
 ("Recovery and Collections",v("Preserves objects of historical interest recovered from federal land.","Removes and contains artifacts. Items must be stored separately. This requirement has no exceptions.")),
 ("Survey and Mapping",v("Maintains accurate and current maps of public land.","Monitors locations that change in size and removes them from published maps.")),
 ("Public Information",v("Responds to inquiries from visitors, the press and elected officials.","Prepares all weather balloon statements. Recipient of four internal commendations.")),
+("Visitor Services",v("Helps visitors to plan a visit, find lost property and get home safely.","Looks after everyone who came back different.")),
+("Facilities and Grounds",v("Looks after the Department’s buildings, keys, heating and supplies.","Looks after a building that keeps adding rooms.")),
 ]
 OS={o["name"]:o["slug"] for o in OF}
 import abouttext as AB
@@ -132,7 +134,7 @@ page("about.html","About the Department | Department of Anomalous Affairs","What
       <div class="wide"><dt>{v("Areas under advisory","Sites under control")}</dt><dd>{v("Four","Five")}</dd></div>
       <div class="wide"><dt>Reports received in 2026</dt><dd>{v("1,204","1,204, or 1,205")}</dd></div>
       <div class="wide"><dt>Records released</dt><dd><a href="records.html">Eight</a></dd></div>
-      <div class="wide"><dt>Organization</dt><dd><ul class="orglist">{"".join(f'<li><a href="office-{s}.html">{n}</a></li>' for s,n in [("director","Office of the Director"),("field-operations","Field Operations"),("recovery-and-collections","Recovery and Collections"),("survey-and-mapping","Survey and Mapping"),("public-information","Public Information")])}</ul></dd></div>
+      <div class="wide"><dt>Organization</dt><dd><ul class="orglist">{"".join(f'<li><a href="office-{s}.html">{n}</a></li>' for s,n in [("director","Office of the Director"),("field-operations","Field Operations"),("recovery-and-collections","Recovery and Collections"),("survey-and-mapping","Survey and Mapping"),("public-information","Public Information"),("visitor-services","Visitor Services"),("facilities-and-grounds","Facilities and Grounds")])}</ul></dd></div>
     </dl>
     </div>
     <nav class="panel toc" aria-label="On this page">

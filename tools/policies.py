@@ -50,6 +50,8 @@ REVIEWED={
 "case-lakebed-compass":("December 21, 2026","Recovery and Collections","Page last reviewed December 21, 2026, at 8:17 p.m., by H. Pruitt. Needle steady."),
 "case-saint-orrin":("December 1, 2026","Field Operations","Page last reviewed December 1, 2026, by fifteen people. Fourteen were expected."),
 "case-staff-guidance":("December 18, 2026","Public Information","Page last reviewed December 18, 2026, by J. Whitlock. Drainage remains approved."),
+"office-visitor-services":("December 22, 2026","Visitor Services","Page last reviewed December 22, 2026, by R. Calloway, who asked how the reader is."),
+"office-facilities-and-grounds":("December 22, 2026","Facilities and Grounds","Page last reviewed December 22, 2026, by O. Marsh. The waiting room has still not been found."),
 "office-director":("December 22, 2026","Office of the Director","Page last reviewed December 22, 2026, by C. Amory. One file still outstanding."),
 "office-field-operations":("December 22, 2026","Field Operations","Page last reviewed December 22, 2026, by R. Dufresne. Personnel count correct."),
 "office-recovery-and-collections":("December 22, 2026","Recovery and Collections","Page last reviewed December 22, 2026, by H. Pruitt, in person, alone."),

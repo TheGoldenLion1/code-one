@@ -62,7 +62,8 @@ const actionFindings = {
   returned: ["Returning to the area is not recommended.", "The witness went back. Compare the two descriptions. If the second is calmer, send a crew."]
 };
 // Which office takes the case. The first match in this order wins.
-const officeFor = [["voice", "Public Information"], ["trail", "Survey and Mapping"], ["object", "Recovery and Collections"]];
+const officeFor = [["voice", "Public Information"], ["trail", "Survey and Mapping"], ["object", "Recovery and Collections"],
+  ["time", "Visitor Services"], ["person", "Visitor Services"]];
 function partyFinding(before, after) {
   if (before === after) return ["The size of the party was recorded correctly.", "The numbers match. Confirm that they are the same people."];
   return parseInt(after) > parseInt(before)

@@ -2,6 +2,13 @@
 The three newest also appear on the home page. now=True marks a notice as still in effect.
 The annual report counts the highest number, not the length of this list."""
 NOTICES=[
+dict(no="2026-21",effective="January 4, 2027",ends=("No end date","No end date"),area=("All visitors and personnel","All personnel, and 611 people on a list"),approved=("C. Amory","C. Amory, who had the chairs ready"),
+ date="December 22, 2026",kind="Information",office="Public Information",case=None,links='See also <a href="office-visitor-services.html">Visitor Services</a> and <a href="office-facilities-and-grounds.html">Facilities and Grounds</a>.',
+ title=("Two new offices to open in January","Two new offices, long overdue"),
+ pub="Visitor Services and Facilities and Grounds will open on Monday, January 4, 2027. Visitor Services will handle lost property, maps and visitor surveys. Facilities and Grounds will look after buildings, keys and repairs.",
+ int="From January 4, Visitor Services will look after the people who came back, and Facilities and Grounds will look after the building. Ruth Calloway and Owen Marsh have accepted. Both had already started.",
+ more=("The offices will be staffed by 31 employees who currently work in Field Operations, Recovery and Collections, and Public Information. The total number of employees will remain at 235. Services will not be interrupted during the move.","Thirty-one employees will move. Each was given a new desk and asked to choose a chair. Thirty-two chairs were taken. The Monday meeting now needs eight, and somebody had already brought them up from the basement. The building does not have a basement."),
+ do=("For lost property, please contact staff at the site you visited. They will pass your request to Visitor Services.","If somebody comes to you confused, walk them to the waiting room yourself. It is just past the stairs. If you cannot find it, let them lead."),now=True),
 dict(no="2026-20",effective="December 22, 2026",ends=('No end date', 'No end date'),area=('Reading Room visitors', 'Reading Room visitors, and one caller'),approved=('J. Whitlock', 'Signature not on file'),
  date="December 22, 2026",kind="Information",office="Public Information",case="section-40",
  title=("Two records added to the Reading Room","Two records released"),
@@ -104,7 +111,7 @@ KINDS=[
 ABOUT=[
 ("Before a notice is issued","The responsible office inspects the area and prepares a draft. Public Information checks that it is clear and accurate. The notice is then approved by an office director, or by the Director for closures that last a year or more.","The alert is written first. Public Information then removes the event and explains what is left. If the two versions can be read together without laughing, both are approved."),
 ("When a notice changes","A notice is replaced when conditions change. The older version stays on this page so that visitors can see what was in effect on a given date.","Older notices are kept so that we can check what we said. Three have changed since they were filed. The changes were improvements."),
-("Notice numbers","Notices are numbered in order through the year. The Department issued 20 in 2026. Some apply only to staff or contractors and are not listed here, so the numbers on this page are not continuous.","The missing numbers are alerts with no dull version. All seven were attempted. Number 2026-12 has been rewritten nineteen times and still makes people look up."),
+("Notice numbers","Notices are numbered in order through the year. The Department issued 21 in 2026. Some apply only to staff or contractors and are not listed here, so the numbers on this page are not continuous.","The missing numbers are alerts with no dull version. All seven were attempted. Number 2026-12 has been rewritten nineteen times and still makes people look up."),
 ("Signs and notices","Notices are posted at the entrance to the area as well as on this page. If the two are different, follow the sign.","If the sign and the notice are different, follow the sign. If the sign has changed since you walked past it, leave."),
 ]
 nid=lambda n:"n-"+n["no"]
@@ -122,7 +129,7 @@ def page(v):
             <div><dt>Area affected</dt><dd>{same(v,n["area"])}</dd></div>
             <div><dt>Approved by</dt><dd>{same(v,n["approved"])}</dd></div>
           </dl>
-          <p class="meta">Issued by <a href="office-{n["office"].lower().replace(" ","-")}.html">{n["office"]}</a>. {f'<a href="case-{n["case"]}.html">Related record</a>' if n["case"] else '<a href="map.html">See the map</a>'}</p></div>
+          <p class="meta">Issued by <a href="office-{n["office"].lower().replace(" ","-")}.html">{n["office"]}</a>. {n["links"] if "links" in n else f'<a href="case-{n["case"]}.html">Related record</a>' if n["case"] else '<a href="map.html">See the map</a>'}</p></div>
       </li>''' for n in NOTICES)
     return f'''
 <section class="pagehead">

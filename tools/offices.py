@@ -68,6 +68,38 @@ def extras(v):
     ("Weather balloon",v("A balloon used to measure temperature, pressure and wind. Weather balloons may appear bright or slow-moving, especially at sunset, and are often reported by visitors.","Used 212 times as of 2012. Do not use twice in the same town on the same day. An actual weather balloon was reported in 2015. It took six weeks to establish what it was.")),
   ]),
   say2=v("If an answer seems short, it is because there is nothing more to say.","She has started asking what day it is as well.")),
+"visitor-services":dict(
+  bio=bio_section("About the Director",[
+    v("Ruth Calloway joined the Department in 2013 as a visitor assistant and later led visitor surveys at several sites. She becomes the first Director of Visitor Services in January 2027.","Ruth Calloway first came to a Department site in August 1996, when she was six. She was nine hours late for dinner. She joined in 2013. Under “previous experience”, she wrote: “I was walked out.”"),
+    v("Director Calloway has said that she remembers what it is like to be lost, and that a friendly face makes all the difference.","Director Calloway ties her shoes with a knot that is only taught to surveyors. She has never been one. Asked who showed her, she says that it was a lady at work.")]),
+  more=table(v("Services for visitors","What we offer"),[
+    ("Waiting room",v("Seats, drinking water, maps and a telephone are available during opening hours. Families and groups are welcome.","Seats, a lamp and a clock. Twelve chairs are set out. One has a coat over it, to show that it is taken. It is folded differently each morning.")),
+    ("Trail maps",v("Free maps of all open areas are available in large print. Staff can suggest routes that suit the time and experience of each visitor.","Maps are free. Each is checked against the locked set before it is handed over. If a visitor asks about a path that is not shown, find out where they saw it before you say that it is not there.")),
+    ("Lost property",v("Items are kept for one year. After that, usable clothing is given to charity and other items are recycled.","Items are kept for one year, and for as long as it takes. An umbrella is held for a man who has described it perfectly every March since 2011. He says that he will be losing it soon.")),
+    ("Help for families",v("Staff can provide wristbands for children with space for a meeting point. Families should agree on a place to meet before they set out.","Children are asked what they saw before the adults are. They are better at it. A child who says that somebody was nice is believed.")),
+  ])+table(v("People we stay in touch with","People we look after"),[
+    ("Saint Orrin Overlook",v("Visitors who took part in a guided walk in 2003 are contacted each October for the annual survey. Participation is voluntary, and all of them have taken part every year.","Fifteen people, one of whom should not exist. All fifteen have birthdays. We send all fifteen a card.")),
+    ("Bitter Fork Trail",v("Walkers who return later than planned receive a follow-up call to check that they reached home safely.","Forty walkers who are up to three days younger than their friends. They were told that they look well rested. They do.")),
+    ("Returning personnel",v("Employees who come back after a long absence may ask for help with housing, records and training.","One hundred and sixteen, from 2023. Some still wake at the hour they left. There is always somebody at the counter then. It is on the roster as filing.")),
+  ]),
+  say2=v("If you are not sure whether to ask for help, please ask. That is what we are here for.","I was told that a guide must have found me. I have met all the guides. If you find somebody who says that they were walked out, believe them, and ask how she was."),
+  records='<li><a href="case-saint-orrin.html">Saint Orrin missing tour group</a><br><span class="meta">Annual visitor survey</span></li><li><a href="report.html">Submit a report</a></li><li><a href="about.html#questions">Frequently asked questions</a></li><li><a href="accessibility.html">Accessibility</a></li>'),
+"facilities-and-grounds":dict(
+  bio=bio_section("About the Director",[
+    v("Owen Marsh is a trained locksmith and joined the Department in 2004. Before this appointment, Marsh was responsible for repairs at headquarters and at several field sites.","Owen Marsh joined the Department in 2004. On the first day there was a key on the hook with OWEN on the label. It does not fit any door in the building, so far."),
+    v("Director Marsh has introduced weekly inspections and a single register for all keys.","Director Marsh tries the key in every new door. There have been nine. Marsh is in no hurry, and says that it would be a pity to find out on an ordinary day.")]),
+  more=table(v("Building rules","Building rules, and what happened"),[
+    ("Use the numbered stairs",v("Each staircase has a number at the top and bottom. Please use the one closest to your destination and keep to the right.","There are four staircases. If you are on one that is not numbered, turn around without running. If it has a very good handrail, hold on to it. That was thoughtful of somebody.")),
+    ("Keep exits clear",v("Boxes and furniture must not be left in corridors or in front of doors. Exits are checked every morning.","The rule applies to exits. It does not apply to doors that have a chair in front of them. Do not move the chair. The chair is doing something.")),
+    ("Turn off the lights",v("Lights should be switched off when a room is not in use. This saves energy and extends the life of the fittings.","Turn off the lights, except in the hallway, the Director’s office, the waiting room and at Lantern Caves. Those are for somebody.")),
+    ("Report changes to rooms",v("Please tell the office before moving furniture between rooms or changing the use of a room, so that plans can be kept up to date.","Report any room that has changed. Include whether you changed it. Most people did not, and are relieved to be asked.")),
+  ])+table(v("Buildings in our care","Buildings in our care, and what they are like"),[
+    ("Headquarters",v("Offices, the archive and staff facilities on four floors. Built before 1947 and extended several times.","Four floors, unless you count from the outside. It is fond of the people who work late. Their rooms are always warm.")),
+    ("Storage facilities",v("Secure, climate-controlled rooms for the collection. Repairs are carried out together with Recovery and Collections.","We repair the corridors. What is behind the doors belongs to Harold Pruitt. On cold nights the empty rooms are heated as well. The items next door had asked.")),
+    ("Site huts",v("Small buildings at field sites, with a stove, seating and a radio. Each is inspected twice a year.","One stove, one lamp, one kettle and as many chairs as it takes. The hut at Cold Ferry was rebuilt in 1986 with a new floor. By the next morning, the old squeak was back in the same place.")),
+  ]),
+  say2=v("Please report small faults early. They are much easier to repair than large ones.","If you find a room with your name on it and you have not been given it yet, close the door quietly and act surprised later."),
+  records='<li><a href="handbook.html#shared-spaces">Handbook: shared spaces</a></li><li><a href="interagency.html#new-york">Letter about a door, 2012</a></li><li><a href="records.html">Reading Room</a></li>'),
 }
 def director(v):
     """Extra sections shown only on the Office of the Director page."""
@@ -91,14 +123,14 @@ def director(v):
       records='<li><a href="records.html">Reading Room</a></li><li><a href="handbook.html">Employee handbook</a></li><li><a href="notices.html">Notices</a></li><li><a href="records-requests.html">Records Requests</a></li>')
 def data(v): return [
 dict(slug="director",name="Office of the Director",est="1947",head="Constance Amory",title="Director of the Department",since=v("Appointed 2014","Appointed 2014. Fourth director. The second is not discussed."),staff=v("12 employees","12 employees, 3 of whom have met"),
- intro=v("The Office of the Director sets policy for the Department and coordinates the work of its four offices.","The Office of the Director decides what is secured, what is moved and what is never mentioned again."),
+ intro=v("The Office of the Director sets policy for the Department and coordinates the work of its six offices.","The Office of the Director decides what is secured, what is moved and what is never mentioned again."),
  say=v("The Department serves the public best when its work goes unnoticed. I am proud of how rarely our personnel are mentioned.","To all office directors: the Lantern Caves survey is to remain closed. I have read the request. I have read who signed it. The answer is still no."),
  cases=[]),
-dict(slug="field-operations",name="Field Operations",est="1947",head="Ray Dufresne",title="Director, Field Operations",since=v("Appointed 2009","Appointed 2009. Named in the Harrow Basin recording, 1962."),staff=v("140 employees","140 employees, counted twice daily"),
+dict(slug="field-operations",name="Field Operations",est="1947",head="Ray Dufresne",title="Director, Field Operations",since=v("Appointed 2009","Appointed 2009. Named in the Harrow Basin recording, 1962."),staff=v("118 employees","118 employees, counted twice daily"),
  intro=v("Field Operations maintains safe conditions on Department-managed land and carries out temporary closures.","Field Operations is first to arrive at every incident and last to leave. It secures the perimeter and controls who remembers seeing it."),
  say=v("Most of what we do is fences and signs. If you see one of ours, please take it seriously.","New personnel ask me what tape 6 sounds like. It sounds like someone reading a list. You will be fine unless you are on it."),
  cases=["cold-ferry","pell-harbor","section-40","saint-orrin"]),
-dict(slug="recovery-and-collections",name="Recovery and Collections",est="1952",head="Harold Pruitt",title="Director, Recovery and Collections",since=v("Appointed 1998","Appointed 1998. Has not taken leave. Does not say why."),staff=v("38 employees","38 employees. No two may hold the same key."),
+dict(slug="recovery-and-collections",name="Recovery and Collections",est="1952",head="Harold Pruitt",title="Director, Recovery and Collections",since=v("Appointed 1998","Appointed 1998. Has not taken leave. Does not say why."),staff=v("32 employees","32 employees. No two may hold the same key."),
  intro=v("Recovery and Collections preserves objects of historical interest found on federal land.","Recovery and Collections removes anomalous items from public land and keeps them away from the public, and from one another."),
  say=v("Every object has a story. Our role is to keep that story safe for future generations.","Drawer 14 is checked at 8:17 each evening. Record the bearing. Do not record how it makes you feel. We have enough of those."),
  cases=["lakebed-compass"]),
@@ -106,10 +138,18 @@ dict(slug="survey-and-mapping",name="Survey and Mapping",est="1947",head=v("Walt
  intro=v("Survey and Mapping produces accurate and current maps of the nation’s public lands.","Survey and Mapping records places that do not stay the same size, and removes them from published maps."),
  say=v("A good map tells you where you are. We are committed to maps you can rely on.","I have been acting director for thirty-five years. Edith’s desk is as she left it, except for the survey notes, which are updated from time to time. The handwriting is hers."),
  cases=["harrow-basin","lantern-caves"]),
-dict(slug="public-information",name="Public Information",est="1951",head="June Whitlock",title="Director, Public Information",since=v("Appointed 2003","Appointed 2003, eleven days before the Saint Orrin incident."),staff=v("19 employees","19 employees, all persuasive"),
+dict(slug="public-information",name="Public Information",est="1951",head="June Whitlock",title="Director, Public Information",since=v("Appointed 2003","Appointed 2003, eleven days before the Saint Orrin incident."),staff=v("16 employees","16 employees, all persuasive"),
  intro=v("Public Information responds to inquiries from visitors, the press and elected officials.","Public Information provides the public with explanations. It selects them for how quickly they end a conversation."),
  say=v("We welcome your questions and aim to answer every one as briefly as possible.","If a caller gives the name Edith, transfer the call to me at any hour. She asks what year it is. Tell her the truth."),
  cases=["staff-guidance"]),
+dict(slug="visitor-services",name="Visitor Services",est=v("2027. Opens January 4","2027. Overdue by about eighty years"),head="Ruth Calloway",title="Director, Visitor Services",since=v("From January 4, 2027","From January 4, 2027. A visitor since 1996."),staff=v("19 employees","19 employees. Every one of them was asked for by name."),
+ intro=v("Visitor Services helps people to plan a visit, find lost property and get home safely.","Visitor Services looks after everyone who came back different, and keeps a chair for those who have not come back yet."),
+ say=v("A good visit ends with everyone home in time for dinner. We are here to help with that part.","You will be tempted to tell people that nothing happened. Something did. You do not have to say what. You only have to stay in the room."),
+ cases=[]),
+dict(slug="facilities-and-grounds",name="Facilities and Grounds",est=v("2027. Opens January 4","2027. The door had been ready for some time"),head="Owen Marsh",title="Director, Facilities and Grounds",since=v("From January 4, 2027","From January 4, 2027. Holds one key that fits nothing, so far."),staff=v("12 employees","12 employees, all carrying chalk"),
+ intro=v("Facilities and Grounds keeps the Department’s buildings safe, warm and in good repair.","Facilities and Grounds looks after a building that has its own ideas about how many rooms it needs."),
+ say=v("If the lights work and the building is warm, nobody thinks about us. That is how it should be.","Visitor Services has asked us to add its waiting room to the plans. I would be glad to. I have looked on all four floors. Please stop telling me that it is just past the stairs."),
+ cases=[]),
 ]
 def body(o,all_,cs,v,desc):
     x_=extras(v)[o["slug"]]
