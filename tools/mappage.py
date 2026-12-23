@@ -67,7 +67,15 @@ def body(v):
       <p id="map-desc"></p>
       <dl class="facts" id="map-facts"></dl>
       <p id="map-link"></p>
+      <p><a href="#visit">{v("Directions, parking and what to bring","Directions, parking and what to expect")}</a></p>
     </div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2 id="visit"><span id="visit-title"></span>: {v("visitor details","details for personnel")}</h2>
+    <p>{v("Details change with the location selected above. Distances and times are approximate. Check the <a href=\"notices.html\">notices</a> before you travel.","Details change with the location selected above, and sometimes on their own. Distances are correct for the way in.")}</p>
+    <ul class="rows" id="map-visit"></ul>
   </div>
 </section>
 <section>

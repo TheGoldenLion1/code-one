@@ -139,6 +139,8 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - Marrow Swamp: one line of bare footprints on the first of every month since March 1984 (514 by December 2026), each from a different person, always
   walking out and never in. A towel is left for them, used and hung up again. The car keys are on the towel hook. Never say who they are.
 
+- The map page has visitor details for every location (`mapVisits` in `script.js`). Keep them in step with the case files. Nevada's are cleared view only.
+
 ## Office details
 
 - Amory's Monday meeting is seven people from January 2027. She has eight chairs set out. Before that it was five people and six chairs.

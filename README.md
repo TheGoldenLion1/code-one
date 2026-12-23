@@ -34,7 +34,7 @@ from the `main` branch. No installs are needed.
   accessibility statements describe the real site, so keep them true
 - `tools/policies.py`: the layout of those pages and the "last reviewed" lines
 - `tools/reporttext.py`: the report page. The answers the form gives are in `script.js`
-- `tools/mappage.py`: the map page. The text for each map location is in `script.js`
+- `tools/mappage.py`: the map page. The text and visitor details for each map location are in `script.js`
 - `tools/mkindex.py`: rebuilds the search index (`build.py` runs it)
 - `tools/onefile.py`: optional, bundles the site into a single file (needs Pillow)
 - `tools/check.js`: checks every page for errors, broken links and layout problems (needs Playwright)

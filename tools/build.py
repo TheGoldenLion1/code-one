@@ -194,10 +194,20 @@ docs=[
 ("r-03","Incident","Saint Orrin missing tour group","2003","Utah",f'''<p>A party of fourteen left the overlook at 8:15 p.m. and returned at 8:20 p.m. with {r("fifteen people")}. All of them had {r("valid tickets")}.</p><p>All members of the party stated that nothing was wrong.</p><p><strong>Finding:</strong> {v("Clerical error at the ticket desk.","Additional individual not identified. Annual check-ins continue.")}</p>'''),
 ("r-12","Guidance","Guidance on public inquiries","2012","All offices",f'''<p>Since the events in New York, the public has become more receptive to unusual explanations. Personnel are therefore directed to {r("make all ordinary explanations less interesting")}.</p><p>Approved topics: drainage, bats, permit backlogs. Retired topic: {r("swamp gas")}.</p><p><strong>Status:</strong> {v("Routine communications policy.","In force. Drainage remains the preferred explanation.")}</p>'''),
 ]
+# title, number, public text, cleared text, facts (label, public, cleared). Keep the pencil note on Survey equipment
 PENDING=[
-("Storage arrangements, 1952","DOA-52-001","Under review. Expected release date to be confirmed.","Two items, one room, one night. The night watchman’s statement is in his handwriting. So is the reply."),
-("Portrait inventory, 1971","DOA-71-002","Under review. Photographs are being replaced.","Lists every portrait in the building. There is one more frame than there are portraits."),
-("Survey equipment, 1974","DOA-74-007","Under review. Currently on loan within the Department.","Signed out by C. Amory in 2014. Four pages. Not returned. "+H.CLUES["reading_room"]),
+("Storage arrangements, 1952","DOA-52-001",
+ "Describes how the Department’s first storage rooms were set out and why each object is kept separately. The report includes a floor plan and a statement from the night staff. The floor plan is being compared with later drawings before it is released.",
+ "Two items, one room, one night. The night watchman’s statement is in his handwriting. So is the reply. The items were separated in the morning by four people, none of whom would say which of them had opened the door. By then there was no door.",
+ [("Type","Incident, Form 12","Incident, Form 12"),("Length","Eleven pages","Eleven pages. Nine are the statement"),("Held by","Recovery and Collections","Recovery and Collections, in two halves"),("Reason","Checking of floor plan","The plan shows a room that we no longer have"),("Under review since","2014","1952"),("Next review","June 2027","When the knocking stops")]),
+("Portrait inventory, 1971","DOA-71-002",
+ "Lists the portraits and framed photographs displayed at headquarters, with their size, condition and position. It was prepared when the hallway was repainted. Several photographs in the report have faded and are being replaced with clear copies.",
+ "Lists every portrait in the building. There is one more frame than there are portraits. The count was done three times on the same afternoon. The clerk was then asked to stop counting and to go home, and was given the following day off.",
+ [("Type","Survey, Form 20","Survey, Form 20"),("Length","Six pages","Six pages, and a blank one"),("Held by","Office of the Director","Office of the Director, face down"),("Reason","Replacement of photographs","The new photographs fade at the same rate"),("Under review since","2014","1971"),("Next review","September 2027","Not discussed")]),
+("Survey equipment, 1974","DOA-74-007",
+ "Records the equipment issued to survey crews in the spring of 1974, with dates of issue and return. The file is on loan to another office within the Department. It will be reviewed when it has been returned to Central records.",
+ "Signed out by C. Amory in 2014. Not returned. Central records sends a reminder each year. Each year it is answered on the same day, politely, with the word no. "+H.CLUES["reading_room"],
+ [("Type","Survey, Form 20","Survey, Form 20"),("Length","Four pages","Four pages, when it was last seen"),("Held by","On loan","C. Amory"),("Reason","Awaiting return","Awaiting return"),("Under review since","2014","2014"),("Next review","May 2027","Every May, by request")]),
 ]
 TYPES=[
 ("Incident","Form 12","Describes an event reported by visitors or personnel.","Describes what happened, then what will be said to have happened."),
@@ -245,8 +255,8 @@ page("records.html","Reading Room | Department of Anomalous Affairs","Released r
 <section>
   <div class="wrap">
     <h2>{v("Records under review","Records that will not be released")}</h2>
-    <p>{v("The following records are not yet available. Titles are listed as a courtesy.","The titles below were published by mistake. Removing them would attract attention.")}</p>
-{rows([(f"<h3>{t}</h3><p class='meta'>Case {n}</p>",f"<p>{v(p,i)}</p>") for t,n,p,i in PENDING])}
+    <p>{v("The following records are not yet available. A record is under review while it is being repaired, checked for personal details or compared with other files. Each one is considered again once a year, and those that are ready are added to this page.","The titles below were published by mistake. Removing them would attract attention, so descriptions have been added to make them less interesting. Each one is considered again once a year. The answer is no.")}</p>
+{rows([(f"<h3>{t}</h3><p class='meta'>Case {n}</p>",f"<p>{v(p,i)}</p><dl class='facts closure'>"+"".join(f"<div><dt>{a}</dt><dd>{x if x==y else v(x,y)}</dd></div>" for a,x,y in q)+"</dl>") for t,n,p,i,q in PENDING])}
   </div>
 </section>
 <section>

@@ -197,6 +197,80 @@ const mapSites = {
       ["Last inspected", "November 6, 2026", "November 6. Dial tone present"], ["First recorded", "1979", "1979"]]
   }
 };
+// Visitor details for each map location, shown under the map. Each entry is [public text, cleared text].
+const visitLabels = ["Getting there", "Parking", "What to expect", "Best time to visit", "What to bring"];
+const mapVisits = {
+  harrow: [
+    ["All access roads are closed at the outer gate, about four miles from the basin. There is no through route. Drivers should follow the signs for the detour, which adds about twenty minutes.", "Personnel stop at the outer gate and empty their pockets of anything with a name on it. The last four miles are driven with the radio off. It has started to join in."],
+    ["There is no parking at the closed area. Please do not stop beside the fence, because crews need the road for equipment.", "One truck, facing out, with the keys in it. It is checked every shift. It has not been needed."],
+    ["The basin cannot be seen from the road. Drivers may notice temporary fencing, warning lights and a low hum from equipment.", "A wide, empty basin and a number. It is spoken once, at 3:00 a.m., in a pleasant voice. New crew members usually ask to hear it twice. It does not repeat itself."],
+    ["The area is closed. Rangers can suggest similar trails nearby, most of which are at their best from June to September.", "Before March 9."],
+    ["Visitors should not travel to this area during the closure. Check Notices for a reopening date.", "A coat, a flask and a shift number. Leave letters, rings and engraved watches at home."]
+  ],
+  lantern: [
+    ["The caves are at the end of a paved road, about thirty miles from the nearest town. The last ten miles are winding, and there is no fuel along the way.", "The road is thirty miles long and is measured only by the county. It has stayed the same length. We are grateful."],
+    ["Parking is free and is a short walk from the visitor center. Spaces for buses are at the far end. In summer the lot is often full by 11:00 a.m.", "Night crews park beside the entrance, under the light. A box of handrails has been in the third space since 1974. Please go around it."],
+    ["Guided tours of the upper galleries last about forty minutes. The path is level and lit, and groups are limited to twelve. The lower level cannot be seen from the tour route.", "One shaft, one gate and one line, which is tight. Two chairs, a lamp and a shelf of books. Several of the books have been finished by somebody who was not on shift."],
+    ["June to September, when tours are running. The first tour of the day is usually the quietest. The temperature underground is the same all year.", "May 10, if you would like to leave a cup of tea. Do not wait to see who drinks it."],
+    ["A jacket and shoes with a good grip. It is 56 degrees in the caves all year. Leave tape measures and measuring apps in your vehicle.", "A sweater and something to read. If you are asked how the book ends, answer honestly."]
+  ],
+  "cold-ferry": [
+    ["The refuge can be reached only by boat or on foot. There are no roads. Boats use the river landing, which is open from May to October, depending on ice.", "By boat, twice a year. The boat that brings the new observer takes the old one home. They pass each other on the landing. Allow time for this."],
+    ["There is no parking. Boats may be tied up at the landing for up to three days.", "There is no parking. A S.H.I.E.L.D. truck was left at the landing in 1951. It was returned. They were not able to undo the rope."],
+    ["Wetland, low hills and long views. There are no marked trails or services. The nearest hut is for staff only.", "Wetland, low hills and a metal sphere. Most visitors never look up. Those who do tend to say that they had not noticed it before, and then stop mentioning it."],
+    ["June to August, when the days are long and the ground is firm. Insects can be troublesome in July.", "Noon on a clear day, when everything else has a shadow."],
+    ["Waterproof boots, warm clothing, food for an extra day and sealed containers. Bears are active from May to October.", "Good socks, something long to read and a chair. There are twelve chairs already. Bring one anyway."]
+  ],
+  "saint-orrin": [
+    ["The overlook is at the end of a paved road in southern Utah, about twenty miles from the nearest town. Follow the brown signs. The road may be icy in winter.", "Follow the brown signs. After dark there is another sign, which is blue and gives a distance in leagues. Do not follow that one."],
+    ["Free parking for thirty vehicles, with two accessible spaces beside the path. The parking area closes at the same time as the overlook.", "Thirty spaces. Park facing the exit. After sunset, personnel stand here, face the vehicles and count."],
+    ["A level, paved path of 300 feet leads to a railing with a view across a dry valley. Benches are provided. Most visits last about half an hour.", "A dry valley until sunset. After that there is a river, a bell and a light on the far side. The light has started waving first."],
+    ["Mornings in spring and autumn, when it is cool and the light is clear. Summer afternoons are hot, and there is no shade.", "Mornings. All of the trouble has been in the evening."],
+    ["Water, a hat and sun protection. Keep your ticket until you leave.", "A list of everyone in your party, written before you arrive. Check it when you leave. Check that your ticket is on this year’s paper."]
+  ],
+  lakebed: [
+    ["", "It is off the map, and there is no sign. A ranger who has been there before can find it. That ranger is now a director and does not offer."],
+    ["", "The lakebed is flat for eleven miles. Park anywhere. There will be no other tracks, including yours when you turn around."],
+    ["", "Nothing. One spot about the size of a dinner plate is damp. It has been damp since 1988, and it has not rained there since."],
+    ["", "Not at 8:17 in the evening."],
+    ["", "A compass, so that you can see it behave normally."]
+  ],
+  "pell-harbor": [
+    ["The station grounds are at the end of the harbor road, about a mile from the center of town. The road is narrow, and larger vehicles should park in town and walk.", "By road in daylight. By water at night, follow the light. It has never brought anyone to the wrong place, although two crews have said that they were aiming for somewhere else."],
+    ["Free parking for twelve vehicles beside the harbor wall. Please leave the turning area clear.", "Twelve spaces. The one nearest the foundation is left empty in the evenings. This is not a rule. People simply do it."],
+    ["A level path of about half a mile along the wall, and the round stone foundation of the former tower. Keepers’ initials can be seen in several of the stones.", "A round foundation, wet footprints and, from the water, three people in a lamp room that is not there. There used to be one."],
+    ["May to October. Clear evenings before sunset are popular with photographers. Winter storms can send waves over the wall.", "A bad night at sea. It has never been brighter than it was in the storm of 1978."],
+    ["A windproof jacket and shoes with a good grip. Stone can be slippery after rain. There are no shops or restrooms at the grounds.", "A flashlight, which you will not need. If you bring a cake, address it to the keeper and collect the plate in the morning."]
+  ],
+  "station-island": [
+    ["By private boat only. The crossing takes about forty minutes in calm weather. Boats should not arrive before noon, when the fog clears.", "By boat, after noon. If you are early, wait at least 300 yards away. It will not be there, and then it will, and the water will not move."],
+    ["Leave vehicles at the marina on the mainland. The island’s jetty has room for four small boats, and visitors may tie up until sunset.", "Room for four boats. A fifth space is kept clear. The timetable says that it is for connections."],
+    ["A trail of about one mile that passes through birch and pine and returns to the landing. There are picnic tables beside the garden. One house is private.", "One mile, one house, one resident. You will be asked whether you had a good crossing. You will be given the right cup."],
+    ["June to early September. Fog is more common in autumn and can last until early afternoon.", "Early afternoon, so that you can finish your tea. It was late once this year. The resident does not expect it to happen again soon."],
+    ["Drinking water, warm layers and a current lake chart. Check the weather before you cross, and take all litter home.", "Something for the table. Jam is appreciated. If you mean to stay past dawn, bring a coat, because it depends on the stop."]
+  ],
+  "bitter-fork": [
+    ["The trailhead is signposted from the county road, about nine miles from the nearest town. The last two miles are gravel and are suitable for most vehicles.", "Nine miles from town, in both directions. The road behaves. It is only the trail."],
+    ["Free parking for fifteen vehicles at the trailhead. Vehicles may not be left overnight.", "Fifteen spaces. If a car has been here for less than three days, do not report it. Leave the engine cold and the note where it is."],
+    ["Four miles to the end of the trail and four miles back, through hardwood forest beside a stream. The walk takes about four hours. The surface is uneven, with several crossings.", "Four miles in and six miles out. One staircase, which is not ours. One hiker, who is very polite. All of it takes four hours, if you ask your own watch."],
+    ["April to June for wildflowers and mid-October for autumn color. Start before noon, because it becomes dark early under the trees.", "Any afternoon. It is reported to be the same one."],
+    ["Water, food, a light and sturdy waterproof boots. Phone reception is poor, so carry a paper map.", "Lunch, and eat it before you start. Bring one watch. Do not bring a measuring wheel."]
+  ],
+  "marrow-swamp": [
+    ["The entrance is on the county road, about twelve miles from the nearest town. The gate opens at sunrise and is locked at sunset.", "The gate is locked at sunset. It has never been found open in the morning. Whoever comes out of the swamp waits for us to unlock it, or does not need us to."],
+    ["Free parking for twenty vehicles. The spaces nearest the boardwalk are reserved for visitors who need them.", "Nineteen spaces. The other has been taken since November. The car is dry on the outside. The seat is not."],
+    ["A raised boardwalk of half a mile, with handrails and a viewing platform at the end. Some sections are being replaced this winter. Herons and egrets are often seen.", "A boardwalk with a bench at the end that faces the middle of the swamp. The bench is comfortable. You may find that you have moved over to make room."],
+    ["The first hour after sunrise, when birds are most active. Spring and autumn are cooler and have fewer insects.", "Any day but the first of the month. On the first, give them an hour."],
+    ["Shoes with a good grip, insect repellent and binoculars. There is no drinking water on site.", "A clean towel, if it is the last day of the month. Hang it on the hook. You do not need to stay."]
+  ],
+  "section-40": [
+    ["The land is on a gravel county road, about fifteen miles from the nearest town. There is no sign. Visitors enter through the gate on the south side.", "There is no sign, because every sign that said what it was made people stop. Use the south gate. Close it, even if you did not open it."],
+    ["There is no parking area. Vehicles may be left on the wide shoulder of the county road, clear of the gate.", "Park on the shoulder and switch off your phone. If it rings anyway, it is not for you."],
+    ["Open, level grassland with no marked trails. A small area in the center is fenced to protect new grass. Cattle are often present from April to November.", "Grass, sky and a fence around nothing. The grass inside is greener, in a circle about as wide as a well. It was not there last year."],
+    ["May and June, when the grassland is in flower. There is no shade, and storms can arrive quickly in summer.", "It is a good place to be on a quiet evening. The cattle seem to think so. They stand in a ring and face inward."],
+    ["Water, sun protection and long trousers. Keep dogs on a leash when cattle are present.", "Today’s date, written down. You may be asked for it, and it is easy to forget when you are surprised."]
+  ]
+};
 let mapChoice = "harrow";
 function selectMapSite(id) {
   const title = document.querySelector("#map-title");
@@ -213,6 +287,9 @@ function selectMapSite(id) {
   document.querySelector("#map-desc").innerHTML = both(site.desc);
   document.querySelector("#map-facts").innerHTML = site.facts.map(([label, pub, int]) =>
     `<div><dt>${label}</dt><dd>${both([pub, int])}</dd></div>`).join("");
+  document.querySelector("#visit-title").textContent = site.title;
+  document.querySelector("#map-visit").innerHTML = visitLabels.map((label, i) =>
+    `<li><h3>${label}</h3><p>${both(mapVisits[id][i])}</p></li>`).join("");
   document.querySelector("#map-link").innerHTML = site.file
     ? `<a class="button" href="${site.file}">Open the case file</a>`
     : both(["No records have been released for this location.", "File held by Field Operations. Not for release."]);

@@ -48,7 +48,7 @@ def detail(v,R): return {
  ],
  rules_title=("Visiting Lantern Caves","Instructions for the watch"),
  rules=[
-  ("Guided tours","Tours of the upper galleries are offered in summer, in groups of up to twelve. They last about one hour and follow a lit path with handrails. Visitors should wear sturdy shoes and bring a warm layer.",
+  ("Guided tours","Tours of the upper galleries are offered in summer, in groups of up to twelve. They last about forty minutes and follow a lit path with handrails. Visitors should wear sturdy shoes and bring a warm layer.",
    "The watch","Two people, day and night, in shifts of eight hours. One watches the line. The other watches the first. Write down what the line is doing every hour, even if it is the same."),
   ("Measuring devices","Tape measures, laser devices and measuring apps are not permitted, because they disturb roosting bats. Personnel may ask visitors to leave these items in their vehicles.",
    "The line","Do not pull on it, tie anything to it or call down the shaft. If it is pulled from below, write down the time. Do not guess what she means by it."),
