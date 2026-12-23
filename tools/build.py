@@ -139,7 +139,7 @@ page("about.html","About the Department | Department of Anomalous Affairs","What
       <div><dt>Personnel</dt><dd>{v("235 employees","235 employees, plus one")}</dd></div>
       <div class="wide"><dt>{v("Areas under advisory","Sites under control")}</dt><dd>{v("Four","Five")}</dd></div>
       <div class="wide"><dt>Reports received in 2026</dt><dd>{v("1,204","1,204, or 1,205")}</dd></div>
-      <div class="wide"><dt>Records released</dt><dd><a href="records.html">Eight</a></dd></div>
+      <div class="wide"><dt>Records released</dt><dd><a href="records.html">Nine</a></dd></div>
       <div class="wide"><dt>Organization</dt><dd><ul class="orglist">{"".join(f'<li><a href="office-{s}.html">{n}</a></li>' for s,n in [("director","Office of the Director"),("field-operations","Field Operations"),("recovery-and-collections","Recovery and Collections"),("survey-and-mapping","Survey and Mapping"),("public-information","Public Information"),("visitor-services","Visitor Services"),("facilities-and-grounds","Facilities and Grounds")])}</ul></dd></div>
     </dl>
     </div>

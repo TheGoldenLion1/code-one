@@ -32,15 +32,15 @@ DEFAULT=("December 18, 2026","Public Information","Page last reviewed December 1
 REVIEWED={
 "privacy":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. Nothing is known about you. This was checked."),
 "accessibility":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. All pages could be reached. One of them reached back."),
-"records-requests":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. A request for this page arrived during the review."),
-"about":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. No corrections. Several regrets."),
-"office-public-information":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. No corrections. Several regrets."),
+"records-requests":("December 23, 2026","Public Information","Page last reviewed December 23, 2026, by J. Whitlock. A request for this page arrived during the review."),
+"about":("December 23, 2026","Public Information","Page last reviewed December 23, 2026, by J. Whitlock. No corrections. Several regrets."),
+"office-public-information":("December 23, 2026","Public Information","Page last reviewed December 23, 2026, by J. Whitlock. No corrections. Several regrets."),
 "handbook":("December 22, 2026","the Director","Page last reviewed December 22, 2026, by C. Amory. One rule was added during the review. It has been left in."),
 "interagency":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. S.H.I.E.L.D. was not available for comment."),
 "annual-report":("December 23, 2026","Public Information","Page last reviewed December 23, 2026, by J. Whitlock. Checked three times. Three different answers."),
-"index":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. It says nothing. It took all day."),
-"notices":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. Further notices expected."),
-"records":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. Interesting parts removed."),
+"index":("December 23, 2026","Public Information","Page last reviewed December 23, 2026, by J. Whitlock. It says nothing. It took all day."),
+"notices":("December 23, 2026","Public Information","Page last reviewed December 23, 2026, by J. Whitlock. Further notices expected."),
+"records":("December 23, 2026","Public Information","Page last reviewed December 23, 2026, by J. Whitlock. Interesting parts removed."),
 "report":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. Three reports arrived before the page was opened."),
 "case-station-island":("December 23, 2026","Field Operations","Page last reviewed December 23, 2026, by R. Dufresne, over tea. The review began at noon."),
 "case-pell-harbor":("December 21, 2026","Field Operations","Page last reviewed December 21, 2026, by R. Dufresne, by lamplight. No lamp was brought."),
@@ -58,7 +58,7 @@ REVIEWED={
 "office-field-operations":("December 22, 2026","Field Operations","Page last reviewed December 22, 2026, by R. Dufresne. Personnel count correct."),
 "office-recovery-and-collections":("December 22, 2026","Recovery and Collections","Page last reviewed December 22, 2026, by H. Pruitt, in person, alone."),
 "office-survey-and-mapping":("December 22, 2026","Survey and Mapping","Page last reviewed December 22, 2026, by W. Bexley. Corrections were already made when the page was opened."),
-"map":("December 22, 2026","Survey and Mapping","Page last reviewed December 22, 2026, by W. Bexley. One location has moved. The map has not."),
+"map":("December 23, 2026","Survey and Mapping","Page last reviewed December 23, 2026, by W. Bexley. One location has moved. The map has not."),
 }
 def reviewed(f,v):
     if f in("404.html","search.html") or f.startswith("file-"): return ""
