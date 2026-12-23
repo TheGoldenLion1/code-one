@@ -17,14 +17,14 @@ MONTHS=[
 ("September","Tours of Lantern Caves end for the season. Landing hours are published for Station Island, where autumn fog is common.","Station Island arrives four minutes late. It had stopped to let something past. We have not been told what."),
 ("October","The annual visitor survey is completed at Saint Orrin. The station grounds at Pell Harbor pass their yearly inspection.","One of fifteen visitors ties a knot, and the interviewer cannot say which. A second set of footprints goes up the stairs at Pell Harbor. An inspector returns from Bitter Fork Trail two days after lunch."),
 ("November","Winter hours are announced for Saint Orrin Overlook because of reduced daylight. Crews prepare roads and gates for snow.","The other valley at Saint Orrin now appears before sunset. A car is left at Marrow Swamp. It is too early to say who by."),
-("December","Three records are added to the Reading Room. The Harrow Basin closure is extended through March 31, 2027.","The voice at Harrow Basin begins to count. Three records are released by nobody. The second telephone rings for the seventh time."),
+("December","Five records are added to the Reading Room. The Harrow Basin closure is extended through March 31, 2027.","The voice at Harrow Basin begins to count. Five records are released by nobody. The second telephone rings for the seventh time."),
 ]
 # goal, result, detail
 GOALS=[
 ("Respond to every report from the public",("Met","Met"),("All 1,204 reports received a response.","1,204 reports were received and 1,205 were answered. This has been counted as exceeding the goal.")),
 ("Keep closed areas closed",("Met","Met"),("No unauthorized visits were recorded at any closed area.","Nobody went in. At Lantern Caves, somebody has still not come out.")),
 ("Inspect stored objects every day",("Met","Met"),("Objects in secure storage were inspected each day, including weekends and holidays.","Each object was looked at once a day. Harold Pruitt believes that this is good for them. Several have begun to look back.")),
-("Release additional records",("Met","Met by somebody"),("Three case files were added to the Reading Room, for a total of nine.","Three case files were released. We are proud of the result and would like to know whose it is.")),
+("Release additional records",("Met","Met by somebody"),("Five case files were added to the Reading Room, for a total of eleven.","Five case files were released. We are proud of the result and would like to know whose it is.")),
 ("Complete maintenance at Harrow Basin",("Not met","Not ours to meet"),("Work was delayed by winter weather. A new completion date will be set in March.","It will be complete on March 9. We are not the ones completing it.")),
 ]
 INTRO=dict(
@@ -76,7 +76,7 @@ RECOVERED=[
 ]
 EXTRA=("December","No state recorded","The eighth","","There is an eighth. It has a number, a label and a room of its own. The label is in pencil. The room locks from the inside, and has been locked.")
 # label, 2025, 2026
-COMPARE=[("Reports received","1,187","1,204"),("Records requests","151","164"),("Public notices","17","22"),("Case files available","6","9"),("Objects in storage","412","419"),("Employees","234","235")]
+COMPARE=[("Reports received","1,187","1,204"),("Records requests","151","164"),("Public notices","17","23"),("Case files available","6","11"),("Objects in storage","412","419"),("Employees","234","235")]
 COMPARE_TEXT=("Demand for the Department’s services rose slightly in 2026. The increase in records requests followed the renewal of several long-running closures. The number of employees rose by one, following the appointment of an additional ranger in Field Operations.","Everything went up. The Department does not advertise, so people must be finding out for themselves. The new employee is a ranger, who was told the truth on the first day, nodded and asked where the kettle was.")
 COMPARE_NOTE=("Note: Figures for 2025 are taken from last year’s report.","Note: Last year’s figures were also off by one. If a new person were missing from the count each year, we would be off by two by now. We are still off by one. It is the same one.")
 AHEAD=[

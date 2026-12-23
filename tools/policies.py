@@ -42,6 +42,8 @@ REVIEWED={
 "notices":("December 23, 2026","Public Information","Page last reviewed December 23, 2026, by J. Whitlock. Further notices expected."),
 "records":("December 23, 2026","Public Information","Page last reviewed December 23, 2026, by J. Whitlock. Interesting parts removed."),
 "report":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. Three reports arrived before the page was opened."),
+"case-bitter-fork":("December 23, 2026","Survey and Mapping","Page last reviewed December 23, 2026, by T. Hadley, who believes that it is still the 21st."),
+"case-marrow-swamp":("December 23, 2026","Field Operations","Page last reviewed December 23, 2026, by R. Dufresne. Towels have been ordered."),
 "case-station-island":("December 23, 2026","Field Operations","Page last reviewed December 23, 2026, by R. Dufresne, over tea. The review began at noon."),
 "case-pell-harbor":("December 21, 2026","Field Operations","Page last reviewed December 21, 2026, by R. Dufresne, by lamplight. No lamp was brought."),
 "case-section-40":("December 21, 2026","Field Operations","Page last reviewed December 21, 2026, by J. Whitlock. The review was interrupted by a call."),

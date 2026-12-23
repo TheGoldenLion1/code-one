@@ -173,7 +173,7 @@ const mapSites = {
       ["Last inspected", "September 14, 2026", "September 14, 12:05 p.m."], ["First recorded", "1956", "1956. Earlier charts disagree"]]
   },
   "bitter-fork": {
-    title: "Bitter Fork Trail", state: "West Virginia",
+    title: "Bitter Fork Trail", state: "West Virginia", file: "case-bitter-fork.html",
     status: ["Open", "Under observation. Do not measure."],
     desc: ["A forest trail of moderate difficulty with several stream crossings. Most visitors complete it in about four hours. Allow extra time for the return walk.",
       "The trail is four miles long on the way in and six on the way out. Nobody has walked it twice in one day and agreed to discuss it. The staircase is not ours."],
@@ -181,7 +181,7 @@ const mapSites = {
       ["Last inspected", "October 20, 2026", "October 20. Inspector back October 22"], ["First recorded", "1953", "1953"]]
   },
   "marrow-swamp": {
-    title: "Marrow Swamp", state: "Georgia",
+    title: "Marrow Swamp", state: "Georgia", file: "case-marrow-swamp.html",
     status: ["Open", "Under observation. One set of footprints."],
     desc: ["Wetland with a raised boardwalk and good views of wading birds. Visitors must remain on the boardwalk at all times. Boards may be slippery in winter.",
       "A line of bare footprints begins in the middle of the swamp and leads out. A new set appears each month. They stop at the parking area. This month they stopped beside a car."],

@@ -2,6 +2,13 @@
 The three newest also appear on the home page. now=True marks a notice as still in effect.
 The annual report counts the highest number, not the length of this list."""
 NOTICES=[
+dict(no="2026-23",effective="December 23, 2026",ends=("No end date","No end date"),area=("Reading Room visitors","Reading Room visitors, on the way in and out"),approved=("J. Whitlock","A thumbprint, still wet"),
+ date="December 23, 2026",kind="Information",office="Public Information",case=None,links='Related records: <a href="case-bitter-fork.html">Bitter Fork Trail</a> and <a href="case-marrow-swamp.html">Marrow Swamp</a>.',
+ title=("Two trail records added to the Reading Room","Two more records released"),
+ pub="Records concerning Bitter Fork Trail, West Virginia, and Marrow Swamp, Georgia, are now available in the Reading Room. They describe a trail inspection in 1953 and a boardwalk survey in 1984.",
+ int="The Bitter Fork record was approved tomorrow. The Marrow Swamp record was found at the front desk, slightly damp, with a line of footprints leading away from it. Reception did not see anybody but said good morning.",
+ more=("The 1953 record had been under review while the original was repaired. These two bring the number of released case files to eleven. Both areas remain open to visitors.","That makes eleven. We remember approving six. June Whitlock has stopped asking who is responsible and has left a pen on the desk for them."),
+ do=("Read the records in the <a href=\"records.html\">Reading Room</a>. No request is needed.","If you find a record that nobody has approved, dry it and put it on the shelf. It will have been meant for somebody."),now=True),
 dict(no="2026-22",effective="December 23, 2026",ends=("No end date","No end date"),area=("Reading Room visitors","Reading Room visitors. Landing after noon only"),approved=("J. Whitlock","A ring left by a teacup"),
  date="December 23, 2026",kind="Information",office="Public Information",case="station-island",
  title=("Station Island record added to the Reading Room","Station Island record released"),
@@ -31,7 +38,7 @@ dict(no="2026-19",effective="December 18, 2026",ends=('March 31, 2027', 'To be d
  more=('Crews are replacing fencing and signs along the full boundary and repairing sections of the access road. Work has taken longer than planned because of winter weather. The closure will be reviewed in March, and a further notice will be issued.', 'The perimeter crew hears it without equipment. It is not loud. Several have said that it sounds like somebody reading to a child. All offices will be staffed on March 9. Volunteers for the perimeter that night have been asked to stop volunteering.'),
  do=('Do not enter the closed area or walk around gates. Rangers can suggest similar trails nearby.', 'Use numbers. If a name is read, write it down, then find that person and sit with them.'),now=True),
 dict(no="2026-18",effective="December 1, 2026",ends=('April 30, 2027', 'When they stop'),area=('Boardwalk and parking area', 'Boardwalk, parking area and one parked car'),approved=('R. Dufresne', 'R. Dufresne'),
- date="December 1, 2026",kind="Advisory",office="Field Operations",case=None,site="Marrow Swamp",
+ date="December 1, 2026",kind="Advisory",office="Field Operations",case="marrow-swamp",site="Marrow Swamp",
  title=("Marrow Swamp: boardwalk may be slippery","Marrow Swamp: December footprints"),
  pub="Visitors to Marrow Swamp should take extra care on the boardwalk during the winter. Boards may be wet in the early morning, and some sections are being replaced.",
  int="A new line of footprints was found this morning. It begins in the middle of the swamp and leads to the parking area, as it does every month. These are smaller than the last ones. They stop beside a car that has been there since November.",
@@ -45,7 +52,7 @@ dict(no="2026-17",effective="December 1, 2026",ends=('February 28, 2027', 'Febru
  more=('The parking area will close at the same time as the overlook. Staff will count visitors at 4:00 p.m. and again at 4:30 p.m. so that nobody is left on the path after dark.', 'Added December 14: The window was dark on the first night, lit on the second and lit with the curtain open on the third. There is a table inside. It is set for one. On December 12 it was set for two.'),
  do=('Plan to arrive before 3:30 p.m. Allow ten minutes to walk back to your vehicle.', 'Face the parking lot. If you have already waved, tell your supervisor how many times.'),now=True),
 dict(no="2026-16",effective="October 22, 2026",ends=('No end date', 'No end date'),area=('Full length of the trail', 'Four miles, then six'),approved=('W. Bexley', 'W. Bexley, who has not walked it'),
- date="October 22, 2026",kind="Advisory",office="Survey and Mapping",case=None,site="Bitter Fork Trail",
+ date="October 22, 2026",kind="Advisory",office="Survey and Mapping",case="bitter-fork",site="Bitter Fork Trail",
  title=("Bitter Fork Trail: allow extra time","Bitter Fork Trail: inspector returned"),
  pub="Visitors to Bitter Fork Trail should allow extra time for the return walk. Fallen leaves can make the trail harder to follow, and it becomes dark earlier at this time of year.",
  int="The inspector who set out on the morning of October 20 returned today. The inspector believes that it is still October 20, has not eaten lunch yet and would like to know why everybody is looking.",
@@ -118,7 +125,7 @@ KINDS=[
 ABOUT=[
 ("Before a notice is issued","The responsible office inspects the area and prepares a draft. Public Information checks that it is clear and accurate. The notice is then approved by an office director, or by the Director for closures that last a year or more.","The alert is written first. Public Information then removes the event and explains what is left. If the two versions can be read together without laughing, both are approved."),
 ("When a notice changes","A notice is replaced when conditions change. The older version stays on this page so that visitors can see what was in effect on a given date.","Older notices are kept so that we can check what we said. Three have changed since they were filed. The changes were improvements."),
-("Notice numbers","Notices are numbered in order through the year. The Department issued 22 in 2026. Some apply only to staff or contractors and are not listed here, so the numbers on this page are not continuous.","The missing numbers are alerts with no dull version. All seven were attempted. Number 2026-12 has been rewritten nineteen times and still makes people look up."),
+("Notice numbers","Notices are numbered in order through the year. The Department issued 23 in 2026. Some apply only to staff or contractors and are not listed here, so the numbers on this page are not continuous.","The missing numbers are alerts with no dull version. All seven were attempted. Number 2026-12 has been rewritten nineteen times and still makes people look up."),
 ("Signs and notices","Notices are posted at the entrance to the area as well as on this page. If the two are different, follow the sign.","If the sign and the notice are different, follow the sign. If the sign has changed since you walked past it, leave."),
 ]
 nid=lambda n:"n-"+n["no"]

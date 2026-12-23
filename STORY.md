@@ -73,7 +73,7 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - Five more places are "under observation" and count toward neither number: Pell Harbor (Maine), Station
   Island (Michigan), Bitter Fork Trail (West Virginia), Marrow Swamp (Georgia) and Section 40 (Kansas).
   The map gives them letters so the public never sees a gap where Nevada is.
-- Nine records have been released.
+- Eleven records have been released.
 - 2026 annual report: 1,204 reports received, 164 records requests (163 denied), 419 objects in storage.
   In the cleared view every table is off by exactly one. Amory suspects the difference is Edith.
   It was off by one in 2025 as well. It is the same one.
@@ -133,6 +133,12 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
   The resident is polite, gives no name, wears a gray cardigan with one odd button and is always ready with the right number of cups.
   In 1975 the resident asked whether Edith "got where she was going". In 2018 the table was set for more than a hundred. By 2023 the cups had been used.
 
+- Bitter Fork Trail: on October 20, 1953, six inspectors set out ten minutes apart and came back over three days. The fifth came back ten minutes
+  before setting out. By their own watches, all took four hours. A hiker says good afternoon to people, in 1953 and in 2026. Never say who it is.
+  The staircase has fourteen steps and nothing at the top. In 2018, nobody who was on the trail vanished.
+- Marrow Swamp: one line of bare footprints on the first of every month since March 1984 (514 by December 2026), each from a different person, always
+  walking out and never in. A towel is left for them, used and hung up again. The car keys are on the towel hook. Never say who they are.
+
 ## Office details
 
 - Amory's Monday meeting is seven people from January 2027. She has eight chairs set out. Before that it was five people and six chairs.
@@ -151,7 +157,7 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - The key to the locked maps is kept on Edith's desk. A suggestion to move it came back with corrections.
 - Two people have described objects that had not been found yet. Both were right.
 - Edith's shifts on the duty roster come back marked as worked. The eleventh surveyor is paired with her.
-- Nine records have been released, but Public Information remembers approving six. Pell Harbor, Section 40 and Station Island were approved by somebody else.
+- Eleven records have been released, but Public Information remembers approving six. Pell Harbor, Section 40, Station Island, Bitter Fork Trail and Marrow Swamp were approved by somebody else.
 - Three storage rooms have a lock on the inside that the Department did not install.
 
 ## The two new offices
@@ -186,7 +192,7 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 
 ## Notices
 
-- 22 were issued in 2026 and 15 are listed. The missing seven are alerts with no dull version. 2026-12 has been rewritten nineteen times.
+- 23 were issued in 2026 and 16 are listed. The missing seven are alerts with no dull version. 2026-12 has been rewritten nineteen times.
 - Marrow Swamp: the first footprints were in 1984. In December 2026 they stop beside a car that has been there since November.
 - Bitter Fork Trail: the inspector was gone from October 20 to 22 and thinks that it was one day.
 - Station Island: arrived four minutes late on September 14, 2026. The resident said that it had stopped to let something past.
