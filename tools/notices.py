@@ -2,6 +2,13 @@
 The three newest also appear on the home page. now=True marks a notice as still in effect.
 The annual report counts the highest number, not the length of this list."""
 NOTICES=[
+dict(no="2026-22",effective="December 23, 2026",ends=("No end date","No end date"),area=("Reading Room visitors","Reading Room visitors. Landing after noon only"),approved=("J. Whitlock","A ring left by a teacup"),
+ date="December 23, 2026",kind="Information",office="Public Information",case="station-island",
+ title=("Station Island record added to the Reading Room","Station Island record released"),
+ pub="A record concerning Station Island, Michigan, is now available in the Reading Room. It describes a survey carried out in 1956, which was delayed by morning fog.",
+ int="There was no fog. The record was found in the tray for finished work, with a cup and saucer on top to keep it flat. The tea was still warm. Nobody in this office had asked for the record, and nobody here owns a saucer.",
+ more=("This brings the number of released case files to nine. The record includes a summary, a timeline, exhibits and information for visitors.","Nine have now been released. We remember approving six. June Whitlock has asked whoever is approving the others to come and see her, or to telephone."),
+ do=("Read the record in the <a href=\"records.html\">Reading Room</a>. The island remains open to visitors after noon.","Wash the cup and leave it on the tray. If it is gone in the morning, that is the correct result."),now=True),
 dict(no="2026-21",effective="January 4, 2027",ends=("No end date","No end date"),area=("All visitors and personnel","All personnel, and 611 people on a list"),approved=("C. Amory","C. Amory, who had the chairs ready"),
  date="December 22, 2026",kind="Information",office="Public Information",case=None,links='See also <a href="office-visitor-services.html">Visitor Services</a> and <a href="office-facilities-and-grounds.html">Facilities and Grounds</a>.',
  title=("Two new offices to open in January","Two new offices, long overdue"),
@@ -59,7 +66,7 @@ dict(no="2026-14",effective="October 2, 2026",ends=('No end date', 'No end date'
  more=("Minor repairs were made to the harbor wall, using stone from the original tower. The informational sign has been cleaned. The next inspection is planned for October 2027.","The boots are a pattern issued to surveyors until 1975. The crew waited on the foundation until morning. At about 3:00 a.m., they heard two people talking quietly, a long way up. One of them laughed."),
  do=("No action is needed. Visitors should take care on wet stone after rain.","Boats are to follow the light as normal. If it looks as though somebody is waving, it is acceptable to wave back. This is the only site where it is."),now=True),
 dict(no="2026-13",effective="September 14, 2026",ends=('End of the 2026 boating season', 'End of the 2026 boating season'),area=('Landing, trail and picnic area', 'The island, when present'),approved=('R. Dufresne', 'R. Dufresne'),
- date="September 14, 2026",kind="Hours",office="Field Operations",case=None,site="Station Island",
+ date="September 14, 2026",kind="Hours",office="Field Operations",case="station-island",site="Station Island",
  title=("Station Island: landing hours","Station Island: late arrival"),
  pub="Boats may land at Station Island after noon. Morning fog is common on this part of the lake in autumn and can make the landing difficult to see.",
  int="The island was due at noon and arrived at 12:04 p.m. This is the first time it has been late. The resident apologized and said that it had stopped to let something past.",
@@ -111,7 +118,7 @@ KINDS=[
 ABOUT=[
 ("Before a notice is issued","The responsible office inspects the area and prepares a draft. Public Information checks that it is clear and accurate. The notice is then approved by an office director, or by the Director for closures that last a year or more.","The alert is written first. Public Information then removes the event and explains what is left. If the two versions can be read together without laughing, both are approved."),
 ("When a notice changes","A notice is replaced when conditions change. The older version stays on this page so that visitors can see what was in effect on a given date.","Older notices are kept so that we can check what we said. Three have changed since they were filed. The changes were improvements."),
-("Notice numbers","Notices are numbered in order through the year. The Department issued 21 in 2026. Some apply only to staff or contractors and are not listed here, so the numbers on this page are not continuous.","The missing numbers are alerts with no dull version. All seven were attempted. Number 2026-12 has been rewritten nineteen times and still makes people look up."),
+("Notice numbers","Notices are numbered in order through the year. The Department issued 22 in 2026. Some apply only to staff or contractors and are not listed here, so the numbers on this page are not continuous.","The missing numbers are alerts with no dull version. All seven were attempted. Number 2026-12 has been rewritten nineteen times and still makes people look up."),
 ("Signs and notices","Notices are posted at the entrance to the area as well as on this page. If the two are different, follow the sign.","If the sign and the notice are different, follow the sign. If the sign has changed since you walked past it, leave."),
 ]
 nid=lambda n:"n-"+n["no"]

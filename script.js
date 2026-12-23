@@ -165,7 +165,7 @@ const mapSites = {
       ["Last inspected", "October 2, 2026", "October 2. Footprints fresh"], ["First recorded", "1967", "1938"]]
   },
   "station-island": {
-    title: "Station Island", state: "Michigan",
+    title: "Station Island", state: "Michigan", file: "case-station-island.html",
     status: ["Open", "Under observation. Present most afternoons."],
     desc: ["A small island in Lake Superior with one trail and a picnic area. The trail is about one mile long and returns to the landing. Boats may land after noon, when the morning fog has cleared.",
       "The island is not there between dawn and noon. It has one resident, who has not mentioned it. Visitors are usually offered tea."],
