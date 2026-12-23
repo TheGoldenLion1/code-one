@@ -2,6 +2,8 @@
 Each rule: year added, public text, cleared text. Leave the cleared text out when the rule is
 the same in both views. Several should be, because plain rules make the odd ones work.
 Never explain a rule. The year is the only clue."""
+from collections import Counter
+import handbooktext as HT
 SECTIONS=[
 ("attendance","Attendance",[
  (1947,"Work begins at 8:00 a.m. Sign in on arrival and sign out when leaving."),
@@ -47,6 +49,12 @@ SECTIONS=[
 ]),
 ]
 def page(v):
+    # A single text is the same in both views
+    w=lambda t:t[0] if len(t)==1 else v(*t)
+    R=lambda items:'<ul class="rows">'+"".join(f"<li><h3>{a}</h3><p>{v(p,i)}</p></li>" for a,p,i in items)+"</ul>"
+    ids=[f"{i}.{k}" for i,s in enumerate(SECTIONS,1) for k in range(1,len(s[2])+1)]
+    assert ids==list(HT.GUIDE),"handbooktext.py needs guidance for every rule, in order"
+    years=sorted(Counter(x[0] for s in SECTIONS for x in s[2]).items())
     out=""; toc=""; n=0
     for i,(slug,title,rules) in enumerate(SECTIONS,1):
         assert [x[0] for x in rules]==sorted(x[0] for x in rules),(slug,"rules go in the order they were added")
@@ -54,9 +62,11 @@ def page(v):
         toc+=f'<li><a href="#{slug}">{i}. {title}</a></li>'
         out+=f'''
       <h2 id="{slug}">{i}. {title}</h2>
+      <p>{w(HT.SECTION[slug][0])}</p>
       <ol class="rows exhibits rules">
-{chr(10).join(f'        <li><h3>Rule {i}.{k}<span class="meta">Added {x[0]}</span></h3><p>{x[1] if len(x)==2 else v(x[1],x[2])}</p></li>' for k,x in enumerate(rules,1))}
-      </ol>'''
+{chr(10).join(f'        <li><h3>Rule {i}.{k}<span class="meta">Added {x[0]}</span></h3><p class="ruletext">{x[1] if len(x)==2 else v(x[1],x[2])}</p> <p>{w(HT.GUIDE[f"{i}.{k}"])}</p></li>' for k,x in enumerate(rules,1))}
+      </ol>
+      <p class="meta tablenote">Questions about this section: ask <a href="office-{HT.SECTION[slug][1][1]}.html">{HT.SECTION[slug][1][0]}</a>.</p>'''
     k=len(SECTIONS)+1
     return f'''
 <section class="pagehead casehead">
@@ -80,11 +90,21 @@ def page(v):
     </div>
     <nav class="panel toc" aria-label="On this page">
       <h2>On this page</h2>
-      <ul class="sidelist">{toc}<li><a href="#reserved">{k}. {v("Reserved","Untitled")}</a></li><li><a href="#signature">Signature page</a></li></ul>
+      <ul class="sidelist"><li><a href="#using">Using this handbook</a></li><li><a href="#first">Your first month</a></li>{toc}<li><a href="#reserved">{k}. {v("Reserved","Untitled")}</a></li><li><a href="#asking">Questions and exceptions</a></li><li><a href="#changes">Changes to the rules</a></li><li><a href="#signature">Signature page</a></li></ul>
     </nav>
-    <div class="office-main">{out}
+    <div class="office-main">
+      <h2 id="using">Using this handbook</h2>
+      {" ".join(f"<p>{v(*p)}</p>" for p in HT.START)}
+      <h2 id="first">Your first month</h2>
+      {R(HT.FIRST)}{out}
       <h2 id="reserved">{k}. {v("Reserved","Untitled")}</h2>
       <p>{v("This section is reserved for future use.","This section was written between 1959 and 1971. The page is blank. It is still in force.")}</p>
+      <h2 id="asking">Questions and exceptions</h2>
+      {R(HT.ASKING)}
+      <h2 id="changes">Changes to the rules</h2>
+      <p>{v(*HT.CHANGES)}</p>
+      <table><thead><tr><th scope="col">Year</th><th scope="col">Rules added</th></tr></thead><tbody>{"".join(f'<tr><th scope="row">{y}</th><td>{c}</td></tr>' for y,c in years)}</tbody><tfoot><tr><th scope="row">Total</th><td>{n}</td></tr></tfoot></table>
+      <p class="meta tablenote">{v(*HT.CHANGES_NOTE)}</p>
       <div class="panel memo message" id="signature">
         <h2>Signature page</h2>
         <p>{v("Personnel sign this page to confirm that they have read the handbook. Signed copies are kept on file.","Personnel sign this page to confirm that they read the handbook alone. If your copy is already signed, sign below.")}</p>

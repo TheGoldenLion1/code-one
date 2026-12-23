@@ -199,6 +199,7 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 
 - It covers ordinary office life. Some rules are identical in both views. No rule is ever explained;
   the year it was added is the clue. After the founding year, 1974 has the most rules.
+- Every rule has guidance on how to follow it, and the guidance never gives a reason either. Rule numbers must not change, because other pages use them.
 - Section 8 was written under the second director. The page is blank and still in force.
 - Leave rule 7.2 was written for Edith and used for 116 more people in 2018.
 

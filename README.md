@@ -26,7 +26,8 @@ from the `main` branch. No installs are needed.
 - `tools/annual.py`: the 2026 annual report. Public totals must add up and cleared totals must not;
   the build stops if either is wrong
 - `tools/annualtext.py`: the longer text of the annual report
-- `tools/handbook.py`: the employee handbook
+- `tools/handbook.py`: the rules in the employee handbook
+- `tools/handbooktext.py`: the guidance under each rule, and the opening and closing sections
 - `tools/interagency.py`: letters to and from the other Marvel agencies
 - `tools/hiddenfile.py`: the hidden file on Edith and the clues that lead to it (spoilers)
 - `tools/policytext.py`: the privacy, accessibility and records requests pages. The privacy and
