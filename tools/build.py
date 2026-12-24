@@ -8,7 +8,30 @@ sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import policies as PO
 import re
 OUT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+"/"
-NAV=[("index.html","Home"),("about.html","About the Department"),("records.html","Reading Room"),("map.html","Map"),("notices.html","Notices"),("report.html","Submit a Report")]
+# The menu at the top of every page: address, heading, then the links that its arrow opens. Never list the hidden file.
+NAV=[
+("index.html","Home",[]),
+("about.html","About the Department",[("about.html#mission","Mission"),("about.html#work","What we do"),("about.html#authority","Authority and jurisdiction"),("about.html#history","History"),("staff.html","Meet our staff"),("about.html#agencies","Other agencies"),("about.html#questions","Common questions")]),
+("about.html#offices","Offices",[("office-director.html","Office of the Director"),("office-field-operations.html","Field Operations"),("office-recovery-and-collections.html","Recovery and Collections"),("office-survey-and-mapping.html","Survey and Mapping"),("office-public-information.html","Public Information"),("office-visitor-services.html","Visitor Services"),("office-facilities-and-grounds.html","Facilities and Grounds")]),
+("records.html","Reading Room",[("records.html","Case files"),("annual-report.html","2026 annual report"),("interagency.html","Interagency letters"),("handbook.html","Employee handbook"),("records-requests.html","Records Requests")]),
+("map.html","Map",[("map.html","Closures and visitor map"),("index.html#closures","Current closures"),("map.html#visit","Visitor details"),("office-visitor-services.html","Lost property")]),
+("notices.html","Notices",[("notices.html","Current notices"),("notices.html#earlier","Earlier notices"),("notices.html#about-notices","About notices")]),
+("report.html","Submit a Report",[("index.html#reporting","What to do first"),("report.html#form","Report an observation"),("report.html#what","What to report"),("report.html#after","After you report"),("report.html#recent","Recent reports")]),
+]
+def section(f):
+    """The heading in the top menu that a page belongs to."""
+    if f.startswith("office-"): return "about.html#offices"
+    if f.startswith("staff"): return "about.html"
+    if f.startswith(("case-","annual-","interagency","handbook","records-requests")): return "records.html"
+    return f
+def menu(f):
+    out=""
+    for k,(h,n,L) in enumerate(NAV):
+        here=f' aria-current="{"page" if h==f else "true"}"' if h==section(f) else ""
+        links="".join(f'<li><a href="{u}"{" aria-current=\"page\"" if u==f and u!=h and h==section(f) else ""}>{t}</a></li>' for u,t in L)
+        more=f'<button class="more" type="button" aria-expanded="false" aria-controls="menu-{k}"><span class="sr">More in {n}</span></button><ul id="menu-{k}">{links}</ul>' if L else ""
+        out+=f'\n      <li><a href="{h}"{here}>{n}</a>{more}</li>'
+    return out
 def v(p,i): return f'<span class="pub">{p}</span><span class="int"> {i}</span>'
 def r(t): return f'<span class="pub"><span class="bar" aria-hidden="true">{t}</span><span class="sr">[redacted]</span></span><span class="int reveal"> {t}</span>'
 SITE="https://thegoldenlion1.github.io/department-of-anomalous-affairs/"
@@ -28,7 +51,6 @@ def heading(body):
         lambda m:f'<section class="pagehead{m[1] or ""} officehead">\n  <div class="wrap">\n    <div>\n{m[2]}\n    </div>\n    <img src="assets/seal.webp" alt="" width="840" height="840">\n  </div>\n</section>',body,flags=re.S)
 def page(f,title,desc,body):
     body=heading(body)
-    nav="\n    ".join(f'<a href="{h}"{" aria-current=\"page\"" if h==f or (h=="records.html" and f.startswith(("case-","annual-","interagency","handbook"))) or (h=="about.html" and f.startswith(("office-","staff"))) else ""}>{n}</a>' for h,n in NAV)
     open(OUT+f,"w").write(f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -71,9 +93,8 @@ def page(f,title,desc,body):
 </header>
 <nav class="mainnav" aria-label="Main">
   <div class="wrap">
-    <div id="menu-links">
-    {nav}
-    </div>
+    <ul id="menu-links">{menu(f)}
+    </ul>
   </div>
 </nav>
 <p class="clearance"><span class="wrap">{v("Public information","Cleared personnel only. Do not leave this page unattended.")}</span></p>

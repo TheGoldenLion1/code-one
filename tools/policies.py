@@ -33,7 +33,7 @@ def body(p,v):
 DEFAULT=("December 18, 2026","Public Information","Page last reviewed December 18, 2026, by J. Whitlock. No corrections. Several regrets.")
 REVIEWED={
 "privacy":("December 24, 2026","Public Information","Page last reviewed December 24, 2026, by J. Whitlock. Nothing is known about you. This was checked."),
-"accessibility":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. All pages could be reached. One of them reached back."),
+"accessibility":("December 24, 2026","Public Information","Page last reviewed December 24, 2026, by J. Whitlock. All pages could be reached. One of them reached back."),
 "records-requests":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. A request for this page arrived during the review."),
 "about":("December 21, 2026","Public Information","Page last reviewed December 21, 2026, by J. Whitlock. No corrections. Several regrets."),
 "office-public-information":("December 21, 2026","Public Information","Page last reviewed December 21, 2026, by J. Whitlock. No corrections. Several regrets."),

@@ -15,6 +15,7 @@ Then run `python3 tools/build.py` and commit everything. The live site updates
 from the `main` branch. No installs are needed.
 
 - `tools/build.py`: about, records, search and 404 pages, plus the shared header and footer
+  (the top menu is the `NAV` list and the links at the bottom are the `FOOTER` list; add new pages to both)
 - `tools/hometext.py`: the home page
 - `tools/cases.py`: the case files
 - `tools/casetext.py`: the longer case file sections, such as background, statements and readings

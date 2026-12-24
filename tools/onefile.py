@@ -21,7 +21,8 @@ document.addEventListener("click",e=>{
   if(m[1]){
     root.classList.remove("show-search");
     document.querySelectorAll("[data-page]").forEach(p=>p.hidden=p.dataset.page!==m[1]);
-    document.querySelectorAll(".mainnav a").forEach(n=>n.getAttribute("href")===(/^(case-|annual-|interagency|handbook)/.test(m[1])?"records":/^(office-|staff)/.test(m[1])?"about":m[1])+".html"?n.setAttribute("aria-current","page"):n.removeAttribute("aria-current"));
+    const top=(/^(case-|annual-|interagency|handbook|records-requests)/.test(m[1])?"records.html":/^office-/.test(m[1])?"about.html#offices":/^staff/.test(m[1])?"about.html":m[1]+".html");
+    document.querySelectorAll("#menu-links>li").forEach(li=>{const here=li.firstElementChild.getAttribute("href")===top;li.querySelectorAll("a").forEach((n,i)=>{const h=n.getAttribute("href");here&&(i===0||h===m[1]+".html"&&h!==top)?n.setAttribute("aria-current","page"):n.removeAttribute("aria-current")})});
     scrollTo(0,0);
   }
   const t=m[2]&&document.getElementById(m[2]);

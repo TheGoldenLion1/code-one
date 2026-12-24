@@ -34,9 +34,9 @@ dict(file="privacy",title="Privacy",
 dict(file="accessibility",title="Accessibility",
  intro=v("The Department aims to make this site usable by everyone. This page describes how the site works, how it has been checked and what its limits are.","The Department aims to make this site usable by everyone, including personnel who are no longer able to describe what they see."),
  real="This is a fan fiction project, not a government website. Apart from the section marked as fiction, everything on this page is true.",
- glance=("At a glance",[("Keyboard use","All pages"),("Audio or video","None"),("Smallest width checked","320 pixels"),("Last checked","December 22, 2026")]),
+ glance=("At a glance",[("Keyboard use","All pages"),("Audio or video","None"),("Smallest width checked","320 pixels"),("Last checked","December 24, 2026")]),
  parts=[
- ("keyboard","Using a keyboard","<p>Every page can be used with a keyboard alone. A “Skip to main content” link appears first when you press Tab, so that you do not need to move through the menu on every page. The item in use is marked with a thick orange outline.</p>"+table(("Key","What it does"),[("Tab","Moves to the next link, button or field"),("Shift and Tab","Moves back"),("Enter","Opens a link or presses a button"),("Space","Presses a button or checks a box"),("Escape","Closes the menu on small screens")])),
+ ("keyboard","Using a keyboard","<p>Every page can be used with a keyboard alone. A “Skip to main content” link appears first when you press Tab, so that you do not need to move through the menu on every page. In the menu, the arrow beside a heading is a button that shows the pages under it. The item in use is marked with a thick orange outline.</p>"+table(("Key","What it does"),[("Tab","Moves to the next link, button or field"),("Shift and Tab","Moves back"),("Enter","Opens a link or presses a button"),("Space","Presses a button or checks a box"),("Escape","Closes an open menu")])),
  ("readers","Using a screen reader",rows([
   ("Headings and landmarks","Each page has one main heading, and the headings below it are in order. The menu, main content and footer are marked so that you can move between them."),
   ("Redacted passages","Black bars are announced as “redacted”. The hidden words are not read aloud in the public view."),

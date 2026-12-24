@@ -423,8 +423,22 @@ function setMenu(open) {
   root.classList.toggle("menu-open", open);
 }
 menuButton.addEventListener("click", () => setMenu(menuButton.getAttribute("aria-expanded") !== "true"));
-document.querySelector("#menu-links").addEventListener("click", () => setMenu(false));
+// The arrow beside each heading opens the links under it. One list is open at a time.
+const moreButtons = document.querySelectorAll(".more");
+function openMore(button) {
+  moreButtons.forEach(b => b.setAttribute("aria-expanded", String(b === button)));
+}
+document.querySelector("#menu-links").addEventListener("click", event => {
+  const button = event.target.closest(".more");
+  if (button) openMore(button.getAttribute("aria-expanded") === "true" ? null : button);
+  else if (event.target.closest("a")) { openMore(null); setMenu(false); }
+});
+document.addEventListener("click", event => {
+  if (!event.target.closest("#menu-links")) openMore(null);
+});
 document.addEventListener("keydown", event => {
+  const open = document.querySelector(".more[aria-expanded=true]");
+  if (event.key === "Escape" && open) { openMore(null); open.focus(); return; }
   if (event.key === "Escape" && root.classList.contains("menu-open")) { setMenu(false); menuButton.focus(); }
 });
 
