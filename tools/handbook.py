@@ -63,9 +63,9 @@ def page(v):
         out+=f'''
       <h2 id="{slug}">{i}. {title}</h2>
       <p>{w(HT.SECTION[slug][0])}</p>
-      <ol class="rows exhibits rules">
-{chr(10).join(f'        <li><h3>Rule {i}.{k}<span class="meta">Added {x[0]}</span></h3><p class="ruletext">{x[1] if len(x)==2 else v(x[1],x[2])}</p> <p>{w(HT.GUIDE[f"{i}.{k}"])}</p></li>' for k,x in enumerate(rules,1))}
-      </ol>
+      <div class="folded rules">
+{chr(10).join(f'        <details class="doc" id="rule-{i}-{k}"><summary><span class="meta">Rule {i}.{k}. Added {x[0]}</span> <b>{x[1] if len(x)==2 else v(x[1],x[2])}</b></summary><div><p>{w(HT.GUIDE[f"{i}.{k}"])}</p></div></details>' for k,x in enumerate(rules,1))}
+      </div>
       <p class="meta tablenote">Questions about this section: ask <a href="office-{HT.SECTION[slug][1][1]}.html">{HT.SECTION[slug][1][0]}</a>.</p>'''
     k=len(SECTIONS)+1
     return f'''

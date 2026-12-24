@@ -21,14 +21,14 @@ CLOSURES=[
 ]
 # Places "under observation" in the cleared view. name, state, case file or None, public, cleared
 OPEN=[
-("Pell Harbor","Maine","pell-harbor","The grounds of a former lighthouse station, with a level harbor path about half a mile long. The foundation of the tower can be seen from the path, which is open all year from sunrise to sunset.","The lighthouse was taken down in 1938, and its light is still on. Boats may follow it. Visitors may walk on the foundation, but should not climb anything they find there."),
-("Station Island","Michigan","station-island","A small island in Lake Superior with one trail and a picnic area. Boats may land after noon, and visitors should bring water and check the weather before crossing.","The island is not there between dawn and noon. Its one resident is friendly and has not mentioned it. Leave before dawn."),
-("Bitter Fork Trail","West Virginia","bitter-fork","A well-marked forest trail of moderate difficulty with several stream crossings. Visitors should allow extra time for the return walk.","Four miles long on the way in and six on the way out. An inspector set out on October 20 and was back on October 22. It was a day trip."),
-("Marrow Swamp","Georgia","marrow-swamp","Wetland with a raised boardwalk and good views of wading birds. Visitors must remain on the boardwalk at all times. The best time to visit is early in the morning, when birds are most active.","A new line of bare footprints appears each month, beginning in the middle of the swamp and leading out to the parking area. This month they were smaller."),
-("Section 40","Kansas","section-40","One square mile of open grassland that is used for grazing. Visitors may cross on foot during daylight. Please close every gate, even if it was open when you arrived.","A telephone rings in an empty field, and is not to be answered. If it does not stop after twelve rings, be polite and tell her the date."),
-("Tamsen Ridge","Washington","tamsen-ridge","A historic fire lookout above a temperate rainforest, reached by a trail of three miles. Visitors may walk up to the tower. Rain is likely in every season, so waterproof clothing is recommended.","The lookout has been empty since 1961. It radios in a weather report every evening at 6:00 p.m., and the report is for the next day. Tomorrow will be wet."),
-("Quill Flat","Texas","quill-flat","Six square miles of level desert with wide views and a historic boundary marker. There is no shade, and each person should carry at least one gallon of water.","The marker was put back in the right place 31 times. It had never moved. The desert is on its way northeast, and has not said why."),
-("Lake Ansel","Minnesota","lake-ansel","A quiet lake surrounded by pine forest, with a boat landing that is open all year. In winter, visitors must stay off the ice while warning signs are in place.","An ice fishing hut appears each winter, on ice that cannot hold it, with the stove lit. Stay on the shore. If you are invited in, say that you are on duty."),
+("Pell Harbor","Maine","pell-harbor","A former lighthouse station with a level harbor path. Open all year, from sunrise to sunset.","The lighthouse was taken down in 1938. Its light is still on, and boats may follow it."),
+("Station Island","Michigan","station-island","A small island with one trail and a picnic area. Boats may land after noon.","Not there between dawn and noon. Its one resident is friendly and has not mentioned it."),
+("Bitter Fork Trail","West Virginia","bitter-fork","A forest trail with several stream crossings. Allow extra time for the return walk.","Four miles long on the way in and six on the way out. An inspector was gone for two days. It was a day trip."),
+("Marrow Swamp","Georgia","marrow-swamp","A raised boardwalk with good views of wading birds, best in the early morning.","A new line of bare footprints leads out of the swamp each month. This month they were smaller."),
+("Section 40","Kansas","section-40","One square mile of open grassland. Please close every gate behind you.","A telephone rings in an empty field. If it does not stop after twelve rings, be polite and tell her the date."),
+("Tamsen Ridge","Washington","tamsen-ridge","A historic fire lookout above a rainforest, reached by a trail of three miles.","Empty since 1961. It radios in a weather report every evening, for the next day. Tomorrow will be wet."),
+("Quill Flat","Texas","quill-flat","Level desert with wide views and a historic boundary marker. Bring plenty of water.","The marker was put back in the right place 31 times. It had never moved. The desert is on its way northeast."),
+("Lake Ansel","Minnesota","lake-ansel","A quiet lake surrounded by pine forest. Stay off the ice while warning signs are in place.","An ice hut appears each winter, on ice that cannot hold it, with the stove lit. If you are invited in, say that you are on duty."),
 ]
 PLAN=[
 ("Check for changes","Read the latest <a href=\"notices.html\">notices</a> before you travel. Hours and closures can change with the season, the weather and the needs of wildlife.","Read the <a href=\"notices.html\">alerts</a> before you travel. If your visit is already described in one, stay at home."),
@@ -74,7 +74,7 @@ def page(v,rows,latest,records):
         return head(n,s),f'<p class="status{" open" if st[0].startswith("Open") else ""}">{v(*st)}</p><p>{v(p,i)}</p><dl class="facts closure">{dl}</dl><p><a href="case-{slug}.html">Read the {n} case file</a></p>'
     def open_(o):
         n,s,slug,p,i=o
-        return head(n,s),f"<p>{v(p,i)}</p>"+(f'<p><a href="case-{slug}.html">Read the {n} case file</a></p>' if slug else "")
+        return f'<h3><a href="case-{slug}.html">{n}</a></h3><p class="meta">{s}</p>',f"<p>{v(p,i)}</p>"
     R=lambda L,num=False:rows([(f"<h3>{f'{k}. ' if num else ''}{a}</h3>",f"<p>{v(p,i)}</p>") for k,(a,p,i) in enumerate(L,1)])
     # The greeting is hidden until script.js checks the date. The dates are in script.js
     return f'''

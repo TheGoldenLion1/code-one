@@ -2,8 +2,8 @@
 A single text in brackets is shown in both views. Two texts are (public, cleared).
 Give practical guidance only. Never say why a rule exists, in either view."""
 START=[
-("The handbook sets out the rules that all personnel follow, whichever office they work in. It covers working hours, equipment, field work, telephones, storage, shared spaces and leave, and each rule is followed by guidance on how to apply it.",
- "The handbook sets out the rules that all personnel follow, whichever office they work in. Each rule is followed by guidance on how to apply it. The guidance is practical, and if you were hoping for a reason, look at the year."),
+("The handbook sets out the rules that all personnel follow, whichever office they work in. It covers working hours, equipment, field work, telephones, storage, shared spaces and leave, and there is guidance on how to apply each rule. Select a rule to read it.",
+ "The handbook sets out the rules that all personnel follow, whichever office they work in. Select a rule to read the guidance on how to apply it. The guidance is practical, and if you were hoping for a reason, look at the year."),
 ("New personnel receive a printed copy on their first day and should read it before they begin work. Some offices have further instructions for particular sites or tasks. Where these do not agree with the handbook, follow the stricter one and tell your supervisor.",
  "New personnel receive a printed copy on their first day and should read it before they begin work. Some sites have further instructions of their own. If the two do not agree, follow the stricter one, and if a third set appears, follow that."),
 ]

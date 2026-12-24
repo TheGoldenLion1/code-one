@@ -85,7 +85,10 @@ def page(v,notices):
         <p class="meta">Constance Amory, Director</p>
       </div>
       <h2 id="year">The year in review</h2>
-      {rows3(X.MONTHS)}
+      <p>{v("Select a month to read more.","Select a month to read what happened.")}</p>
+      <div class="folded">{"".join(f'''
+        <details class="doc"><summary><span class="year month">{a}</span> <b>{v(*h)}</b></summary><div><p>{v(p,c)}</p></div></details>''' for (a,p,c),h in zip(X.MONTHS,X.MONTH_TITLES,strict=True))}
+      </div>
       <p>{v(f"The Department issued {notices} public notices during the year. Those of general interest are listed under <a href='notices.html'>Notices</a>.",f"The Department issued {notices} public notices during the year. The ones that could be explained are listed under <a href='notices.html'>Internal alerts</a>.")}</p>
       <h2 id="goals">Goals for 2026</h2>
       <p>{v("The Department sets goals at the start of each year and reports on them here. Four of the five goals for 2026 were met.","Goals are set in January, before it is clear what kind of year it is going to be.")}</p>

@@ -51,7 +51,7 @@ def body(v):
     return f'''
 <section class="pagehead">
   <div class="wrap">
-    <h1>{v("Closures map","Site map")}</h1>
+    <h1>{v("Closures and visitor map","Site map")}</h1>
     <p>{v("Select a location to view its current status, access and facilities. The map shows areas managed by the Department that are open, closed or subject to restrictions.","Select a site to view its containment status. This map shows everything the public map leaves out. It must not be removed from Department premises, or left alone with the other one.")}</p>
   </div>
 </section>

@@ -19,6 +19,8 @@ MONTHS=[
 ("November","Winter hours are announced for Saint Orrin Overlook because of reduced daylight. Crews prepare roads and gates for snow.","The other valley at Saint Orrin now appears before sunset. A car is left at Marrow Swamp, a month before its driver."),
 ("December","Eight records are added to the Reading Room. The Harrow Basin closure is extended through March 31, 2027.","The voice at Harrow Basin begins to count. Eight records are released, three of them by us. The second telephone rings for the seventh time."),
 ]
+# Short titles, shown while each month is folded: (public, cleared), January to December
+MONTH_TITLES=[("Files are counted","One file too many"),("Boundary markers are checked","Every marker where we left it"),("Harrow Basin closes","The hum comes back"),("Grazing begins on Section 40","The cattle face the middle"),("The Lantern Caves closure is renewed","The cup is empty"),("Summer tours begin","Four inches, because of a telephone"),("The busiest month for visitors","Two alerts that cannot be explained"),("The Cold Ferry restriction is renewed","Two cables tie themselves"),("Tours end for the season","The island is four minutes late"),("Yearly surveys and inspections","A knot, a staircase and a long lunch"),("Winter hours begin","A car arrives before its driver"),("Eight records are released","The voice begins to count")]
 # goal, result, detail
 GOALS=[
 ("Respond to every report from the public",("Met","Met"),("All 1,204 reports received a response.","1,204 reports were received and 1,205 were answered, which has been counted as exceeding the goal.")),

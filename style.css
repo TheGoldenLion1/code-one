@@ -361,9 +361,7 @@ tbody tr.int :is(th,td){color:var(--accent);font-weight:700}
 .countdown strong{display:block;font:700 2.75rem/1.1 "Courier Prime",monospace}
 
 /* Employee handbook */
-.rules .ruletext{font-weight:700;margin-bottom:.35rem}
 .rules+.tablenote{margin-top:1rem}
-.rules h3{grid-row:1/3}.rules p{grid-column:-2/-1}
 .annual .office-main>h2:first-child{margin-top:0}
 .annual #signature{margin-top:2.5rem}
 
@@ -412,13 +410,13 @@ p.status.open,.tag.on{background:#d5e8da;color:#174a30}
 .listing{list-style:none;margin:1.5rem 0 0;padding:0;border-top:2px solid var(--text);display:grid;gap:0 3rem}
 .listing>li{padding:1rem 0;border-bottom:1px solid var(--line)}
 .listing p{margin:.3rem 0 0}
-.offices>li{display:grid;grid-template-columns:1fr auto;gap:0 1rem;align-items:baseline;align-content:start}
-.offices .meta{margin:0;text-align:right;max-width:11rem}
+.listing.offices>li,.listing.places>li{display:grid;grid-template-columns:1fr auto;gap:0 1rem;align-items:baseline;align-content:start}
+:is(.offices,.places) .meta{margin:0;text-align:right;max-width:11rem}
 @media(min-width:62rem){.offices .meta{max-width:none}}
-.offices>li>p:last-child{grid-column:1/-1}
+:is(.offices,.places)>li>p:last-child{grid-column:1/-1}
 @media(min-width:50rem){
   .listing{grid-template-columns:1fr 1fr}
-  .offices>li:first-child,.places>li:last-child{grid-column:1/-1}
+  .offices>li:first-child{grid-column:1/-1}
 }
 @media(min-width:50rem){.lede{display:grid;grid-template-columns:1fr 1fr;gap:0 2.5rem}}
 
@@ -479,3 +477,22 @@ html:not(.js) .nudge{display:none}
   .map-back{display:block}
   .map-pin>:not(.hit){transform:scale(1.45)}
 }
+
+/* Links at the bottom of the page fold on phones. Without script.js they are all shown */
+.directory button{display:none}
+@media(max-width:39.99rem){
+  .js .directory{grid-template-columns:1fr;gap:0}
+  .js .directory nav{border-bottom:1px solid #3a4a5e}
+  .js .directory nav:not(.open) a,.js .directory h2 span{display:none}
+  .js .directory nav.open{padding-bottom:.75rem}
+  .js .directory h2{margin:0}
+  .directory button{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:48px;padding:0;font:inherit;color:#fff;text-align:left;background:none;border:0;cursor:pointer}
+  .directory button::after{content:"+";font-size:1.4rem;font-weight:400;line-height:1}
+  .directory button[aria-expanded=true]::after{content:"\2212"}
+}
+/* Handbook rules and annual report months */
+.rules{margin-top:.75rem}
+.rules .doc summary .meta{display:block;margin-bottom:.15rem}
+.rules .doc summary b{font-size:1rem}
+.folded .month{min-width:6.25rem}
+@media(max-width:39.99rem){.folded .month{display:block}}

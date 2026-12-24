@@ -66,6 +66,21 @@ def page(v,rows):
 </section>
 <section>
   <div class="wrap office reportpage">
+    <div class="office-side">
+      <div class="panel glance">
+        <h2>Before you report</h2>
+        <ul class="plain">
+          <li>{v("Move to a safe place, using the route you came by.","Move away from the item. If it moves as well, stop.")}</li>
+          <li>{v("Count the people in your party.","Count the party twice. Record both numbers.")}</li>
+          <li>{v("Note the time and the nearest signpost.","Note the time, and check it against another person’s.")}</li>
+          <li>{v("Do not return to take a photograph.","Do not return to take a photograph. Several witnesses are already in it.")}</li>
+        </ul>
+      </div>
+      <nav class="panel" aria-label="On this page">
+        <h2>On this page</h2>
+        <ul class="sidelist">{"".join(f'<li><a href="#{a}">{b}</a></li>' for a,b in toc)}</ul>
+      </nav>
+    </div>
     <div class="office-main">
     <h2 id="form">Report an observation</h2>
     <p>{v("The form takes about two minutes. Please answer as well as you can, bearing in mind that it is acceptable to be unsure.","The form takes about two minutes. If it takes longer, note the time and tell a colleague.")}</p>
@@ -99,21 +114,6 @@ def page(v,rows):
       <ul class="plain" id="findings"></ul>
       <p>{v("No further action is required. The Department thanks you for visiting your public lands.","Contact the witness within one hour. Use the drainage explanation. If it does not work, ask what they do for a living, and whether they enjoy it.")}</p>
     </div>
-    </div>
-    <div class="office-side">
-      <div class="panel glance">
-        <h2>Before you report</h2>
-        <ul class="plain">
-          <li>{v("Move to a safe place, using the route you came by.","Move away from the item. If it moves as well, stop.")}</li>
-          <li>{v("Count the people in your party.","Count the party twice. Record both numbers.")}</li>
-          <li>{v("Note the time and the nearest signpost.","Note the time, and check it against another person’s.")}</li>
-          <li>{v("Do not return to take a photograph.","Do not return to take a photograph. Several witnesses are already in it.")}</li>
-        </ul>
-      </div>
-      <nav class="panel" aria-label="On this page">
-        <h2>On this page</h2>
-        <ul class="sidelist">{"".join(f'<li><a href="#{a}">{b}</a></li>' for a,b in toc)}</ul>
-      </nav>
     </div>
   </div>
 </section>

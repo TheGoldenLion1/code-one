@@ -8,7 +8,7 @@ sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import policies as PO
 import re
 OUT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+"/"
-NAV=[("index.html","Home"),("about.html","About the Department"),("records.html","Reading Room"),("map.html","Closures Map"),("notices.html","Notices"),("report.html","Submit a Report")]
+NAV=[("index.html","Home"),("about.html","About the Department"),("records.html","Reading Room"),("map.html","Map"),("notices.html","Notices"),("report.html","Submit a Report")]
 def v(p,i): return f'<span class="pub">{p}</span><span class="int"> {i}</span>'
 def r(t): return f'<span class="pub"><span class="bar" aria-hidden="true">{t}</span><span class="sr">[redacted]</span></span><span class="int reveal"> {t}</span>'
 SITE="https://thegoldenlion1.github.io/department-of-anomalous-affairs/"
@@ -18,7 +18,7 @@ FOOTER=[
 ("Offices",[("about.html#offices","All offices"),("office-director.html","Office of the Director"),("office-field-operations.html","Field Operations"),("office-recovery-and-collections.html","Recovery and Collections"),("office-survey-and-mapping.html","Survey and Mapping"),("office-public-information.html","Public Information"),("office-visitor-services.html","Visitor Services"),("office-facilities-and-grounds.html","Facilities and Grounds")]),
 ("Case files",[("case-cold-ferry.html","Cold Ferry"),("case-bitter-fork.html","Bitter Fork Trail"),("case-station-island.html","Station Island"),("case-tamsen-ridge.html","Tamsen Ridge"),("case-harrow-basin.html","Harrow Basin"),("case-pell-harbor.html","Pell Harbor"),("case-lantern-caves.html","Lantern Caves"),("case-quill-flat.html","Quill Flat"),("case-section-40.html","Section 40"),("case-marrow-swamp.html","Marrow Swamp"),("case-lakebed-compass.html","Brass compass"),("case-lake-ansel.html","Lake Ansel"),("case-saint-orrin.html","Saint Orrin Overlook"),("case-staff-guidance.html","Guidance on public inquiries")]),
 ("Records",[("records.html","Reading Room"),("annual-report.html","2026 annual report"),("interagency.html","Interagency letters"),("handbook.html","Employee handbook"),("records-requests.html","Records Requests")]),
-("Public lands",[("index.html#closures","Current closures"),("map.html","Closures map"),("notices.html","Notices"),("office-visitor-services.html","Lost property"),("about.html#questions","Common questions")]),
+("Public lands",[("index.html#closures","Current closures"),("map.html","Closures and visitor map"),("notices.html","Notices"),("office-visitor-services.html","Lost property"),("about.html#questions","Common questions")]),
 ("Report",[("index.html#reporting","What to do first"),("report.html","Submit a report"),("report.html#what","What to report"),("report.html#after","After you report"),("report.html#recent","Recent reports")]),
 ]
 SKIP='<a class="skip" href="#main">Skip to main content</a>'
@@ -183,7 +183,7 @@ page("about.html","About the Department | Department of Anomalous Affairs","What
 </section>''')
 
 docs=[
-("r-51","Incident","The Cold Ferry object","1951","Alaska",f'''<p>At 06:40 a survey crew reported {r("a dark metal sphere")} above the refuge at about 900 feet. It cast {r("no shadow")}.</p><p>Two attempts to lower it by cable failed. The cable was {r("returned to us, neatly coiled")}.</p><p><strong>Finding:</strong> {v("Weather balloon.","Origin unknown. The object remains in place, and the flight ceiling is to be made permanent.")}</p>'''),
+("r-51","Incident","The Cold Ferry object","1951","Alaska",f'''<p>At 6:40 a.m. a survey crew reported {r("a dark metal sphere")} above the refuge at about 900 feet. It cast {r("no shadow")}.</p><p>Two attempts to lower it by cable failed. The cable was {r("returned to us, neatly coiled")}.</p><p><strong>Finding:</strong> {v("Weather balloon.","Origin unknown. The object remains in place, and the flight ceiling is to be made permanent.")}</p>'''),
 ("r-53","Survey","Bitter Fork Trail inspection","1953","West Virginia",f'''<p>Six inspectors measured the trail on the same morning. It was four miles long on the way in and {r("six on the way out")}.</p><p>All six drew a map. {r("No two maps show the same trail, and one shows the inspectors")}.</p><p><strong>Finding:</strong> {v("Equipment error.","The equipment was accurate. The trail is not to be measured.")}</p>'''),
 ("r-56","Incident","Station Island arrival times","1956","Michigan",f'''<p>A survey crew sent to map the island found {r("open water")}. At noon, {r("the island arrived")}.</p><p>It has one resident, who {r("had already set out the right number of cups")}.</p><p><strong>Finding:</strong> {v("Morning fog.","Not fog. The island keeps to a timetable. Boats are to land after noon.")}</p>'''),
 ("r-61","Incident","Tamsen Ridge weather reports","1961","Washington",f'''<p>A fire lookout closed in September 1961. Its evening weather report {r("continued to arrive, from a building with no radio in it")}.</p><p>Each report was compared with the weather and was correct {r("for the following day")}.</p><p><strong>Finding:</strong> {v("Delayed signal.","Not delayed. If anything, early. The log is to be continued.")}</p>'''),
@@ -245,15 +245,10 @@ page("records.html","Reading Room | Department of Anomalous Affairs","Released r
 </section>
 <section>
   <div class="wrap">
-    <h2>Annual report</h2>
-    <p>{v("The Department publishes a summary of its work each year, including personnel, reports received and spending.","The Department publishes a summary of its work each year. The totals should not be read aloud.")}</p>
-    <p><a href="annual-report.html">Read the 2026 annual report</a></p>
-    <h2>Interagency letters</h2>
-    <p>{v("Letters and memos on matters shared with other agencies, including permits, cleanup and road closures.","Letters and memos to and from S.H.I.E.L.D., S.W.O.R.D. and Damage Control. Most of them did not take our advice.")}</p>
-    <p><a href="interagency.html">Read the interagency letters</a></p>
-    <h2>Employee handbook</h2>
-    <p>{v("The rules that apply to all Department personnel, with the year each was added.","The rules that apply to all Department personnel. Compare the years with the case files.")}</p>
-    <p><a href="handbook.html">Read the employee handbook</a></p>
+    <h2>Other publications</h2>
+{rows([('<h3><a href="annual-report.html">2026 annual report</a></h3>',f'''<p>{v("The Department publishes a summary of its work each year, including personnel, reports received and spending.","The Department publishes a summary of its work each year. The totals should not be read aloud.")}</p>'''),
+('<h3><a href="interagency.html">Interagency letters</a></h3>',f'''<p>{v("Letters and memos on matters shared with other agencies, including permits, cleanup and road closures.","Letters and memos to and from S.H.I.E.L.D., S.W.O.R.D. and Damage Control. Most of them did not take our advice.")}</p>'''),
+('<h3><a href="handbook.html">Employee handbook</a></h3>',f'''<p>{v("The rules that apply to all Department personnel, with the year each was added.","The rules that apply to all Department personnel. Compare the years with the case files.")}</p>''')])}
   </div>
 </section>
 <section>
@@ -309,7 +304,7 @@ page("interagency.html","Interagency letters | Department of Anomalous Affairs",
 import annual
 page("annual-report.html","Annual report, 2026 | Department of Anomalous Affairs","The 2026 annual report of the Department of Anomalous Affairs.",annual.page(v,max(int(n["no"][5:]) for n in N.NOTICES if n["no"].startswith("2026-"))))
 import mappage
-page("map.html","Closures map | Department of Anomalous Affairs","Map of closures and advisories.",mappage.body(v))
+page("map.html","Closures and visitor map | Department of Anomalous Affairs","Map of closures and advisories.",mappage.body(v))
 for c in CS:
     page(f'case-{c["slug"]}.html',f'{c["title"]} | Department of Anomalous Affairs',f'Case file {c["no"]}: {c["title"]}.',C.render(c,v,CS))
 

@@ -4,8 +4,8 @@ The annual report counts the highest number, not the length of this list."""
 NOTICES=[
 dict(no="2026-25",effective="December 24, 2026",ends=("No end date","No end date"),area=("Reading Room visitors","Reading Room visitors"),approved=("J. Whitlock","J. Whitlock, in person"),
  date="December 24, 2026",kind="Information",office="Public Information",case=None,links='Related records: <a href="case-tamsen-ridge.html">Tamsen Ridge</a>, <a href="case-quill-flat.html">Quill Flat</a> and <a href="case-lake-ansel.html">Lake Ansel</a>.',
- title=("Three areas added to the closures map","Three more sites, approved by us"),
- pub="Tamsen Ridge in Washington, Quill Flat in Texas and Lake Ansel in Minnesota have been added to the <a href=\"map.html\">closures map</a>. All three are open to visitors, and their records are now available in the Reading Room.",
+ title=("Three areas added to the visitor map","Three more sites, approved by us"),
+ pub="Tamsen Ridge in Washington, Quill Flat in Texas and Lake Ansel in Minnesota have been added to the <a href=\"map.html\">closures and visitor map</a>. All three are open to visitors, and their records are now available in the Reading Room.",
  int="A lookout, a desert and an ice hut have been added to the map. June Whitlock approved all three records in the ordinary way, with a form, at a desk, during office hours. The office would like this to be noted.",
  more=("The areas were already managed by the Department and were left off earlier editions of the map to save space. The three records bring the number of released case files to fourteen.","That makes fourteen, of which we remember approving nine. The three sites have nothing to do with one another, or with anything else. Survey and Mapping has checked. It is sometimes just the way things are."),
  do=("Check the map before you travel. At Lake Ansel, stay off the ice while warning signs are in place.","Learn the three explanations, which are a delayed signal, loose soil and an abandoned hut. Do not mix them up."),now=True),
@@ -198,7 +198,7 @@ def page(v):
       </nav>
       <div class="panel">
         <h2>Related pages</h2>
-        <ul class="sidelist"><li><a href="map.html">Closures map</a></li><li><a href="records.html">Reading Room</a></li><li><a href="report.html">Submit a report</a></li></ul>
+        <ul class="sidelist"><li><a href="map.html">Closures and visitor map</a></li><li><a href="records.html">Reading Room</a></li><li><a href="report.html">Submit a report</a></li></ul>
       </div>
     </div>
   </div>
