@@ -2,42 +2,42 @@
 import casetext
 # name, state, case file, status, description, facts (label, public, cleared)
 CLOSURES=[
-("Harrow Basin","Wyoming","harrow-basin",("Closed through March 31, 2027","Active containment. Reopened March 9."),
- "The basin and all access roads are closed for scheduled trail maintenance. Crews are replacing fencing and signs around the full boundary. Visitors on nearby roads may notice temporary fencing and low-level equipment noise, especially at night.",
- "No equipment is present. The hum resumed on March 9 and became a voice on December 14. It is counting down by one each day. It will reach zero on March 9, 2027. Maintain a distance of 400 yards, and leave your name in the truck.",
+("Harrow Basin","Wyoming","harrow-basin",("Closed through March 31, 2027","Active containment. Awake since March 9."),
+ "The basin and all access roads are closed for scheduled trail maintenance while crews replace fencing and signs around the full boundary. Visitors on nearby roads may notice temporary fencing and low-level equipment noise, especially at night.",
+ "No equipment is present. The hum resumed on March 9 and became a voice on December 14. It is counting down by one each day and will reach zero on March 9, 2027. Maintain a distance of 400 yards, and leave your name in the truck.",
  [("What is closed","All trails and access roads","400 yards in every direction"),("What is open","Nearby trails outside the fence","Nothing that can hear you"),("Next review","March 2027","3:00 a.m., every day")]),
 ("Lantern Caves","New Mexico","lantern-caves",("Lower level closed","Active containment. One person unaccounted for."),
- "The lower level is closed to protect roosting bats, which are easily disturbed by light and noise. The upper galleries open each summer for guided tours in groups of up to twelve. Tape measures and other measuring devices are not permitted.",
- "The lower level is now eleven feet deeper than recorded in the 1974 survey. No bats have been observed since that year. Two people watch Edith Sorrel’s line at all times. It has never gone slack.",
+ "The lower level is closed to protect roosting bats, which are easily disturbed by light and noise. The upper galleries open each summer for guided tours in groups of up to twelve, on which tape measures and other measuring devices are not permitted.",
+ "The lower level is now eleven feet deeper than recorded in the 1974 survey. No bats have been observed since that year, or before it. Two people watch Edith Sorrel’s line at all times. It has never gone slack.",
  [("What is closed","Lower level","Lower level. The gate is locked from our side"),("What is open","Upper galleries, on summer tours","Upper galleries, for as long as they remain upper"),("Next review","May 2027","When she comes up")]),
 ("Cold Ferry Wildlife Refuge","Alaska","cold-ferry",("Closed to aircraft below 2,000 feet","Active containment. Object still in place."),
- "Low-flying aircraft are prohibited all year to protect nesting birds. This includes helicopters and drones. The refuge is open to visitors on foot and by boat, who should stay at least 100 yards from nesting areas.",
- "The object remains stationary at 900 feet. It has not moved since 1951. Birds avoid the area. One observer watches it from a hut, files the same report every day and says good night to it.",
+ "Low-flying aircraft, including helicopters and drones, are prohibited all year to protect nesting birds. The refuge is open to visitors on foot and by boat, who should stay at least 100 yards from nesting areas.",
+ "The object remains stationary at 900 feet, where it has been since 1951. Birds avoid it. One observer watches it from a hut, files the same report every day and says good night to it.",
  [("What is closed","Airspace below 2,000 feet","Airspace below 2,000 feet. The object is at 900"),("What is open","The refuge, on foot or by boat","The refuge. Do not look for a shadow"),("Next review","August 14, 2027","When it leaves")]),
 ("Saint Orrin Overlook","Utah","saint-orrin",("Open, daylight only","Restricted. Annual check-ins continue."),
- "The overlook is open from sunrise until dusk. The ground is uneven and there is no lighting after sunset. During winter hours, the overlook closes at 4:30 p.m., and visitors should allow ten minutes to return to their vehicles.",
+ "The overlook is open from sunrise until dusk, as the ground is uneven and there is no lighting after sunset. During winter hours, the overlook closes at 4:30 p.m., and visitors should allow ten minutes to return to their vehicles.",
  "After sunset, the overlook faces a different valley. In 2003, fourteen people walked out to it and fifteen came back. Personnel must count their party before and after, face the parking lot and ignore the bell.",
  [("What is closed","The overlook after dusk","The overlook after dusk. It has started early this year"),("What is open","Path and overlook, in daylight","Path and overlook, facing the correct valley"),("Next review","February 28, 2027","October 11, with fifteen chairs")]),
 ]
 # Places "under observation" in the cleared view. name, state, case file or None, public, cleared
 OPEN=[
-("Pell Harbor","Maine","pell-harbor","The grounds of a former lighthouse station, with a level harbor path about half a mile long. The foundation of the tower can be seen from the path. Open all year, from sunrise to sunset.","The lighthouse was taken down in 1938. Its light is still on. Boats may follow it. Visitors may walk on the foundation, but should not climb anything they find there."),
-("Station Island","Michigan","station-island","A small island in Lake Superior with one trail and a picnic area. Boats may land after noon. Visitors should bring water and check the weather before crossing.","The island is not there between dawn and noon. Leave before dawn. It has one resident, who is friendly and has not mentioned it."),
-("Bitter Fork Trail","West Virginia","bitter-fork","A forest trail of moderate difficulty with several stream crossings. The trail is well marked. Visitors should allow extra time for the return walk.","Four miles long on the way in and six on the way out. An inspector set out on October 20 and was back on October 22. It was a day trip."),
-("Marrow Swamp","Georgia","marrow-swamp","Wetland with a raised boardwalk and good views of wading birds. Visitors must remain on the boardwalk at all times. Early morning is the best time to visit.","A new line of bare footprints appears each month. It begins in the middle of the swamp and leads out to the parking area. This month they were smaller."),
-("Section 40","Kansas","section-40","One square mile of open grassland that is used for grazing. Visitors may cross on foot during daylight. Please close every gate, even if it was open when you arrived.","A telephone rings in an empty field. Do not answer it. If it does not stop after twelve rings, be polite and tell her the date."),
+("Pell Harbor","Maine","pell-harbor","The grounds of a former lighthouse station, with a level harbor path about half a mile long. The foundation of the tower can be seen from the path, which is open all year from sunrise to sunset.","The lighthouse was taken down in 1938, and its light is still on. Boats may follow it. Visitors may walk on the foundation, but should not climb anything they find there."),
+("Station Island","Michigan","station-island","A small island in Lake Superior with one trail and a picnic area. Boats may land after noon, and visitors should bring water and check the weather before crossing.","The island is not there between dawn and noon. Its one resident is friendly and has not mentioned it. Leave before dawn."),
+("Bitter Fork Trail","West Virginia","bitter-fork","A well-marked forest trail of moderate difficulty with several stream crossings. Visitors should allow extra time for the return walk.","Four miles long on the way in and six on the way out. An inspector set out on October 20 and was back on October 22. It was a day trip."),
+("Marrow Swamp","Georgia","marrow-swamp","Wetland with a raised boardwalk and good views of wading birds. Visitors must remain on the boardwalk at all times. The best time to visit is early in the morning, when birds are most active.","A new line of bare footprints appears each month, beginning in the middle of the swamp and leading out to the parking area. This month they were smaller."),
+("Section 40","Kansas","section-40","One square mile of open grassland that is used for grazing. Visitors may cross on foot during daylight. Please close every gate, even if it was open when you arrived.","A telephone rings in an empty field, and is not to be answered. If it does not stop after twelve rings, be polite and tell her the date."),
 ]
 PLAN=[
 ("Check for changes","Read the latest <a href=\"notices.html\">notices</a> before you travel. Hours and closures can change with the season, the weather and the needs of wildlife.","Read the <a href=\"notices.html\">alerts</a> before you travel. If your visit is already described in one, stay at home."),
-("Follow posted signs","Signs and fences are there for your safety. Stay on marked trails, and do not enter a closed area even if it appears to be empty.","The signs are not true, but they are correct. If an area appears to be empty, that is why it is closed."),
+("Follow posted signs","Signs and fences are there for your safety. Please stay on marked trails, and do not enter a closed area even if it appears to be empty.","The signs are not true, but they are correct. If an area appears to be empty, that is why it is closed."),
 ("Stay with your party","Agree on a meeting point and a time to return. Count your party when you arrive and again before you leave.","Count your party when you arrive and again before you leave. If the numbers do not match, do not try to correct them yourself."),
-("Leave things where they are","Rocks, plants and old objects are protected on federal land. Leave them as you found them so that others can enjoy them.","Leave everything where it is. Some of it is being kept there, and some of it is keeping something else there."),
+("Leave things where they are","Rocks, plants and old objects are protected on federal land, and should be left as you found them so that others can enjoy them.","Leave everything where it is. Some of it is being kept there, and some of it is keeping something else there."),
 ]
 ABOUT=[
 ("The Department of Anomalous Affairs was established in 1947 with nine employees. It works within the U.S. Department of the Interior and manages areas of federal land that need more attention than a typical park or refuge. Some have unstable ground, protected wildlife or historical objects. Others are simply difficult to reach.",
- "The Department was established in 1947 with nine employees, after two things were found that could not be left where they were. It is part of the U.S. Department of the Interior because nobody asks questions about fences. It recovers what can be moved, guards what cannot, and conceals both."),
-("Today it has 235 employees. Crews inspect sites, repair trails and fences, preserve objects and keep maps up to date. The Department also answers questions from the public and reviews every report it receives.",
- "Today it has 235 employees, plus one. Most of their neighbors believe that they inspect culverts. Several do. The culverts are in excellent condition."),
+ "The Department was established in 1947 with nine employees, after two things were found that could not be left where they were. It is part of the U.S. Department of the Interior because no one has ever asked a second question about a fence. It recovers what can be moved, guards what cannot, and conceals both."),
+("Today it has 235 employees. Crews inspect sites, repair trails and fences, preserve objects and keep maps up to date, while other staff answer questions from the public and review every report that the Department receives.",
+ "Today it has 235 employees, plus one. Most of their neighbors believe that they inspect culverts. Several of them do, and the culverts are in excellent condition."),
 ]
 # name, slug, people (public, cleared), public, cleared
 OFFICES=[
@@ -45,18 +45,18 @@ OFFICES=[
 ("Field Operations","field-operations",("118 people","118 people, counted twice daily"),"Inspects sites and maintains fences, signs, trails and access roads. It is the largest office, with crews in every region of the country.","Arrives first and stays. The longest assignment began in August 1951 and has been handed from one person to the next ever since."),
 ("Recovery and Collections","recovery-and-collections",("32 people","32 people"),"Collects, repairs and stores objects of historical interest found on federal land. Its storage rooms hold 419 objects, each inspected daily.","Removes what can be moved and stores each item in its own room, facing the wall. Three of the rooms lock from the inside."),
 ("Survey and Mapping","survey-and-mapping",("26 people","26 people, plus one"),"Measures land, checks boundaries and publishes maps for visitors. Its archive holds surveys dating to 1947.","Draws two maps of every place and publishes the first. The key to the second is kept on Edith Sorrel’s desk."),
-("Public Information","public-information",("16 people","16 people, all persuasive"),"Answers questions, issues notices and reviews records for release. In 2026 it responded to 1,204 reports from the public.","Explains things until people stop asking. The second telephone on the Director’s desk is not connected. It has rung seven times."),
-("Visitor Services","visitor-services",("19 people","19 people, each asked for by name"),"Helps visitors before, during and after a visit. It returns lost property, provides maps and carries out visitor surveys. Opens January 4, 2027.","Looks after everyone who came back different. The waiting room is for people who have not come back yet."),
-("Facilities and Grounds","facilities-and-grounds",("12 people","12 people, all carrying chalk"),"Looks after buildings, heating, keys and supplies at headquarters and at field sites. Opens January 4, 2027.","Looks after a building that has more rooms than it was given. The new ones are nicely painted."),
+("Public Information","public-information",("16 people","16 people, all persuasive"),"Answers questions, issues notices and reviews records for release. In 2026 it responded to 1,204 reports from the public.","Explains things until people stop asking. The second telephone on June Whitlock’s desk is not connected. It has rung seven times."),
+("Visitor Services","visitor-services",("19 people","19 people, each asked for by name"),"Helps visitors before, during and after a visit by returning lost property, providing maps and carrying out visitor surveys. Opens January 4, 2027.","Looks after everyone who came back different. The waiting room is for people who have not come back yet."),
+("Facilities and Grounds","facilities-and-grounds",("12 people","12 people, all carrying chalk"),"Looks after buildings, heating, keys and supplies at headquarters and at field sites. Opens January 4, 2027.","Looks after a building that has more rooms than it was given. The new ones arrive already painted."),
 ]
 REPORTING=[
 ("Stop and keep your distance","Do not touch, move or name the item. Keep children and pets close to you.","Do not touch, move or name the item. If it already has a name, do not ask how you know it."),
 ("Leave the way you came","Walk back along the same route and remain on marked trails. Do not return to take a photograph.","Leave by the route you entered. If that route no longer exists, remain in place and wait for personnel."),
-("Check your party","Make sure that everyone is with you. Note the time, the place and what you noticed first.","Count twice. Note the time. If it is 8:17 p.m., say so before anything else."),
-("Submit a report","Use the Department’s <a href=\"report.html\">report form</a>. It takes about two minutes. Most reports have an ordinary explanation, and every one receives an answer.","Submit a <a href=\"report.html\">report</a>. An ordinary explanation will be assigned. Please accept it. It was chosen for you."),
+("Check your party","Make sure that everyone is with you, and note the time, the place and what you noticed first.","Count twice, and note the time. If it is 8:17 p.m., say so before anything else."),
+("Submit a report","Use the Department’s <a href=\"report.html\">report form</a>. It takes about two minutes to complete. Most reports have an ordinary explanation, and every one receives an answer.","Submit a <a href=\"report.html\">report</a>. An ordinary explanation will be assigned. Please accept it, as it was chosen for you."),
 ]
 READING=[
-("case-saint-orrin.html","Saint Orrin missing tour group, 2003","A counting error at a scenic overlook, and the visitor safety rules that followed.","Fourteen people went out. Fifteen came back. Nobody is lying."),
+("case-saint-orrin.html","Saint Orrin missing tour group, 2003","A counting error at a scenic overlook, and the visitor safety rules that followed.","Fourteen people went out, and fifteen came back. None of them is lying."),
 ("case-lantern-caves.html","Lantern Caves depth measurements, 1974","A survey of the lower level, and the closure that has been renewed every year since.","Edith Sorrel went down for one last reading. Her line is still tight."),
 ("case-harrow-basin.html","Harrow Basin audio survey, 1962","Nine nights of recordings made to study the wind.","It was not the wind. It knew their names."),
 ("annual-report.html","Annual report, 2026","The year in figures, including staff, reports and spending.","The year in figures. None of them add up, and all of them are off by one."),
@@ -110,7 +110,7 @@ def page(v,rows,latest,records):
 <section id="closures">
   <div class="wrap">
     <h2>{v("Current closures","Active containment sites")}</h2>
-    <p>{v("The following areas are closed or subject to restricted access. Closures protect visitors, wildlife and the land itself. Each one is inspected regularly and reviewed at least once a year. Visitors must comply with all posted signs.","The following sites are under Department control. A fifth is not listed here, because the public version of this page must not have a gap in it. Personnel must not read this section aloud on site.")}</p>
+    <p>{v("The following areas are closed or subject to restricted access. Closures protect visitors, wildlife and the land itself. Each one is inspected regularly and reviewed at least once a year, and visitors must comply with all posted signs while it remains in effect.","The following sites are under Department control. A fifth is not listed here, because the public version of this page must not have a gap in it. Personnel must not read this section aloud on site.")}</p>
 {rows([closure(c) for c in CLOSURES])}
     <p><a href="map.html">See these on a map</a></p>
   </div>
@@ -131,7 +131,7 @@ def page(v,rows,latest,records):
 <section>
   <div class="wrap">
     <h2 id="reporting">Reporting an unusual discovery</h2>
-    <p>{v("If you find something on public land that you cannot explain, you can help by leaving it alone and telling the Department. Follow these steps.","Members of the public find things before we do. These are the instructions they are given. The ones who follow them are usually fine.")}</p>
+    <p>{v("If you find something on public land that you cannot explain, you can help by leaving it alone and telling the Department. Follow these steps.","Members of the public often find things before we do. These are the instructions they are given, and the ones who follow them are usually fine.")}</p>
 {R(REPORTING,True)}
     <p><a class="button" href="report.html">Submit a report</a></p>
   </div>
