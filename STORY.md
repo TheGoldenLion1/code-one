@@ -28,6 +28,9 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
   waiting, Whitlock is calm and kind about the telephone, Calloway is warm, and Marsh is practical and a little stubborn.
 - In the letters, the wartime Reserve is cocky and jovial, Damage Control is a chatty cleanup crew who call Pruitt "Harold", the State Department writes
   like a lawyer, S.W.O.R.D. sends clipped military points, the sheriff is folksy, Tolliver is courtly and Ostrander is tart.
+- On the staff page: Marian Tate is exact and a little severe, Elias Kwan is chatty from living alone, Josie Ortega is young and casual, Seven is brief,
+  Bernard Oyelaran is formal and old-fashioned, Priya Nair is wry, Tom Hadley is folksy and cheerful, Denise Fowler is a warm talker, Samuel Reyes is
+  gentle and plain, and Gwen Abbott is a trucker of few words. Edith's own answers are short and should not be rewritten.
 - The humor comes from understatement. Staff notes are the only informal, personal writing.
 - The Department makes rules after something goes wrong, not before.
 
