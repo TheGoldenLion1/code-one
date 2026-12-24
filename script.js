@@ -230,6 +230,30 @@ const mapSites = {
       "A telephone rings in an empty field whenever the second telephone in Public Information does. The dial tone can now be heard at the surface."],
     facts: [["Access", "On foot", "On foot. Outside the inner fence"], ["Hours", "Daylight", "It has rung at all hours"], ["Facilities", "None", "No telephone. This has been checked"],
       ["Last inspected", "November 6, 2026", "November 6. Dial tone present"], ["First recorded", "1979", "1979"]]
+  },
+  "tamsen-ridge": {
+    title: "Tamsen Ridge", state: "Washington", file: "case-tamsen-ridge.html",
+    status: ["Open", "Under observation. Report at 6:00 p.m."],
+    desc: ["A former fire lookout above a temperate rainforest, reached by a steady climb of three miles. Visitors may walk around the base of the tower, but the cabin is locked to protect its original furniture.",
+      "The lookout has been empty since 1961. Every evening it radios in a weather report for the next day, and it has not been wrong. The radio is in a cupboard at the ranger station."],
+    facts: [["Access", "All year", "All year. Leave the chair free"], ["Hours", "Sunrise to sunset", "6:00 p.m., for about a minute"], ["Facilities", "Parking, picnic table, trail signs", "Desk and chair. No radio"],
+      ["Last inspected", "June 11, 2026", "June 11. No dust on the chair"], ["First recorded", "1961", "1961"]]
+  },
+  "quill-flat": {
+    title: "Quill Flat", state: "Texas", file: "case-quill-flat.html",
+    status: ["Open", "Under observation. Do not move the marker."],
+    desc: ["Six square miles of level desert with wide views and a historic boundary marker from 1936. There is no shade, and visitors should carry plenty of water.",
+      "Surveyors put the boundary marker back in the right place 31 times. In 2025 they found that it had never moved. The desert is going northeast, eleven feet at a time."],
+    facts: [["Access", "On foot from the parking area", "On foot. Distances vary"], ["Hours", "Open all day", "Open all day. It moves at night"], ["Facilities", "Parking and one picnic table", "Parking, for now. The table stays put"],
+      ["Last inspected", "November 9, 2026", "November 9. Marker correct"], ["First recorded", "1977", "1977"]]
+  },
+  "lake-ansel": {
+    title: "Lake Ansel", state: "Minnesota", file: "case-lake-ansel.html",
+    status: ["Open. Stay off the ice", "Under observation. Hut present, stove lit."],
+    desc: ["A lake of 900 acres that is popular for boating and fishing in summer. In winter the shore remains open, but visitors must stay off the ice while warning signs are in place.",
+      "An ice fishing hut appears on the first morning that the lake freezes, with the stove already lit. The ice has never been thick enough to hold it. Do not go out, even if you are asked."],
+    facts: [["Access", "Shore and boat landing", "Shore only"], ["Hours", "Open all day", "The lamp is on all night"], ["Facilities", "Boat landing, parking, rescue sled", "As above. Coffee is made, but not for us"],
+      ["Last inspected", "December 5, 2026", "Every morning. Ice one inch"], ["First recorded", "1993", "1993. License issued 1931"]]
   }
 };
 // Visitor details for each map location, shown under the map. Each entry is [public text, cleared text].
@@ -304,6 +328,27 @@ const mapVisits = {
     ["Open, level grassland with no marked trails. A small area in the center is fenced to protect new grass. Cattle are often present from April to November.", "Grass, sky and a fence around nothing. Inside, there is a circle of greener grass about as wide as a well. It was not there last year."],
     ["May and June, when the grassland is in flower. There is no shade, and storms can arrive quickly in summer.", "It is a good place to be on a quiet evening. The cattle seem to think so. They stand in a ring, facing inward, and listen."],
     ["Water, sun protection and long trousers. Dogs must be kept on a leash when cattle are present.", "Today’s date, written down. You may be asked for it, and it is easy to forget when you are surprised."]
+  ],
+  "tamsen-ridge": [
+    ["The trailhead is at the end of a paved forest road, about twenty miles from the nearest town. The trail climbs 1,900 feet in three miles and is well marked.", "Follow the forest road to the end. If the crew at the gate is putting on waterproofs under a clear sky, do the same."],
+    ["Free parking for fifteen vehicles at the trailhead. The road may be closed by fallen trees after storms.", "Fifteen spaces. The road is cleared before the trees come down, which saves time."],
+    ["Mossy forest, wooden bridges and a lookout tower built in 1934. On a clear day the view reaches the ocean, although clear days are uncommon.", "A locked cabin with a desk, a chair and an excellent view. It feels like a room whose owner has just gone to look at the sky."],
+    ["July and August, which are the driest months. Visitors should start early and return before dark.", "Be down by 6:00 p.m. It is not dangerous to stay, but it is somebody’s place of work."],
+    ["Waterproof clothing, sturdy boots, food and a map. Phones do not work on most of the trail.", "Whatever was recommended yesterday evening. It has been known to mention socks."]
+  ],
+  "quill-flat": [
+    ["Take the paved county road, then follow the signs for nine miles. The last two miles are gravel and are suitable for most vehicles in dry weather.", "Nine miles, or a little more. Signs are moved each spring, to keep up."],
+    ["Ten spaces beside the marker. Visitors should make a note of where they have parked.", "Ten spaces. The marker is in the middle of them this year. Drive around it, and do not suggest moving it."],
+    ["Open desert with long views, desert plants and a granite boundary marker. There are no marked trails, and landmarks are few.", "A post, a great deal of sky and a faint feeling of being on a very slow ship. It is quite restful."],
+    ["November to March, when days are mild. Summer visits are not recommended because of the heat.", "Any time. It has moved in every season, always at night, and it has never spilled anything."],
+    ["At least one gallon of water for each person, sun protection, a full tank of fuel and a paper map.", "A star chart. It is the only map of the area that has stayed correct."]
+  ],
+  "lake-ansel": [
+    ["The boat landing is on a county road, four miles north of the nearest village, and is cleared of snow each morning.", "Four miles north of the village. Stop at the store first. They will ask you to take something out to the shore, and it is polite to agree."],
+    ["Free parking for twenty vehicles and trailers. In winter, visitors must not drive onto the ice.", "Twenty spaces, facing the lake. Leave the headlights off. It is not a signal, but it has been answered."],
+    ["A quiet lake surrounded by pine forest. Loons can be heard in summer, and the northern lights are sometimes seen in winter.", "A small hut in the middle of the lake with smoke coming from the chimney. You will want to go out to it. Everyone does. It looks very warm."],
+    ["June to September for boating and fishing. In winter, visitors may enjoy the view from the shore.", "The first morning of ice. Count your crew before you look through the binoculars, and then count the hands of cards."],
+    ["Warm layers, waterproof boots and binoculars. A life jacket is required for each person in a boat.", "Coffee, firewood or a new deck of cards, to leave at the edge. Not a note."]
   ]
 };
 let mapChoice = "harrow";

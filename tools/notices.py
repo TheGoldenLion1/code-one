@@ -2,6 +2,13 @@
 The three newest also appear on the home page. now=True marks a notice as still in effect.
 The annual report counts the highest number, not the length of this list."""
 NOTICES=[
+dict(no="2026-25",effective="December 24, 2026",ends=("No end date","No end date"),area=("Reading Room visitors","Reading Room visitors"),approved=("J. Whitlock","J. Whitlock, in person"),
+ date="December 24, 2026",kind="Information",office="Public Information",case=None,links='Related records: <a href="case-tamsen-ridge.html">Tamsen Ridge</a>, <a href="case-quill-flat.html">Quill Flat</a> and <a href="case-lake-ansel.html">Lake Ansel</a>.',
+ title=("Three areas added to the closures map","Three more sites, approved by us"),
+ pub="Tamsen Ridge in Washington, Quill Flat in Texas and Lake Ansel in Minnesota have been added to the <a href=\"map.html\">closures map</a>. All three are open to visitors, and their records are now available in the Reading Room.",
+ int="A lookout, a desert and an ice hut have been added to the map. June Whitlock approved all three records in the ordinary way, with a form, at a desk, during office hours. The office would like this to be noted.",
+ more=("The areas were already managed by the Department and were left off earlier editions of the map to save space. The three records bring the number of released case files to fourteen.","That makes fourteen, of which we remember approving nine. The three sites have nothing to do with one another, or with anything else. Survey and Mapping has checked. It is sometimes just the way things are."),
+ do=("Check the map before you travel. At Lake Ansel, stay off the ice while warning signs are in place.","Learn the three explanations, which are a delayed signal, loose soil and an abandoned hut. Do not mix them up."),now=True),
 dict(no="2026-24",effective="December 24, 2026",ends=("January 1, 2027","January 1, 2027, or when the tea runs out"),area=("All offices and visitor centers","All offices. The sites do not close"),approved=("C. Amory","C. Amory, who will be in"),
  date="December 24, 2026",kind="Hours",office="Public Information",case=None,links='See also <a href="map.html">hours at each location</a>.',
  title=("Holiday hours","Who is on duty"),
@@ -132,7 +139,7 @@ KINDS=[
 ABOUT=[
 ("Before a notice is issued","The responsible office inspects the area and prepares a draft. Once Public Information has checked that it is clear and accurate, the notice is approved by an office director, or by the Director for closures that last a year or more.","The alert is written first. Public Information then removes the event and explains what is left. If the two versions can be read together without laughing, both are approved."),
 ("When a notice changes","A notice is replaced when conditions change. The older version stays on this page so that visitors can see what was in effect on a given date.","Older notices are kept so that we can check what we said. Three have changed since they were filed, and the changes were improvements."),
-("Notice numbers","Notices are numbered in order through the year. The Department issued 24 in 2026. Some apply only to staff or contractors and are not listed here, so the numbers on this page are not continuous.","The missing numbers are alerts with no dull version, although all seven were attempted. Number 2026-12 has been rewritten nineteen times and still makes people look up."),
+("Notice numbers","Notices are numbered in order through the year. The Department issued 25 in 2026. Some apply only to staff or contractors and are not listed here, so the numbers on this page are not continuous.","The missing numbers are alerts with no dull version, although all seven were attempted. Number 2026-12 has been rewritten nineteen times and still makes people look up."),
 ("Signs and notices","Notices are posted at the entrance to the area as well as on this page. If the two are different, follow the sign.","If the sign and the notice are different, follow the sign. If the sign has changed since you walked past it, leave."),
 ]
 # The newest notices are shown in full. The rest fold down to a title, and open when they are tapped or linked to

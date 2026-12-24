@@ -2,9 +2,10 @@ import json,os
 G=json.load(open(os.path.dirname(__file__)+"/map.json"))
 SH={"open":'<circle class="mark open" r="25"/>',"closed":'<path class="mark closed" d="M0-33L33 0L0 33L-33 0Z"/>',"active":'<rect class="mark active" x="-24" y="-24" width="48" height="48"/>',"watch":'<path class="mark watch" d="M0-34L34 26H-34Z"/>',"recovery":'<path class="mark recovery" d="M-15-28H15L30 0L15 28H-15L-30 0Z"/>'}
 SITES=[("harrow","Harrow Basin","Wyoming","closed","active"),("lantern","Lantern Caves","New Mexico","closed","active"),("cold-ferry","Cold Ferry","Alaska","closed","active"),("saint-orrin","Saint Orrin","Utah","open","closed"),("lakebed","Dry lakebed","Nevada",None,"recovery"),
- ("pell-harbor","Pell Harbor","Maine","open","watch"),("station-island","Station Island","Michigan","open","watch"),("bitter-fork","Bitter Fork Trail","West Virginia","open","watch"),("marrow-swamp","Marrow Swamp","Georgia","open","watch"),("section-40","Section 40","Kansas","open","watch")]
+ ("pell-harbor","Pell Harbor","Maine","open","watch"),("station-island","Station Island","Michigan","open","watch"),("bitter-fork","Bitter Fork Trail","West Virginia","open","watch"),("marrow-swamp","Marrow Swamp","Georgia","open","watch"),("section-40","Section 40","Kansas","open","watch"),
+ ("tamsen-ridge","Tamsen Ridge","Washington","open","watch"),("quill-flat","Quill Flat","Texas","open","watch"),("lake-ansel","Lake Ansel","Minnesota","open","watch")]
 # Closures are numbered. Places under observation use letters, so the public map never shows a gap where Nevada is.
-LABEL=lambda i:str(i) if i<6 else "ABCDE"[i-6]
+LABEL=lambda i:str(i) if i<6 else "ABCDEFGH"[i-6]
 CLASSES=[
 ("Open","Visitors are welcome during posted hours. The area is inspected at least once a year, and only ordinary care is needed, as on any public land.","Nothing has happened here, or at least nothing that visitors have noticed. There are fewer of these every year."),
 ("Closed or limited","Some or all of the area is restricted for safety, maintenance or wildlife protection. The reason and the review date are given in <a href=\"notices.html\">Notices</a>.","The site is contained. What is here cannot be moved, so we stay. It is not expected to improve."),
@@ -24,7 +25,7 @@ VISIT=[
 ("Prepare for the conditions","Bring water, warm clothing and a light. Many of these areas are remote and have no staff on site.","Bring water, warm clothing and a light, and a chair if you are staying. Do not bring a tape measure."),
 ("Report anything unusual","Use the <a href=\"report.html\">report form</a>, and include the time and the nearest signpost if you can.","Direct visitors to the <a href=\"report.html\">report form</a> and thank them. Do not agree with them.")]
 # Shown in the list under the map: public status, cleared status. The lakebed must stay cleared only.
-STATUS={"harrow":("Closed","Contained"),"lantern":("Lower level closed","Contained"),"cold-ferry":("Closed to aircraft","Contained"),"saint-orrin":("Open in daylight","Restricted"),"lakebed":(None,"Recovery site"),"pell-harbor":("Open","Under observation"),"station-island":("Open after noon","Under observation"),"bitter-fork":("Open","Under observation"),"marrow-swamp":("Open","Under observation"),"section-40":("Open","Under observation")}
+STATUS={"harrow":("Closed","Contained"),"lantern":("Lower level closed","Contained"),"cold-ferry":("Closed to aircraft","Contained"),"saint-orrin":("Open in daylight","Restricted"),"lakebed":(None,"Recovery site"),"pell-harbor":("Open","Under observation"),"station-island":("Open after noon","Under observation"),"bitter-fork":("Open","Under observation"),"marrow-swamp":("Open","Under observation"),"section-40":("Open","Under observation"),"tamsen-ridge":("Open","Under observation"),"quill-flat":("Open","Under observation"),"lake-ansel":("Open, stay off the ice","Under observation")}
 T=lambda s:20 if s=="watch" else 11
 def body(v):
     table=lambda rows:"".join(f"<li><h3>{a}</h3><p>{v(p,i)}</p></li>" for a,p,i in rows)
@@ -65,7 +66,7 @@ def body(v):
       <ul class="map-legend pub">{key("open","Open")}{key("closed","Closed or limited")}</ul>
       <ul class="map-legend int">{key("closed","Restricted")}{key("active","Active containment")}{key("watch","Under observation")}{key("recovery","Recovery site")}</ul>
       <p class="meta int">Dashed line indicates the bearing of Item 88-014 since October 2003.</p>
-      <div class="map-list" id="locations">{group("Closures and advisories","Under Department control",range(1,6))}{group("Open to visitors","Under observation",range(6,11))}
+      <div class="map-list" id="locations">{group("Closures and advisories","Under Department control",range(1,6))}{group("Open to visitors","Under observation",range(6,len(SITES)+1))}
       </div>
     </div>
     <div class="panel" id="map-panel" aria-live="polite">

@@ -24,7 +24,8 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
   not to every page. Let some oddities have nothing to do with her, and leave a few plain, boring lines in the cleared view.
 - Each witness has their own voice: Akana is blunt, the Cold Ferry observer writes chatty letters, the Bitter Fork inspector is fussy, the Station Island
   camper is a rambling 1983 teenager, the Harrow Basin technician is rattled, the Pell Harbor captain is salty, the Marrow Swamp birdwatcher is
-  warm and Southern, Ranger Dufresne is dry, and the Saint Orrin clerk is proud of never miscounting.
+  warm and Southern, Ranger Dufresne is dry, the Saint Orrin clerk is proud of never miscounting, the Tamsen Ridge dispatcher is brisk
+  and particular about forms, the Quill Flat crew chief is a stubborn Texan, and the Lake Ansel resident is a mild, polite Minnesotan.
 - The directors sound different too: Amory gives short orders, Dufresne is dry and plain, Pruitt is courteous and fond of the rooms, Bexley is gentle and
   waiting, Whitlock is calm and kind about the telephone, Calloway is warm, and Marsh is practical and a little stubborn.
 - In the letters, the wartime Reserve is cocky and jovial, Damage Control is a chatty cleanup crew who call Pruitt "Harold", the State Department writes
@@ -83,10 +84,11 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
   one is Edith, still counted in Survey and Mapping (26, plus one).
 - The public sees four sites. The cleared view has five, because the compass site in Nevada is
   left out of the public count on purpose.
-- Five more places are "under observation" and count toward neither number: Pell Harbor (Maine), Station
-  Island (Michigan), Bitter Fork Trail (West Virginia), Marrow Swamp (Georgia) and Section 40 (Kansas).
+- Eight more places are "under observation" and count toward neither number: Pell Harbor (Maine), Station
+  Island (Michigan), Bitter Fork Trail (West Virginia), Marrow Swamp (Georgia), Section 40 (Kansas), Tamsen Ridge (Washington),
+  Quill Flat (Texas) and Lake Ansel (Minnesota).
   The map gives them letters so the public never sees a gap where Nevada is. The list under the map shows them as "Open to visitors".
-- Eleven records have been released.
+- Fourteen records have been released.
 - 2026 annual report: 1,204 reports received, 164 records requests (163 denied), 419 objects in storage.
   In the cleared view every table is off by exactly one. Amory suspects the difference is Edith.
   It was off by one in 2025 as well. It is the same one.
@@ -152,6 +154,14 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - Marrow Swamp: one line of bare footprints on the first of every month since March 1984 (514 by December 2026), each from a different person, always
   walking out and never in. A towel is left for them, used and hung up again. The car keys are on the towel hook. Never say who they are.
 
+- **Tamsen Ridge, Quill Flat and Lake Ansel have nothing to do with Edith, or with each other.** Keep it that way.
+- Tamsen Ridge: a fire lookout, empty since September 30, 1961. At 6:00 p.m. each day it radios in the next day's weather and is never wrong. The radio is in a
+  cupboard at the ranger station. The voice is calm and polite. In 2018 it said "fewer visitors". Asked about March 9, 2027, it says it does one day at a time. Never say who it is.
+- Quill Flat: surveyors moved the boundary marker 31 times from 1977 to 2024. In 2025 a trainee checked the stars: the marker had never moved, and the desert had. It goes
+  northeast, eleven feet at a time, at night. The marker was put back 341 feet away. It is the corner of federal land, not the national border. Never say where the desert is going.
+- Lake Ansel: an ice hut appears on the first morning of ice, stove lit, on ice too thin to hold it, and goes when the ice does. Cards are dealt for however many are watching.
+  In June 2018 it stood on open water for nine days with the light on. Its license is from 1931. Never say who is inside. The public ice safety advice is real, so keep it correct.
+
 - The map page has visitor details for every location (`mapVisits` in `script.js`). Keep them in step with the case files. Nevada's are cleared view only.
 
 ## Office details
@@ -172,7 +182,7 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - The key to the locked maps is kept on Edith's desk. A suggestion to move it came back with corrections.
 - Two people have described objects that had not been found yet. Both were right.
 - Edith's shifts on the duty roster come back marked as worked. The eleventh surveyor is paired with her.
-- Eleven records have been released, but Public Information remembers approving six. Pell Harbor, Section 40, Station Island, Bitter Fork Trail and Marrow Swamp were approved by somebody else.
+- Fourteen records have been released, but Public Information remembers approving nine. Pell Harbor, Section 40, Station Island, Bitter Fork Trail and Marrow Swamp were approved by somebody else.
 - Three storage rooms have a lock on the inside that the Department did not install.
 
 ## The two new offices
@@ -207,7 +217,7 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 
 ## Notices
 
-- 24 were issued in 2026 and 17 are listed. The missing seven are alerts with no dull version. 2026-12 has been rewritten nineteen times.
+- 25 were issued in 2026 and 18 are listed. The missing seven are alerts with no dull version. 2026-12 has been rewritten nineteen times.
 - Marrow Swamp: the first footprints were in 1984. In December 2026 they stop beside a car that has been there since November.
 - Bitter Fork Trail: the inspector was gone from October 20 to 22 and thinks that it was one day.
 - Station Island: arrived four minutes late on September 14, 2026. The resident said that it had stopped to let something past.
