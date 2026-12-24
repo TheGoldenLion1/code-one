@@ -39,7 +39,7 @@ filterRecords();
 const findings = {
   light: ["The light is consistent with the planet Venus, which is often visible near the horizon at this time of year.", "Possible aperture. The witness must not return to the area after dark. If the light has begun to follow a pattern, write it down and do not answer it."],
   sound: ["The sound is consistent with wind passing through rock formations. It may seem to change as you move.", "Consistent with the 1962 recording. Field Operations to respond. Ask whether any names were used, and whose."],
-  object: ["The object is consistent with discarded mining equipment. Such items are common on public land.", "Recovery team dispatched. The object must not be photographed more than once. It behaves differently when it knows."],
+  object: ["The object is consistent with discarded mining equipment. Such items are common on public land.", "Recovery team dispatched. The object must not be photographed more than once, as it behaves differently when it knows."],
   animal: ["The animal is consistent with a bison. Visitors should stay at least 25 yards away.", "Not a bison. Bison do not wait for a person to finish speaking."],
   time: ["The difference in time is consistent with mild dehydration. Visitors are advised to carry water.", "Temporal displacement. Confirm the year in which the witness arrived. Do not correct them until they are sitting down."],
   trail: ["The difference is consistent with an outdated map. Current maps are available at visitor centers.", "The map was correct. Survey and Mapping to be told which part has moved, and in which direction."],
@@ -49,17 +49,17 @@ const findings = {
 };
 const timeFindings = {
   morning: ["Low sun can make familiar objects difficult to recognize.", "Morning reports are the most reliable. The witness had not been awake long enough to expect it."],
-  afternoon: ["Heat and glare can affect how distant objects appear.", "Afternoon reports are rare. Whatever it is, it did not mind being seen."],
+  afternoon: ["Heat and glare can affect how distant objects appear.", "Afternoon reports are rare. Whatever it was, it did not mind being seen."],
   evening: ["Changing light at dusk is a common cause of reports.", "Ask for the exact minute. If the answer is 8:17 p.m., the case goes to the Director."],
   night: ["It is difficult to judge size and distance after dark.", "Ask what the witness was doing there at night. Most will not remember deciding to go."],
-  unsure: ["Visitors often lose track of time outdoors.", "The witness does not know what time it was. Check whether their watch does."]
+  unsure: ["Visitors often lose track of time outdoors.", "The witness does not know what time it was. Find out whether their watch does."]
 };
 const actionFindings = {
   left: ["You took the correct action by leaving the area.", "The witness left. Confirm that they left alone."],
   photo: ["Photographs taken in poor conditions may not show the subject clearly.", "Ask to see the photograph. Count the people in it. Do not say the number aloud."],
-  spoke: ["Speaking aloud can produce an echo in some locations.", "The witness spoke first. This will be remembered. Move the case to the top of the list."],
+  spoke: ["Speaking aloud can produce an echo in some locations.", "The witness spoke first, which will be remembered. Move the case to the top of the list."],
   touched: ["Objects on public land should be left where they are found.", "The witness has held it. Note which way it is pointing now."],
-  returned: ["Returning to the area is not recommended.", "The witness went back. Compare the two descriptions. If the second is calmer, send a crew."]
+  returned: ["Returning to the area is not recommended.", "The witness went back. Compare the two descriptions, and if the second is calmer, send a crew."]
 };
 // Which office takes the case. The first match in this order wins.
 const officeFor = [["voice", "Public Information"], ["trail", "Survey and Mapping"], ["object", "Recovery and Collections"],

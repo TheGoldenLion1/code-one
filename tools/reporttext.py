@@ -14,40 +14,40 @@ PLACES=["National park","Wildlife refuge","Desert or dry lakebed","Cave or mine"
 WHEN=[("morning","Morning"),("afternoon","Afternoon"),("evening","Evening"),("night","Night"),("unsure","Not certain")]
 ACTION=[("left","Left the area"),("photo","Took a photograph"),("spoke","Spoke to it, or answered it"),("touched","Touched or moved it"),("returned","Left, then went back")]
 WHAT=[
-("Lights and sounds","Report lights, tones or voices that have no clear source, especially if they repeat at the same time or place. A note of how long it lasted is helpful.","Report anything that repeats. Once is an accident. Twice is a schedule. If it happens a third time, it is waiting for something."),
-("Objects","Report objects that seem out of place, including tools, containers and old equipment. Leave the object where it is. Its position may be important.","Report the object. Do not touch it, move it or name it. Do not describe it to anyone who has not seen it. They may start to."),
-("Trails and maps","Report trails, roads or distances that do not match the current map. This helps crews correct signs and prevent visitors from becoming lost.","Report any place that is not where it was. Include the direction it went. Do not go and check."),
-("Missing or additional people","Contact the nearest ranger at once if somebody is missing. Report any difference between the number of people who arrived and the number who left.","If the number is lower, we will search. If it is higher, we will still come. Do not ask which one is new."),
+("Lights and sounds","Report lights, tones or voices that have no clear source, especially if they repeat at the same time or place. A note of how long it lasted is helpful.","Report anything that repeats. Once is an accident, and twice is a schedule. If it happens a third time, it is waiting for something."),
+("Objects","Report objects that seem out of place, including tools, containers and old equipment. The object should be left where it is, as its position may be important.","Report the object. Do not touch it, move it or name it, and do not describe it to anyone who has not seen it. They may start to."),
+("Trails and maps","Report trails, roads or distances that do not match the current map. This helps crews correct signs and prevent visitors from becoming lost.","Report any place that is not where it was, and the direction in which it went. Do not go and check."),
+("Missing or additional people","Contact the nearest ranger at once if a member of your party is missing. Please also report any difference between the number of people who arrived and the number who left.","If the number is lower, we will search. If it is higher, we will still come. Do not ask which one is new."),
 ]
 NOT=[
 ("Emergencies","Contact local emergency services. Do not wait for a reply from the Department.","Contact local emergency services. They are real, and they are faster than we are."),
-("Ordinary wildlife","Animals behaving normally do not need to be reported, even if they are large.","Raccoons do not need to be reported. Please report them anyway. Staff enjoy them."),
+("Ordinary wildlife","Animals behaving normally do not need to be reported, even if they are large.","Raccoons do not need to be reported. Please report them anyway, because the staff enjoy them."),
 ("Litter and damaged signs","Tell the staff at the site, who can usually deal with the problem the same day.","Tell the staff at the site. If the sign was damaged from behind, tell us."),
 ]
 DESCRIBE=[
 ("Where you were","Describe the location using nearby features, such as a junction, bridge or signpost. Say how far you had walked from the parking area.","Describe the location. If the location has since changed its mind, describe where it was when you were in it."),
-("What you noticed first","Start with the first thing that seemed unusual. Describe what you saw or heard, not what you think it was.","The first thing noticed is usually correct. Everything after that has been adjusted, either by the witness or for them."),
-("What was happening around you","Include the time, the weather and whether other people were present. Say whether they noticed it as well.","Note whether the birds had stopped. Witnesses always remember this, but only when asked. It is the most useful question we have."),
+("What you noticed first","Start with the first thing that seemed unusual, and describe what you saw or heard rather than what you think it was.","The first thing noticed is usually correct. Everything after that has been adjusted, either by the witness or for them."),
+("What was happening around you","Include the time, the weather and whether other people were present. If they were, say whether they noticed it as well.","Note whether the birds had stopped. It is the most useful question we have. Witnesses always remember, but only when asked."),
 ("What changed","Say how it ended. It may have faded, moved or stopped, or you may have left first.","Ask how it ended. If the witness says that it has not, keep them talking and send a crew."),
 ]
 AFTER=[
 ("Same day","The report is read, given a case number and compared with earlier reports from the area.","The report is read aloud in a dull voice. If it is still interesting, a crew is told to start the truck."),
-("Within two days","If a visit is needed, a crew of at least two people inspects the area. Most reports can be answered without a visit.","The crew has been and gone. A sign about drainage is in place. It looks as though it has been there for years. Some of them have."),
-("Within ten working days","You receive an explanation, along with safety advice for the area.","The witness receives an explanation. It is slightly more boring than they are. They are not contacted again unless they are right."),
-("Twice a year","All reports are reviewed together to look for patterns. The results help the Department plan inspections and repairs.","All reports are pinned to one wall. In June, somebody stood at the back of the room and saw that the pins made a shape. The wall has been covered."),
+("Within two days","If a visit is needed, a crew of at least two people inspects the area. Most reports can be answered without a visit.","The crew has been and gone. A sign about drainage is in place, and looks as though it has been there for years. Some of them have."),
+("Within ten working days","You receive an explanation, along with safety advice for the area.","The witness receives an explanation that is dull enough to repeat at dinner once, and only once. They are not contacted again unless they are right."),
+("Twice a year","All reports are reviewed together to look for patterns, and the results help the Department to plan inspections and repairs.","All reports are pinned to one wall. In June, a clerk stood at the back of the room and saw that the pins made a shape. The wall has been covered."),
 ]
 RECENT=[
-("December 19, 2026","Wisconsin","Lights on a lake at night","A visitor reported a row of lights moving slowly across a lake at about 10:00 p.m. Staff confirmed that the lake is popular for ice fishing. Explained as lanterns used by people crossing the ice.","There was no ice on the lake. The people fishing had not noticed. They were told once they had reached the shore, and have asked not to be told how far it was."),
-("December 11, 2026","Arizona","Footsteps on an empty trail","A hiker heard footsteps behind them for about two miles and saw nobody. The trail runs between high walls of rock, which can repeat sounds. Explained as an echo.","The footsteps reached the trailhead nine minutes before the hiker did. The clerk at the desk said good evening to them. They were wearing the same boots."),
-("November 30, 2026","Oregon","Large animal near a parking area","Two visitors reported a large animal standing at the edge of the trees. It did not approach and had left by morning. Explained as a bison.","There are no bison in that part of Oregon. It had been waiting there since Tuesday. It left after the right car arrived."),
-("November 21, 2026","Virginia","Door in a hillside","A visitor found a wooden door set into a bank beside an old farm road. Buildings of this kind were once used to store vegetables. Explained as an old root cellar.","Locked from the inside. The witness knocked. Somebody knocked back. The crew has asked for a list of every door the Department is missing."),
-("November 1, 2026","Montana","Missing time","A visitor returned to their car and found that it was much later than expected. Clocks had changed the night before. Explained as the end of daylight saving time.","The witness lost four hours. Daylight saving time returned one of them. The other three were found on the trail by another hiker, who arrived home early."),
+("December 19, 2026","Wisconsin","Lights on a lake at night","A visitor reported a row of lights moving slowly across a lake at about 10:00 p.m. Staff confirmed that the lake is popular for ice fishing. Explained as lanterns used by people crossing the ice.","There was no ice on the lake, which the people fishing had not noticed. They were told once they had reached the shore, and have asked not to be told how far it was."),
+("December 11, 2026","Arizona","Footsteps on an empty trail","A hiker heard footsteps behind them for about two miles but saw no one. The trail runs between high walls of rock, which can repeat sounds. Explained as an echo.","The footsteps reached the trailhead nine minutes before the hiker did. The clerk at the desk said good evening to them. They were wearing the same boots."),
+("November 30, 2026","Oregon","Large animal near a parking area","Two visitors reported a large animal standing at the edge of the trees. The animal did not approach, and had left by morning. Explained as a bison.","There are no bison in that part of Oregon. It had been waiting there since Tuesday, and left when the right car arrived."),
+("November 21, 2026","Virginia","Door in a hillside","A visitor found a wooden door set into a bank beside an old farm road. Buildings of this kind were once used to store vegetables. Explained as an old root cellar.","Locked from the inside. The witness knocked, and so did the door. The crew has asked for a list of every door that the Department is missing."),
+("November 1, 2026","Montana","Missing time","A visitor returned to their car and found that it was much later than expected. Clocks had changed the night before. Explained as the end of daylight saving time.","The witness lost four hours, of which daylight saving time returned one. The other three were found on the trail by another hiker, who arrived home early."),
 ]
 QUESTIONS=[
 ("Will I get into trouble for reporting something?","No. The Department welcomes reports from everyone, including reports that turn out to have a simple cause.","No. Reporting it is the safest thing you have done all day."),
-("What if I am not sure what I saw?","Report it anyway. Describe what you noticed and say which parts you are unsure about. An uncertain report is still useful.","Good. Witnesses who are certain worry us. It usually means that something has explained it to them."),
+("What if I am not sure what I saw?","Report it anyway. An uncertain report is still useful, provided that it describes what you noticed and says which parts you are unsure about.","Good. Witnesses who are certain worry us, because it usually means that something has explained it to them."),
 ("Can I go back for another look?","Please do not return until you have received a reply. The area may be unsafe, and a crew may be working there.","No. It has seen you once. Let it stay an accident."),
-("What if it happens again?","Submit another report and mention the first one. Repeated reports help staff identify the cause.","Then it is about you. Submit another report, stay with other people and keep a light on. Somebody will be there before you finish reading the reply."),
+("What if it happens again?","Submit another report and mention the first one, as repeated reports help staff to identify the cause.","Then it is about you. Submit another report, stay with other people and keep a light on. We will be there before you finish reading the reply."),
 ]
 def page(v,rows):
     opts=lambda L:"".join(f'<option value="{a}">{b}</option>' for a,b in L)
@@ -68,7 +68,7 @@ def page(v,rows):
   <div class="wrap office reportpage">
     <div class="office-main">
     <h2 id="form">Report an observation</h2>
-    <p>{v("The form takes about two minutes. Answer as well as you can. It is acceptable to be unsure.","The form takes about two minutes. If it takes longer, note the time and tell a colleague.")}</p>
+    <p>{v("The form takes about two minutes. Please answer as well as you can, bearing in mind that it is acceptable to be unsure.","The form takes about two minutes. If it takes longer, note the time and tell a colleague.")}</p>
     <form id="report" novalidate>
       <fieldset class="pair">
         <label>Location of observation<select name="place">{"".join(f"<option>{p}</option>" for p in PLACES)}</select></label>
@@ -106,7 +106,7 @@ def page(v,rows):
         <ul class="plain">
           <li>{v("Move to a safe place, using the route you came by.","Move away from the item. If it moves as well, stop.")}</li>
           <li>{v("Count the people in your party.","Count the party twice. Record both numbers.")}</li>
-          <li>{v("Note the time and the nearest signpost.","Note the time. Check it against somebody else’s.")}</li>
+          <li>{v("Note the time and the nearest signpost.","Note the time, and check it against another person’s.")}</li>
           <li>{v("Do not return to take a photograph.","Do not return to take a photograph. Several witnesses are already in it.")}</li>
         </ul>
       </div>
@@ -120,7 +120,7 @@ def page(v,rows):
 <section>
   <div class="wrap">
     <h2 id="what">What to report</h2>
-    <p>{v("The Department is interested in anything on public land that does not have an obvious explanation. You do not need to know what it was.","Anything without an obvious explanation. Witnesses do not need to know what it was. It is better when they do not.")}</p>
+    <p>{v("The Department is interested in anything on public land that does not have an obvious explanation. You do not need to know what it was.","Anything without an obvious explanation. Witnesses do not need to know what it was, and it is better when they do not.")}</p>
 {R(WHAT)}
     <h2 id="other">What to report elsewhere</h2>
 {R(NOT)}

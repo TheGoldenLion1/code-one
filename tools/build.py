@@ -182,38 +182,38 @@ page("about.html","About the Department | Department of Anomalous Affairs","What
 </section>''')
 
 docs=[
-("r-51","Incident","The Cold Ferry object","1951","Alaska",f'''<p>At 06:40 a survey crew reported {r("a dark metal sphere")} above the refuge at about 900 feet. It cast {r("no shadow")}.</p><p>Two attempts to lower it by cable failed. The cable was {r("returned to us, neatly coiled")}.</p><p><strong>Finding:</strong> {v("Weather balloon.","Origin unknown. Object remains in place. Flight ceiling to be made permanent.")}</p>'''),
+("r-51","Incident","The Cold Ferry object","1951","Alaska",f'''<p>At 06:40 a survey crew reported {r("a dark metal sphere")} above the refuge at about 900 feet. It cast {r("no shadow")}.</p><p>Two attempts to lower it by cable failed. The cable was {r("returned to us, neatly coiled")}.</p><p><strong>Finding:</strong> {v("Weather balloon.","Origin unknown. The object remains in place, and the flight ceiling is to be made permanent.")}</p>'''),
 ("r-53","Survey","Bitter Fork Trail inspection","1953","West Virginia",f'''<p>Six inspectors measured the trail on the same morning. It was four miles long on the way in and {r("six on the way out")}.</p><p>All six drew a map. {r("No two maps show the same trail, and one shows the inspectors")}.</p><p><strong>Finding:</strong> {v("Equipment error.","The equipment was accurate. The trail is not to be measured.")}</p>'''),
 ("r-56","Incident","Station Island arrival times","1956","Michigan",f'''<p>A survey crew sent to map the island found {r("open water")}. At noon, {r("the island arrived")}.</p><p>It has one resident, who {r("had already set out the right number of cups")}.</p><p><strong>Finding:</strong> {v("Morning fog.","Not fog. The island keeps to a timetable. Boats are to land after noon.")}</p>'''),
 ("r-62","Survey","Harrow Basin audio survey","1962","Wyoming",f'''<p>Microphones were placed at six points around the basin for nine nights. All six recorded {r("the same voice")}, at the same volume, regardless of distance.</p><p>On the ninth night it {r("read out the names of the survey crew")}.</p><p><strong>Finding:</strong> {v("Wind.","Not wind. Tape 6 must not be played in a closed room.")}</p>'''),
 ("r-67","Incident","Pell Harbor light sightings","1967","Maine",f'''<p>Several fishing crews reported a light at the former Pell Harbor station. The tower was {r("taken down in 1938")}.</p><p>The light flashes once every eight seconds. Crews who follow it {r("have always reached the harbor")}.</p><p><strong>Finding:</strong> {v("Reflection.","Not a reflection. The light is to be left on the charts.")}</p>'''),
-("r-74","Survey","Lantern Caves depth measurements","1974","New Mexico",f'''<p>The lower level measured 212 feet at the start of the week and {r("219 feet")} by Friday. Instruments were checked and found to be accurate.</p><p>The crew recommends {r("that nobody measure it again, as it seems to respond")}.</p><p><strong>Finding:</strong> {v("Measurement error.","Growth is linked to observation. Survey program ended.")}</p>'''),
+("r-74","Survey","Lantern Caves depth measurements","1974","New Mexico",f'''<p>The lower level measured 212 feet at the start of the week and {r("219 feet")} by Friday. Instruments were checked and found to be accurate.</p><p>The crew recommends {r("that it not be measured again, as it seems to respond")}.</p><p><strong>Finding:</strong> {v("Measurement error.","Growth is linked to observation. The survey program has ended.")}</p>'''),
 ("r-79","Incident","Section 40 ringing reports","1979","Kansas",f'''<p>An inspector reported a ringing sound in {r("the middle of an empty field")}. The utility company found {r("no line within nine miles")}.</p><p>On the second occasion, a member of the field team {r("answered it")}.</p><p><strong>Finding:</strong> {v("Utility line fault.","Not a utility line. Personnel must not say hello.")}</p>'''),
 ("r-84","Incident","Marrow Swamp footprints","1984","Georgia",f'''<p>A ranger found a line of {r("bare")} footprints beside the boardwalk. It began {r("in the middle of the swamp, in six feet of water")}, and led to the parking area.</p><p>A new line appears each month. {r("No two belong to the same person")}.</p><p><strong>Finding:</strong> {v("Visitors leaving the boardwalk.","Not visitors. Leave a towel.")}</p>'''),
 ("r-88","Recovery","Item 88-014, found in a dry lakebed","1988","Nevada",f'''<p>A ranger recovered one {r("brass compass")} from the lakebed. It does not point north. It points to {r("whoever held it last")}.</p><p>Storage: {r("lead-lined drawer, facing the wall")}.</p><p><strong>Finding:</strong> {v("Lost property. No claim received.","Contained. Ranger’s request for transfer approved.")}</p>'''),
-("r-03","Incident","Saint Orrin missing tour group","2003","Utah",f'''<p>A party of fourteen left the overlook at 8:15 p.m. and returned at 8:20 p.m. with {r("fifteen people")}. All of them had {r("valid tickets")}.</p><p>All members of the party stated that nothing was wrong.</p><p><strong>Finding:</strong> {v("Clerical error at the ticket desk.","Additional individual not identified. Annual check-ins continue.")}</p>'''),
+("r-03","Incident","Saint Orrin missing tour group","2003","Utah",f'''<p>A party of fourteen left the overlook at 8:15 p.m. and returned at 8:20 p.m. with {r("fifteen people")}. All of them had {r("valid tickets")}.</p><p>All members of the party stated that nothing was wrong.</p><p><strong>Finding:</strong> {v("Clerical error at the ticket desk.","The additional individual has not been identified. Annual check-ins continue.")}</p>'''),
 ("r-12","Guidance","Guidance on public inquiries","2012","All offices",f'''<p>Since the events in New York, the public has become more receptive to unusual explanations. Personnel are therefore directed to {r("make all ordinary explanations less interesting")}.</p><p>Approved topics: drainage, bats, permit backlogs. Retired topic: {r("swamp gas")}.</p><p><strong>Status:</strong> {v("Routine communications policy.","In force. Drainage remains the preferred explanation.")}</p>'''),
 ]
 # title, number, public text, cleared text, facts (label, public, cleared). Keep the pencil note on Survey equipment
 PENDING=[
 ("Storage arrangements, 1952","DOA-52-001",
- "Describes how the Department’s first storage rooms were set out and why each object is kept separately. The report includes a floor plan and a statement from the night staff. The floor plan is being compared with later drawings before it is released.",
- "Two items, one room, one night. The night watchman’s statement is in his handwriting. So is the reply. The items were separated in the morning by four people, none of whom would say which of them had opened the door. By then there was no door.",
+ "Describes how the Department’s first storage rooms were set out and why each object is kept separately. The report includes a statement from the night staff and a floor plan, which is being compared with later drawings before it is released.",
+ "Two items, one room, one night. The night watchman’s statement is in his handwriting, and so is the reply. The items were separated in the morning by four people, none of whom would say which of them had opened the door. By then there was no door.",
  [("Type","Incident, Form 12","Incident, Form 12"),("Length","Eleven pages","Eleven pages. Nine are the statement"),("Held by","Recovery and Collections","Recovery and Collections, in two halves"),("Reason","Checking of floor plan","The plan shows a room that we no longer have"),("Under review since","2014","1952"),("Next review","June 2027","When the knocking stops")]),
 ("Portrait inventory, 1971","DOA-71-002",
  "Lists the portraits and framed photographs displayed at headquarters, with their size, condition and position. It was prepared when the hallway was repainted. Several photographs in the report have faded and are being replaced with clear copies.",
- "Lists every portrait in the building. There is one more frame than there are portraits. The count was done three times on the same afternoon. The clerk was then asked to stop counting and to go home, and was given the following day off.",
+ "Lists every portrait in the building, and one more frame than there are portraits. The count was done three times on the same afternoon. The clerk was then asked to stop counting and to go home, and was given the following day off.",
  [("Type","Survey, Form 20","Survey, Form 20"),("Length","Six pages","Six pages, and a blank one"),("Held by","Office of the Director","Office of the Director, face down"),("Reason","Replacement of photographs","The new photographs fade at the same rate"),("Under review since","2014","1971"),("Next review","September 2027","Not discussed")]),
 ("Survey equipment, 1974","DOA-74-007",
- "Records the equipment issued to survey crews in the spring of 1974, with dates of issue and return. The file is on loan to another office within the Department. It will be reviewed when it has been returned to Central records.",
- "Signed out by C. Amory in 2014. Not returned. Central records sends a reminder each year. Each year it is answered on the same day, politely, with the word no. "+H.CLUES["reading_room"],
+ "Records the equipment issued to survey crews in the spring of 1974, with dates of issue and return. The file is on loan to another office within the Department, and will be reviewed when it has been returned to Central records.",
+ "Signed out by C. Amory in 2014. Not returned. Central records sends a reminder each year, and each year it is answered on the same day, politely, with the word no. "+H.CLUES["reading_room"],
  [("Type","Survey, Form 20","Survey, Form 20"),("Length","Four pages","Four pages, when it was last seen"),("Held by","On loan","C. Amory"),("Reason","Awaiting return","Awaiting return"),("Under review since","2014","2014"),("Next review","May 2027","Every May, by request")]),
 ]
 TYPES=[
 ("Incident","Form 12","Describes an event reported by visitors or personnel.","Describes what happened, then what will be said to have happened."),
 ("Survey","Form 20","Presents measurements and observations made at a site.","Presents measurements made at a site, and whether the site objected."),
 ("Recovery","Form 31","Describes an object found on public land and its condition.","Describes an object, where it is kept, and what it must not be kept near."),
-("Guidance","Form 4","Sets out how personnel should carry out their work.","Written after somebody carried it out differently."),
+("Guidance","Form 4","Sets out how personnel should carry out their work.","Written after it was carried out differently, once."),
 ]
 kinds=["Incident","Survey","Recovery","Guidance"]
 NO={c["rid"]:c["no"] for c in CS}
@@ -226,7 +226,7 @@ page("records.html","Reading Room | Department of Anomalous Affairs","Released r
 <section class="pagehead">
   <div class="wrap">
     <h1>Reading Room</h1>
-    <p>{v("The following records have been approved for public release. Certain details have been withheld to protect personal privacy.","The following records are unredacted. Personal privacy was not a factor in the original redactions.")}</p>
+    <p>{v("The following records have been approved for public release, although certain details have been withheld to protect personal privacy.","The following records are unredacted. Personal privacy was not a factor in the original redactions.")}</p>
   </div>
 </section>
 <section>
@@ -255,7 +255,7 @@ page("records.html","Reading Room | Department of Anomalous Affairs","Released r
 <section>
   <div class="wrap">
     <h2>{v("Records under review","Records that will not be released")}</h2>
-    <p>{v("The following records are not yet available. A record is under review while it is being repaired, checked for personal details or compared with other files. Each one is considered again once a year, and those that are ready are added to this page.","The titles below were published by mistake. Removing them would attract attention, so descriptions have been added to make them less interesting. Each one is considered again once a year. The answer is no.")}</p>
+    <p>{v("The following records are not yet available. A record is under review while it is being repaired, checked for personal details or compared with other files. Each one is considered again once a year, and those that are ready are added to this page.","The titles below were published by mistake. Removing them would attract attention, so descriptions have been added to make them less interesting. Each one is considered again once a year, and the answer is no.")}</p>
 {rows([(f"<h3>{t}</h3><p class='meta'>Case {n}</p>",f"<p>{v(p,i)}</p><dl class='facts closure'>"+"".join(f"<div><dt>{a}</dt><dd>{x if x==y else v(x,y)}</dd></div>" for a,x,y in q)+"</dl>") for t,n,p,i,q in PENDING])}
   </div>
 </section>
