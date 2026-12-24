@@ -20,7 +20,8 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
   how, how often and what happens next. Short labels feel empty. The office pages and the About page are the model.
 - Cleared view: clipped internal memos. State the strange thing plainly and never explain it.
 - Rhythm: public sentences are long and dry. Cleared sentences mix long and short, so that the short ones land. Avoid runs of short, flat sentences.
-- Use "nobody" and "somebody" sparingly. Keep pencil for Edith, so that it stays special.
+- Use "nobody" and "somebody" sparingly. Keep pencil for Edith, so that it stays special. It belongs to her own places and the hidden file trail,
+  not to every page. Let some oddities have nothing to do with her, and leave a few plain, boring lines in the cleared view.
 - Each witness has their own voice: Akana is blunt, the Cold Ferry observer writes chatty letters, the Bitter Fork inspector is fussy, the Station Island
   camper is a rambling 1983 teenager, the Harrow Basin technician is rattled, the Pell Harbor captain is salty, the Marrow Swamp birdwatcher is
   warm and Southern, Ranger Dufresne is dry, and the Saint Orrin clerk is proud of never miscounting.
@@ -84,7 +85,7 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
   left out of the public count on purpose.
 - Five more places are "under observation" and count toward neither number: Pell Harbor (Maine), Station
   Island (Michigan), Bitter Fork Trail (West Virginia), Marrow Swamp (Georgia) and Section 40 (Kansas).
-  The map gives them letters so the public never sees a gap where Nevada is.
+  The map gives them letters so the public never sees a gap where Nevada is. The list under the map shows them as "Open to visitors".
 - Eleven records have been released.
 - 2026 annual report: 1,204 reports received, 164 records requests (163 denied), 419 objects in storage.
   In the cleared view every table is off by exactly one. Amory suspects the difference is Edith.

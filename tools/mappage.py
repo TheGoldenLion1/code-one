@@ -15,7 +15,7 @@ READ=[
 ("Symbols","A green circle marks an area that is open. A yellow diamond marks an area that is closed or limited. Each symbol also has a number or letter that matches the list of locations.","A square means that we are inside the fence. A triangle means that we are pretending to be on holiday. A diamond means that it depends on the time of day."),
 ("Position","Symbols show the general area and not the exact entrance. Visitors should follow the signs on the road and should not rely on this map for directions.","Symbols show where each site was when the map was drawn. This is close enough for all but one of them."),
 ("Boundaries","State lines are based on public census data. The boundaries of Department land are not shown because they are too small to see at this scale.","The boundaries are not shown. At this scale they would be too small to see, apart from Harrow Basin, which would be too large."),
-("Updates","Survey and Mapping reviews this map whenever a notice is issued. The date of the last review is at the bottom of the page.","Survey and Mapping reviews this map whenever a notice is issued. Corrections in pencil are accepted without discussion."),
+("Updates","Survey and Mapping reviews this map whenever a notice is issued. The date of the last review is at the bottom of the page.","Survey and Mapping reviews this map whenever a notice is issued. Corrections should be sent in writing, with a grid reference."),
 ]
 VISIT=[
 ("Check the notices","Conditions can change at short notice. Read the <a href=\"notices.html\">current notices</a> on the day you travel, and follow the signs when you arrive.","Conditions can change while they are being read. Read the <a href=\"notices.html\">current alerts</a> twice. If the second reading is different, do not go."),
@@ -23,7 +23,7 @@ VISIT=[
 ("Tell someone your route","Let someone know where you are going, how many people are with you and when you expect to return.","Let someone know how many of you there are. If they disagree when you get back, believe them."),
 ("Prepare for the conditions","Bring water, warm clothing and a light. Many of these areas are remote and have no staff on site.","Bring water, warm clothing and a light, and a chair if you are staying. Do not bring a tape measure."),
 ("Report anything unusual","Use the <a href=\"report.html\">report form</a>, and include the time and the nearest signpost if you can.","Direct visitors to the <a href=\"report.html\">report form</a> and thank them. Do not agree with them.")]
-# Shown as a table under the map: public status, cleared status. The lakebed must stay cleared only.
+# Shown in the list under the map: public status, cleared status. The lakebed must stay cleared only.
 STATUS={"harrow":("Closed","Contained"),"lantern":("Lower level closed","Contained"),"cold-ferry":("Closed to aircraft","Contained"),"saint-orrin":("Open in daylight","Restricted"),"lakebed":(None,"Recovery site"),"pell-harbor":("Open","Under observation"),"station-island":("Open after noon","Under observation"),"bitter-fork":("Open","Under observation"),"marrow-swamp":("Open","Under observation"),"section-40":("Open","Under observation")}
 T=lambda s:20 if s=="watch" else 11
 def body(v):
@@ -37,7 +37,15 @@ def body(v):
           <circle class="hit" r="54"/><circle class="ring" r="43"/>{pub}<g class="int">{SH[c]}<text class="on-{c}" y="{T(c)}">{LABEL(i)}</text></g>
         </g>'''
     key=lambda s,t:f'<li><svg viewBox="-36 -36 72 72" aria-hidden="true">{SH[s]}</svg>{t}</li>'
-    btn="".join(f'\n        <button type="button" data-site="{k}" aria-pressed="false"{"" if p else " class=\"int\""}>{LABEL(i)}. {n}</button>' for i,(k,n,s,p,c) in enumerate(SITES,1))
+    mark=lambda s,i:f'<svg viewBox="-36 -36 72 72" aria-hidden="true">{SH[s]}<text class="on-{s}" y="{T(s)}">{LABEL(i)}</text></svg>'
+    row=lambda i,k,n,s,p,c:f'''
+          <li{"" if p else ' class="int"'}><button type="button" data-site="{k}" aria-pressed="false">{f'<span class="pub">{mark(p,i)}</span>' if p else ""}<span class="int">{mark(c,i)}</span><span><b>{n}</b> <span class="meta">{s}. {v(*STATUS[k]) if p else STATUS[k][1]}</span></span></button></li>'''
+    group=lambda pub,cl,rng:f'''
+        <div>
+          <h2>{v(pub,cl)}</h2>
+          <ul>{"".join(row(i,*x) for i,x in enumerate(SITES,1) if i in rng)}
+          </ul>
+        </div>'''
     a,b=G["pts"]["lakebed"],G["pts"]["saint-orrin"]
     return f'''
 <section class="pagehead">
@@ -49,7 +57,7 @@ def body(v):
 <section>
   <div class="wrap map-wrap">
     <div>
-      <svg class="map-svg" viewBox="0 0 975 610" role="group" aria-label="Map of the United States with Department locations">
+      <svg class="map-svg" id="map" viewBox="0 0 975 610" role="group" aria-label="Map of the United States with Department locations">
         <path class="map-land" d="{G["land"]}"/>
         <path class="map-lines" d="{G["lines"]}"/>
         <path class="map-bearing int" d="M{a[0]} {a[1]}L{b[0]} {b[1]}"/>{pins}
@@ -57,10 +65,10 @@ def body(v):
       <ul class="map-legend pub">{key("open","Open")}{key("closed","Closed or limited")}</ul>
       <ul class="map-legend int">{key("closed","Restricted")}{key("active","Active containment")}{key("watch","Under observation")}{key("recovery","Recovery site")}</ul>
       <p class="meta int">Dashed line indicates the bearing of Item 88-014 since October 2003.</p>
-      <div class="map-list" role="group" aria-label="Locations">{btn}
+      <div class="map-list" id="locations">{group("Closures and advisories","Under Department control",range(1,6))}{group("Open to visitors","Under observation",range(6,11))}
       </div>
     </div>
-    <div class="panel" aria-live="polite">
+    <div class="panel" id="map-panel" aria-live="polite">
       <p class="meta" id="map-state"></p>
       <h2 id="map-title"></h2>
       <p class="status" id="map-status"></p>
@@ -68,6 +76,7 @@ def body(v):
       <dl class="facts" id="map-facts"></dl>
       <p id="map-link"></p>
       <p><a href="#visit">{v("Directions, parking and what to bring","Directions, parking and what to expect")}</a></p>
+      <p class="map-back"><a href="#map">Back to the map</a></p>
     </div>
   </div>
 </section>
@@ -76,12 +85,6 @@ def body(v):
     <h2 id="visit"><span id="visit-title"></span>: {v("visitor details","details for personnel")}</h2>
     <p>{v("Details change with the location selected above. Distances and times are approximate. Check the <a href=\"notices.html\">notices</a> before you travel.","Details change with the location selected above, and sometimes on their own. Distances are correct for the way in.")}</p>
     <ul class="rows" id="map-visit"></ul>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <h2 id="locations">{v("All locations","All sites")}</h2>
-    <table class="maptable"><thead><tr><th scope="col">Location</th><th scope="col">State</th><th scope="col">Status</th></tr></thead><tbody>{"".join(f'<tr{"" if p else " class=int"}><th scope="row">{LABEL(i)}. {n}</th><td>{s}</td><td>{v(*STATUS[k]) if p else STATUS[k][1]}</td></tr>' for i,(k,n,s,p,c) in enumerate(SITES,1))}</tbody></table>
   </div>
 </section>
 <section>

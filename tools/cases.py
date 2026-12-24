@@ -260,7 +260,7 @@ EXHIBITS={
 ],
 "station-island":[
  ("Lake charts, 1841 to 1955", "Six printed charts of the area, which show the island in slightly different positions.", "Four show the island in four places, and two show open water. All six are correct. None of them gives the time of day."),
- ("Card from the landing post", "A printed card listing boat times. Withheld because it is out of date.", "A timetable with twelve stops, of which we are the seventh. None of the other names is on any map. Beside the fifth, there is a note in pencil: lovely, but bring a coat."),
+ ("Card from the landing post", "A printed card listing boat times. Withheld because it is out of date.", "A timetable with twelve stops, of which we are the seventh. None of the other names is on any map. Beside the fifth, there is a note in blue ink: lovely, but bring a coat."),
  ("Teacup and saucer", "White china with a blue rim, taken in error in 1956 and kept in storage.", "It was meant to be returned, but at the next visit the crew was handed the matching spoon. The cup is warm every day at noon."),
  ("Pair of work boots", "Issued to a technician in 1956 and kept as an example of standard equipment.", "The salt on them is sea salt, and the nearest sea is more than 700 miles away. There is also sand in the left one. It is of a kind that is found on no beach we have asked."),
  ("Photograph from the boat", "One print, showing fog. Withheld because of poor image quality.", "Taken at 4:50 a.m. on June 13, as the island left. It is perfectly sharp. It shows the far shore, some birds and, on the water, the reflection of a house."),

@@ -43,7 +43,7 @@ AUTHORITY=[
 ("State and private land","On other land, the Department acts only at the invitation of the owner or a local authority. It may offer advice, signs and temporary fencing.",
  "On other land, the Department must be invited. It arrives with a letter of invitation already typed. In eleven cases the land was bought, and in one case it was found to have been ours since before it was a state."),
 ("Caves and underground areas","The Department inspects natural caves on federal land. Mines, tunnels and water systems are the responsibility of other agencies.",
- "The Department is responsible for everything beneath federal land, to any depth. A limit was proposed in 1974 and withdrawn a week later, when it was no longer deep enough."),
+ "The Department is responsible for everything beneath federal land, to any depth. A limit was proposed once, at 500 feet. The committee could not agree on where to measure from."),
 ("Airspace","Flight restrictions over managed areas, which protect wildlife from noise, are requested by the Department and published in <a href=\"notices.html\">Notices</a>.",
  "Anything above federal land belongs to S.W.O.R.D. until it stops moving. The object at Cold Ferry has not moved since 1951 and is therefore ours."),
 ]

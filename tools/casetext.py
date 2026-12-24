@@ -78,7 +78,7 @@ def detail(v,R): return {
   ("1951","A seasonal observer is assigned to the refuge to record weather and bird activity, and the post has been filled every year since.","S.H.I.E.L.D. asks to borrow the object. Its truck is returned with a knot in it. See the <a href=\"interagency.html#cold-ferry\">interagency letters</a>."),
   ("1958","New standards for rope and cable are introduced and apply to all survey crews.","Edith Sorrel invents a knot and teaches it to her crew. Thomas Akana recognizes it, and says nothing about it for sixteen years."),
   ("1986","The observer’s hut is rebuilt with better insulation and a new stove.","The hut is moved ten feet to the east. When the observer goes out the next morning, the object is still directly overhead."),
-  ("2018","Observations continue without interruption.","The observer vanishes. The daily report for that day is filed anyway, identical to all the others except that it is in pencil."),
+  ("2018","Observations continue without interruption.","The observer vanishes. The daily report for that day is filed anyway, identical to all the others. It was also on time."),
   ("2026","The flight restriction is renewed for a further year. See <a href=\"notices.html#n-2026-11\">notice 2026-11</a>.","On the 75th anniversary, both cables are found coiled and tied, in locked storage, in two different buildings. See <a href=\"notices.html#n-2026-11\">alert 2026-11</a>."),
  ],
  rules_title=("Visiting Cold Ferry","Instructions for the observer"),

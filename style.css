@@ -159,10 +159,19 @@ footer strong{color:#fff}
 .map-legend{list-style:none;padding:0;margin:1rem 0;display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;font-size:.95rem}
 .map-legend li{display:flex;align-items:center;gap:.45rem}
 .map-legend svg{width:1.4rem;height:1.4rem}
-.map-list{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
-.map-list button{font:inherit;font-weight:600;font-size:.95rem;min-height:44px;background:var(--page);color:var(--text);border:1px solid var(--muted);border-radius:4px;padding:.4rem .8rem;cursor:pointer}
-.map-list button:hover{border-color:var(--link)}
-.map-list button[aria-pressed=true]{background:var(--button);color:var(--button-text);border-color:var(--button)}
+.map-list{display:grid;gap:1.5rem 2rem;margin-top:1.5rem;scroll-margin-top:1rem}
+@media(min-width:40rem){.map-list{grid-template-columns:1fr 1fr}}
+.map-list h2{font-size:1.06rem;margin:0;padding-bottom:.5rem;border-bottom:2px solid var(--text)}
+.map-list ul{list-style:none;margin:0;padding:0}
+.map-list li{border-bottom:1px solid var(--line)}
+.map-list button{display:flex;align-items:center;gap:.75rem;width:100%;min-height:52px;font:inherit;text-align:left;color:var(--text);background:none;border:0;padding:.5rem .4rem;cursor:pointer}
+.map-list svg{display:block;width:1.9rem;height:1.9rem;flex:none}
+.map-list svg text{font:800 32px "Public Sans",sans-serif;text-anchor:middle;fill:#fff}
+.map-list svg .on-closed{fill:#17212b}
+.map-list b{display:block;color:var(--link);text-decoration:underline;text-underline-offset:.18em}
+.map-list button:hover b{text-decoration-thickness:2px}
+.map-list button[aria-pressed=true]{background:var(--panel);box-shadow:inset 4px 0 0 var(--button)}
+.map-list button[aria-pressed=true]>span:not(:last-child){margin-left:.4rem}
 
 /* Clearance label and form details */
 .clearance{margin:0;max-width:none;background:var(--panel);border-bottom:1px solid var(--line);color:var(--muted);font-size:.875rem;font-weight:600;padding-block:.4rem}
@@ -461,3 +470,12 @@ html:not(.js) .nudge{display:none}
 .folded .doc summary{padding:.75rem 0}
 .folded .doc p{margin:0;max-width:66ch}
 .folded .year{display:inline-block;min-width:3.25rem;color:var(--muted);font-variant-numeric:tabular-nums}
+
+/* Closures map: larger symbols on phones, and a way back up from the details */
+.map-svg{overflow:visible;scroll-margin-top:1rem}
+#map-panel{scroll-margin-top:1rem}
+.map-back{display:none}
+@media(max-width:51.99rem){
+  .map-back{display:block}
+  .map-pin>:not(.hit){transform:scale(1.45)}
+}

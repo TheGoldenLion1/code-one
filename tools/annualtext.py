@@ -74,7 +74,7 @@ RECOVERED=[
 ("September","Oregon","Winter coat","Found on a fence post. The coat has been cleaned, repaired and placed in storage, and no name was found inside.","It fits everyone who has tried it on, and has been a different length each time. Staff have been told to stop trying it on."),
 ("November","Vermont","Upright piano","Found beside a frozen pond. The piano is being dried slowly to protect the wood.","It was not beside the pond. It was in the middle, on ice one inch thick, and it was in tune. The ice gave way when we had carried it to the bank."),
 ]
-EXTRA=("December","No state recorded","The eighth","","There is an eighth. It has a number, a room of its own and a label, which is in pencil. The room locks from the inside, and has been locked.")
+EXTRA=("December","No state recorded","The eighth","","There is an eighth. It has a number, a room of its own and a label. The form number on the label is not one that we use. The room locks from the inside, and has been locked.")
 # label, 2025, 2026
 COMPARE=[("Reports received","1,187","1,204"),("Records requests","151","164"),("Public notices","17","24"),("Case files available","6","11"),("Objects in storage","412","419"),("Employees","234","235")]
 COMPARE_TEXT=("Demand for the Department’s services rose slightly in 2026. The increase in records requests followed the renewal of several long-running closures. The number of employees rose by one, following the appointment of an additional ranger in Field Operations.","Everything went up. The Department does not advertise, so people must be finding out for themselves. The new employee is a ranger, who was told the truth on the first day, nodded and asked where the kettle was.")
@@ -92,7 +92,7 @@ METHOD=[
 ("Collection","Each office sends its figures to Public Information in the first week of December. Figures are taken from daily logs, inspection records and payroll.","Each office sends in its figures and is not told what the others have said. This was introduced to prevent mistakes and has instead ruled them out."),
 ("Checking","A member of staff who did not prepare the figures checks each table. Differences are discussed with the office concerned and corrected before publication.","Every table is checked three times, by three people, who get three answers. The average is off by one."),
 ("Counting objects","Stored objects are counted by hand on one day in December by two people, who count separately and then compare their totals.","Two people count the rooms from opposite ends of the building. Both get 420. Each of them remembers passing the other in the middle, at different times."),
-("Approval","The report is approved by the Director and added to the Reading Room before the end of the year.","The Director reads it alone. This year she approved it on the first reading, asked for the pencil column to be left in, and asked how it ends."),
+("Approval","The report is approved by the Director and added to the Reading Room before the end of the year.","The Director reads it alone. This year she approved it on the first reading, asked for a larger typeface, and asked how it ends."),
 ]
 REQUESTS=[
 ("The Department received 164 requests for records and responded to all of them. In 71 cases no matching record was found, 58 records are being reviewed for release, 34 could not be released and one was referred to the Director.","The Department received 164 requests for records and denied 163. The last one is for a file on Edith Sorrel, in her handwriting. It has been with the Director since it arrived."),

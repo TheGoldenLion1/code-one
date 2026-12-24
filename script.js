@@ -331,12 +331,18 @@ function selectMapSite(id) {
     ? `<a class="button" href="${site.file}">Open the case file</a>`
     : both(["No records have been released for this location.", "File held by Field Operations. Not for release."]);
 }
+// On a phone the details are below the list, so choosing a location moves down to them.
+function pickMapSite(id) {
+  selectMapSite(id);
+  const panel = document.querySelector("#map-panel");
+  if (panel.getBoundingClientRect().top > innerHeight * .6) panel.scrollIntoView();
+}
 document.querySelectorAll("[data-site]").forEach(el => {
-  el.addEventListener("click", () => selectMapSite(el.dataset.site));
+  el.addEventListener("click", () => pickMapSite(el.dataset.site));
   if (el.tagName !== "BUTTON") el.addEventListener("keydown", event => {
     if (event.key !== "Enter" && event.key !== " ") return;
     event.preventDefault();
-    selectMapSite(el.dataset.site);
+    pickMapSite(el.dataset.site);
   });
 });
 viewButton.addEventListener("click", () => selectMapSite(mapChoice));
