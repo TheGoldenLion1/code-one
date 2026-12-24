@@ -239,6 +239,14 @@ const mapSites = {
     facts: [["Access", "On foot", "On foot. Outside the inner fence"], ["Hours", "Daylight", "It has rung at all hours"], ["Facilities", "None", "No telephone. This has been checked"],
       ["Last inspected", "November 6, 2026", "November 6. Dial tone present"], ["First recorded", "1979", "1979"]]
   },
+  "hollis-gap": {
+    title: "Hollis Gap", state: "Pennsylvania", file: "case-hollis-gap.html",
+    status: ["Open", "Under observation. No train due."],
+    desc: ["A level walking path along eleven miles of former railroad, with a preserved station from 1889. The waiting room is closed for repairs, but visitors may walk along the platform.",
+      "The station closed in 1957. One passenger is still in the waiting room, with a valid ticket for the 9:55. There is no 9:55, and there is no track."],
+    facts: [["Access", "All year, from either end of the path", "All year. Knock first"], ["Hours", "Sunrise to sunset", "9:00 to 10:15 p.m., in the cap"], ["Facilities", "Parking, benches, restrooms", "Stove, bench, coffee"],
+      ["Last inspected", "October 6, 2026", "Last night. Delayed"], ["First recorded", "1957", "1957"]]
+  },
   "tamsen-ridge": {
     title: "Tamsen Ridge", state: "Washington", file: "case-tamsen-ridge.html",
     status: ["Open", "Under observation. Report at 6:00 p.m."],
@@ -336,6 +344,13 @@ const mapVisits = {
     ["Open, level grassland with no marked trails. A small area in the center is fenced to protect new grass. Cattle are often present from April to November.", "Grass, sky and a fence around nothing. Inside, there is a circle of greener grass about as wide as a well. It was not there last year."],
     ["May and June, when the grassland is in flower. There is no shade, and storms can arrive quickly in summer.", "It is a good place to be on a quiet evening. The cattle seem to think so. They stand in a ring, facing inward, and listen."],
     ["Water, sun protection and long trousers. Dogs must be kept on a leash when cattle are present.", "Today’s date, written down. You may be asked for it, and it is easy to forget when you are surprised."]
+  ],
+  "hollis-gap": [
+    ["The station is at the end of a paved road, three miles from the state highway. The other end of the path is in the next town and is signed from the main street.", "Take the road to the station. There is a sign for the railroad on the highway. It has been taken down twice, and the passenger was sorry to hear it."],
+    ["Free parking for thirty vehicles beside the station, and ten more at the far end of the path.", "Thirty spaces. Leave the one nearest the platform free, in case a person is being met."],
+    ["A wide, level path through forest, two iron bridges and a small station with its original ticket window. A display on railroad history can be seen through the window.", "The display will look up and nod. Nod back. If a visitor asks how it is done, say that it is a volunteer."],
+    ["Early to mid-October for fall color. Weekday mornings are the quietest.", "Any evening, before 9:55. On November 2, bring a second ranger and stay off the path."],
+    ["Comfortable shoes, water and a light jacket, as the valley can be cool. Bicycles are welcome.", "Coffee and something to read. The passenger will ask about your family, and will remember what you said."]
   ],
   "tamsen-ridge": [
     ["The trailhead is at the end of a paved forest road, about twenty miles from the nearest town. The trail climbs 1,900 feet in three miles and is well marked.", "Follow the forest road to the end. If the crew at the gate is putting on waterproofs under a clear sky, do the same."],

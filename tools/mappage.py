@@ -3,9 +3,10 @@ G=json.load(open(os.path.dirname(__file__)+"/map.json"))
 SH={"open":'<circle class="mark open" r="25"/>',"closed":'<path class="mark closed" d="M0-33L33 0L0 33L-33 0Z"/>',"active":'<rect class="mark active" x="-24" y="-24" width="48" height="48"/>',"watch":'<path class="mark watch" d="M0-34L34 26H-34Z"/>',"recovery":'<path class="mark recovery" d="M-15-28H15L30 0L15 28H-15L-30 0Z"/>'}
 SITES=[("harrow","Harrow Basin","Wyoming","closed","active"),("lantern","Lantern Caves","New Mexico","closed","active"),("cold-ferry","Cold Ferry","Alaska","closed","active"),("saint-orrin","Saint Orrin","Utah","open","closed"),("lakebed","Dry lakebed","Nevada",None,"recovery"),
  ("pell-harbor","Pell Harbor","Maine","open","watch"),("station-island","Station Island","Michigan","open","watch"),("bitter-fork","Bitter Fork Trail","West Virginia","open","watch"),("marrow-swamp","Marrow Swamp","Georgia","open","watch"),("section-40","Section 40","Kansas","open","watch"),
- ("tamsen-ridge","Tamsen Ridge","Washington","open","watch"),("quill-flat","Quill Flat","Texas","open","watch"),("lake-ansel","Lake Ansel","Minnesota","open","watch")]
+ ("tamsen-ridge","Tamsen Ridge","Washington","open","watch"),("quill-flat","Quill Flat","Texas","open","watch"),("lake-ansel","Lake Ansel","Minnesota","open","watch"),("hollis-gap","Hollis Gap","Pennsylvania","open","watch")]
+# There is no letter I, because it looks like the number 1. The next letter is K.
 # Closures are numbered. Places under observation use letters, so the public map never shows a gap where Nevada is.
-LABEL=lambda i:str(i) if i<6 else "ABCDEFGH"[i-6]
+LABEL=lambda i:str(i) if i<6 else "ABCDEFGHJ"[i-6]
 CLASSES=[
 ("Open","Visitors are welcome during posted hours. The area is inspected at least once a year, and only ordinary care is needed, as on any public land.","Nothing has happened here, or at least nothing that visitors have noticed. There are fewer of these every year."),
 ("Closed or limited","Some or all of the area is restricted for safety, maintenance or wildlife protection. The reason and the review date are given in <a href=\"notices.html\">Notices</a>.","The site is contained. What is here cannot be moved, so we stay. It is not expected to improve."),
@@ -13,7 +14,7 @@ CLASSES=[
 ("Recovery site","","Something was found here and taken away, and the place is empty now. It is checked on the map and not in person."),
 ]
 READ=[
-("Symbols","A green circle marks an area that is open. A yellow diamond marks an area that is closed or limited. Each symbol also has a number or letter that matches the list of locations.","A square means that we are inside the fence. A triangle means that we are pretending to be on holiday. A diamond means that it depends on the time of day."),
+("Symbols","A green circle marks an area that is open. A yellow diamond marks an area that is closed or limited. Each symbol also has a number or letter that matches the list of locations. The letter I is not used, because it can be mistaken for the number 1.","A square means that we are inside the fence. A triangle means that we are pretending to be on holiday. A diamond means that it depends on the time of day."),
 ("Position","Symbols show the general area and not the exact entrance. Visitors should follow the signs on the road and should not rely on this map for directions.","Symbols show where each site was when the map was drawn. This is close enough for all but one of them."),
 ("Boundaries","State lines are based on public census data. The boundaries of Department land are not shown because they are too small to see at this scale.","The boundaries are not shown. At this scale they would be too small to see, apart from Harrow Basin, which would be too large."),
 ("Updates","Survey and Mapping reviews this map whenever a notice is issued. The date of the last review is at the bottom of the page.","Survey and Mapping reviews this map whenever a notice is issued. Corrections should be sent in writing, with a grid reference."),
@@ -25,7 +26,7 @@ VISIT=[
 ("Prepare for the conditions","Bring water, warm clothing and a light. Many of these areas are remote and have no staff on site.","Bring water, warm clothing and a light, and a chair if you are staying. Do not bring a tape measure."),
 ("Report anything unusual","Use the <a href=\"report.html\">report form</a>, and include the time and the nearest signpost if you can.","Direct visitors to the <a href=\"report.html\">report form</a> and thank them. Do not agree with them.")]
 # Shown in the list under the map: public status, cleared status. The lakebed must stay cleared only.
-STATUS={"harrow":("Closed","Contained"),"lantern":("Lower level closed","Contained"),"cold-ferry":("Closed to aircraft","Contained"),"saint-orrin":("Open in daylight","Restricted"),"lakebed":(None,"Recovery site"),"pell-harbor":("Open","Under observation"),"station-island":("Open after noon","Under observation"),"bitter-fork":("Open","Under observation"),"marrow-swamp":("Open","Under observation"),"section-40":("Open","Under observation"),"tamsen-ridge":("Open","Under observation"),"quill-flat":("Open","Under observation"),"lake-ansel":("Open, stay off the ice","Under observation")}
+STATUS={"harrow":("Closed","Contained"),"lantern":("Lower level closed","Contained"),"cold-ferry":("Closed to aircraft","Contained"),"saint-orrin":("Open in daylight","Restricted"),"lakebed":(None,"Recovery site"),"pell-harbor":("Open","Under observation"),"station-island":("Open after noon","Under observation"),"bitter-fork":("Open","Under observation"),"marrow-swamp":("Open","Under observation"),"section-40":("Open","Under observation"),"hollis-gap":("Open","Under observation"),"tamsen-ridge":("Open","Under observation"),"quill-flat":("Open","Under observation"),"lake-ansel":("Open, stay off the ice","Under observation")}
 T=lambda s:20 if s=="watch" else 11
 def body(v):
     table=lambda rows:"".join(f"<li><h3>{a}</h3><p>{v(p,i)}</p></li>" for a,p,i in rows)

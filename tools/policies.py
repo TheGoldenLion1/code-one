@@ -45,6 +45,7 @@ REVIEWED={
 "records":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. Interesting parts removed."),
 "report":("December 21, 2026","Public Information","Page last reviewed December 21, 2026, by J. Whitlock. Three reports arrived before the page was opened."),
 "case-bitter-fork":("December 14, 2026","Survey and Mapping","Page last reviewed December 23, 2026, by T. Hadley, who believes that it is still the 21st."),
+"case-hollis-gap":("December 17, 2026","Field Operations","Page last reviewed December 22, 2026, by R. Dufresne, between 9:40 and 9:55 p.m."),
 "case-tamsen-ridge":("December 18, 2026","Field Operations","Page last reviewed December 24, 2026, by R. Dufresne, in light rain, as expected."),
 "case-quill-flat":("December 17, 2026","Survey and Mapping","Page last reviewed December 24, 2026, by W. Bexley. The marker did not require any changes."),
 "case-lake-ansel":("December 18, 2026","Field Operations","Page last reviewed December 24, 2026, by R. Dufresne, from the shore."),
