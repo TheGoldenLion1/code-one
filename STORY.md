@@ -94,7 +94,7 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
   In the cleared view every table is off by exactly one. Amory suspects the difference is Edith.
   It was off by one in 2025 as well. It is the same one.
 - 2025 figures: 1,187 reports, 151 requests, 17 notices, 412 objects, 234 employees.
-- Seven objects were recovered in 2026: a chair, a pocket watch, a garden gate, a rowing boat, a mailbox, a winter coat and a piano.
+- Seven objects were recovered in 2026: a chair, a pocket watch, a garden gate, a rowboat, a mailbox, a winter coat and a piano.
   An eighth is in storage. Nobody recovered it, and its room is locked from the inside.
 - A 2027 annual report is already in the archive. It is one page long, and its tables add up.
 
@@ -171,7 +171,7 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - Dufresne has asked to be at the Harrow Basin fence on March 9, 2027. Amory has not replied.
 - At Lantern Caves, somebody occasionally pulls Edith's line very gently and is pulled back just as gently.
 - The Cold Ferry post has been handed from observer to observer since 1951. Each leaves a letter: bring a chair.
-- Payroll prints 236 pay slips for 235 employees, and the last one is collected.
+- Payroll prints 236 pay stubs for 235 employees, and the last one is collected.
 - Pencil use in the survey archive has been rising since December 14, when the countdown began.
 - An early Lantern Caves map showed a staircase that does not exist. A bridge appears at Saint Orrin after dark.
 - The equipment reminder sent to Edith each May came back in 2016, initialed.

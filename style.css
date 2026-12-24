@@ -484,3 +484,29 @@ html:not(.js) .nudge{display:none}
 .rules .doc summary b{font-size:1rem}
 .folded .month{min-width:6.25rem}
 @media(max-width:39.99rem){.folded .month{display:block}}
+
+/* Paper: black text on white, with the seal and the fan fiction notices. No menus or buttons */
+@media print{
+  html,html[data-view=cleared]{color-scheme:light;--page:#fff;--panel:#fff;--text:#000;--muted:#333;--line:#999;--link:#000;--accent:#000;--field:#fff}
+  body{font-size:10.5pt}
+  .sitesearch,.view,.menu,.mainnav,.toc,.directory,.policies,.backtotop,.simplified,.greeting,.filters,.pager,.map-back,.officehead img,.hero img,.hero .button,.skip,footer img,#report{display:none!important}
+  .notice,.mast,.hero,.pagehead,.officehead,.clearance,footer,[data-view=cleared] :is(.officehead,.clearance,.countdown){background:none!important;color:#000!important;border-color:#000!important}
+  .notice{border-bottom:1px solid #000}
+  .notice u{display:none}
+  :is(.brand,.hero,.pagehead,.clearance,footer,.identity) :is(*){color:#000!important}
+  .brand{color:#000}
+  .mast .wrap,footer{padding-block:.75rem}
+  .officehead .wrap,.hero .wrap{display:block}
+  .pagehead,.hero{border-top:2px solid #000!important;border-bottom:2px solid #000!important}
+  section{padding-block:1rem}
+  .office{display:block}
+  .panel,.doc>div{border:1px solid #999;padding:.75rem 1rem;margin-block:1rem}
+  .doc summary{list-style:none;margin-left:0}
+  .marking,.marking p,[data-view=cleared] .marking p:first-child,.status,.tag,[data-view=cleared] :is(p.status,.tag.on){background:none!important;color:#000!important;border-color:#000!important}
+  th,td{background:none!important;color:#000!important}
+  .bar,.map-pin,.map-land{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .bar{-webkit-text-security:square}
+  h1,h2,h3,summary{break-after:avoid}
+  tr,.facts div,.glance,.timeline>li{break-inside:avoid}
+  .office-main,.office-main>*{break-before:auto}
+}

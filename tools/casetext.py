@@ -88,7 +88,7 @@ def detail(v,R): return {
   ("Wildlife","Wildlife must not be fed or approached. Because bears are active from May to October, visitors should travel in groups and store all food in sealed containers.","Leaving","Your replacement will arrive on the same boat that takes you home, so write the letter the night before. Do not frighten them. Mention the stove."),
  ]),
 "bitter-fork":dict(
- told="In October 1953, before Bitter Fork Trail was opened to the public, six inspectors measured it with wheels on the same morning, and each recorded a different distance. The differences were attributed to worn equipment, and the trail was given a published length of eight miles, there and back.</p><p>The trail is open all year. Visitors should allow about four hours for the walk, and a little longer in autumn.",
+ told="In October 1953, before Bitter Fork Trail was opened to the public, six inspectors measured it with wheels on the same morning, and each recorded a different distance. The differences were attributed to worn equipment, and the trail was given a published length of eight miles, there and back.</p><p>The trail is open all year. Visitors should allow about four hours for the walk, and a little longer in the fall.",
  found="The trail is four miles long on the way in and six on the way out, and the wheels that measured it were accurate. Six people walked it on the same morning. They returned over three days, and one of them came back before setting out.</p><p>Everyone who has gone in has come out again, in good health and usually hungry. The Department has marked the trail and stopped measuring it.",
  background=[
   ("The trail follows a stream through hardwood forest. It was cleared in the 1930s and was overgrown by the time the Department took it over. An inspection was needed before signs could be ordered and a map printed.",
@@ -96,7 +96,7 @@ def detail(v,R): return {
   ("The original report was damaged by damp and could not be released until it had been repaired. The repair was completed in December 2026.",
    "The report was under review for seventy-three years, and damp had nothing to do with it. Each time that it was sent for approval, it came back dated the day that it had left."),
  ],
- more=["The weather is cool and dry, and the trail is clear.","The inspector rests for ten minutes before turning back.","The remaining inspectors are expected within the hour.","The inspector is given a hot meal and a lift home.","All six inspectors are now accounted for, and the inspection is declared complete.","A single map, based on all six, is prepared for visitors.","The first visitors arrive the following weekend."],
+ more=["The weather is cool and dry, and the trail is clear.","The inspector rests for ten minutes before turning back.","The remaining inspectors are expected within the hour.","The inspector is given a hot meal and a ride home.","All six inspectors are now accounted for, and the inspection is declared complete.","A single map, based on all six, is prepared for visitors.","The first visitors arrive the following weekend."],
  readings_title=("Time taken by each inspector","Time taken by each inspector"),readings_cols=("Inspector","Time taken"),
  readings=[("First","About four hours","4 hours"),("Second","About four hours","9 hours"),("Third","About four hours","1 day"),("Fourth","About four hours","2 days"),("Fifth","About four hours","Minus 10 minutes"),("Sixth, E. Sorrel","About four hours","4 hours")],
  readings_note=("Note: Times are approximate and include a short rest.","Note: Measured in the parking area. By their own watches, all six took exactly four hours. The fifth inspector has asked to be paid for the ten minutes."),
@@ -114,7 +114,7 @@ def detail(v,R): return {
  rules_title=("Visiting Bitter Fork Trail","Instructions for personnel"),
  rules=[
   ("Before you set out","Visitors should start before noon, carry water, a light and warm clothing, and tell a friend or relative when they expect to return. The trail is of moderate difficulty and includes several stream crossings.","Before you set out","Tell a colleague when you expect to be back, and include the date. Eat first. Leave a note in the car, addressed to yourself."),
-  ("On the trail","Follow the signs at each junction and take particular care at stream crossings, which can be slippery after rain. In autumn, fallen leaves may hide the path.","On the trail","Do not measure it, time it or count your steps. If you meet the same hiker twice, say good afternoon twice. It costs nothing, and it seems to help."),
+  ("On the trail","Follow the signs at each junction and take particular care at stream crossings, which can be slippery after rain. In the fall, leaves may hide the path.","On the trail","Do not measure it, time it or count your steps. If you meet the same hiker twice, say good afternoon twice. It costs nothing, and it seems to help."),
   ("The return walk","Allow extra time for the return, as the path is slightly uphill in places and it becomes dark earlier under the trees.","The staircase","It is not ours. Do not climb it, and do not carve your name on it. If you find that you are already on it, keep to the right."),
  ]),
 "station-island":dict(
@@ -123,7 +123,7 @@ def detail(v,R): return {
  background=[
   ("Station Island is about half a mile long and is covered with birch and pine. It has appeared on lake charts since 1841, in a slightly different position on each. The Department was asked to survey it so that an accurate chart could be printed.",
    "Every chart was accurate on the day that it was drawn. Four mapmakers put the island in four different places, while two others marked open water and wrote complaints about the first four. The complaints are filed together. Both were written before noon."),
-  ("There is one house on the island, near the landing, with a garden and a small jetty. A picnic area nearby is available for visitors to use.",
+  ("There is one house on the island, near the landing, with a garden and a small dock. A picnic area nearby is available for visitors to use.",
    "There is one house and one resident, whom every crew since 1956 has described in the same way: polite, unhurried, in a gray cardigan with one button that does not match. The resident has never given a name, and seems to assume that we have it."),
  ],
  more=["The position is checked twice against the chart.","The crew takes a bearing and proceeds to the landing.","The crew is offered refreshments and begins to survey the trail.","The boat is anchored about 300 yards from the landing, and the weather is recorded as calm.","The crew completes its work on the following day.","Visitor numbers are low, and no accidents have been reported.","The new chart is printed the following spring."],
@@ -135,7 +135,7 @@ def detail(v,R): return {
   ("The remainder of the statement describes the visitor’s breakfast and is not considered relevant.","And the person from the house is just hanging out laundry! Says good morning. I said, where are we, and they said, “Between,” like that’s an answer, and that we’d be back by twelve, and did I take jam. I had two slices. Can you find out what kind it was? I’ve been to four stores.")],
  since_title=("Site history since 1956","Site record since 1956"),
  since=[
-  ("1957","A corrected chart is printed, and a landing post is installed at the jetty.","The new chart shows the island with a small note beside it: after noon. It is the only honest thing that we have ever printed."),
+  ("1957","A corrected chart is printed, and a landing post is installed at the dock.","The new chart shows the island with a small note beside it: after noon. It is the only honest thing that we have ever printed."),
   ("1975","The trail is repaired, and two picnic tables are added near the landing.","The resident asks after the young surveyor from the first visit, and whether she got where she was going. When the crew does not know what to say, the resident tells them not to worry. It is a long way."),
   ("2018","The island remains open with reduced staffing.","A crew of two lands in the week when half of everyone was gone and finds the table set for more than a hundred. The resident explains that people have been delayed, and that it is best to have things ready."),
   ("2023","Regular inspections resume, and the landing post is repainted.","The extra cups have been put away. All of them had been used."),
@@ -143,7 +143,7 @@ def detail(v,R): return {
  ],
  rules_title=("Visiting Station Island","Instructions for personnel"),
  rules=[
-  ("Landing","Boats may land after noon and should tie up at the jetty, keeping clear of the landing post. Crews should allow extra time in autumn, when fog is most common.","Arriving","Do not wait in the space where the island is going to be. It has always been careful, but it is better not to test it."),
+  ("Landing","Boats may land after noon and should tie up at the dock, keeping clear of the landing post. Crews should allow extra time in the fall, when fog is most common.","Arriving","Do not wait in the space where the island is going to be. It has always been careful, but it is better not to test it."),
   ("Trail and picnic area","The trail, which is about one mile long, returns to the landing. As there is no drinking water on the island, visitors should bring enough for their party and take all litter home.","Tea","Accept the tea. Sit where the cup is. If there is one more cup than there are people in your crew, leave the seat empty and talk as if it were not."),
   ("Leaving","All visitors should return to the mainland before sunset. Camping is no longer permitted because of the changeable weather.","If you oversleep","Stay on the island. Do not swim for the shore, because it is a different one. Help with the washing, and you will be back at noon."),
  ]),
@@ -180,7 +180,7 @@ def detail(v,R): return {
   ("Other places to visit","Similar trails are available at several nearby sites, most of which have free parking, and rangers can suggest routes for all levels of experience.","March 9","All offices will be staffed. Bring nothing with your name on it. If a list is read, it will have to be written down by hand. The writer has not been chosen, although several have offered."),
  ]),
 "pell-harbor":dict(
- told="In the autumn of 1967, several fishing crews reported a light at the former Pell Harbor station, although the tower had been taken down in 1938 and no light has been installed there since. Observers watched from the shore and from the water, and concluded that light from passing vessels was being reflected by wet stone along the harbor wall.</p><p>The station grounds are open all year. The foundation of the original tower has been preserved and can be seen from the harbor path.",
+ told="In the fall of 1967, several fishing crews reported a light at the former Pell Harbor station, although the tower had been taken down in 1938 and no light has been installed there since. Observers watched from the shore and from the water, and concluded that light from passing vessels was being reflected by wet stone along the harbor wall.</p><p>The station grounds are open all year. The foundation of the original tower has been preserved and can be seen from the harbor path.",
  found="The light shines every night from the height of the old lamp room, ninety feet above a foundation with nothing on it, and it keeps the same schedule that the station used before it closed. It can be seen from the shore and from the water. It has never been seen by a person standing underneath it.</p><p>Every ship that has followed it has come in safely. The Department has no reason to stop it and has not found anyone to ask.",
  background=[
   ("Pell Harbor station was built in 1871 to guide fishing boats past a line of rocks at the harbor entrance, and it was operated by five keepers over the following 67 years. It closed in 1938, when a new light on the opposite point made the older station unnecessary.",
@@ -398,7 +398,7 @@ def detail(v,R): return {
  background=[
   ("Saint Orrin Overlook is a viewing area on the rim of a dry valley in southern Utah. It has been open to visitors since the 1950s and is best known for its sunsets. A paved path of 300 feet leads from the parking area to a railing at the edge.",
    "The valley has been dry since before there was anyone to see it, and yet there is an old story about a ferry there. The overlook is named for the saint of people who arrive late. No church has a record of him."),
-  ("In 2003, evening tours were offered on weekends in the autumn. Groups were counted at the ticket desk on the way out and again when they returned.",
+  ("In 2003, evening tours were offered on weekends in the fall. Groups were counted at the ticket desk on the way out and again when they returned.",
    "The tour had run every Saturday for six years, and the guide usually did the counting. That evening the guide was one of the fourteen, and has never been able to say who was counting."),
  ],
  more=["The clerk confirms the total with the tour guide, and the weather is recorded as clear.","Sunset was at 6:55 p.m., and the path is lit by hand lamps.","The clerk writes down the time.","The clerk counts the party twice at the gate.","The box is sealed and sent for review.","The interviews are completed by midnight, and the visitors are taken back to their hotel.","New signs are installed the same week."],

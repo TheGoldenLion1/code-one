@@ -381,7 +381,7 @@ EXHIBITS={
 ],
 "saint-orrin":[
  ("Tickets, 15", "Collected at the exit. All are valid, and one was counted twice.", "Fourteen are from 2003. One is on paper last used in 1974. It has been punched for a return journey."),
- ("Group photograph", "Taken by a member of staff on the morning of the tour. Withheld for privacy.", "It shows fifteen people, although the photographer remembers fourteen. The spaces between them are even, as if there had been no need to move over."),
+ ("Group photograph", "Taken by a staff member on the morning of the tour. Withheld for privacy.", "It shows fifteen people, although the photographer remembers fourteen. The spaces between them are even, as if there had been no need to move over."),
  ("Ticket desk log", "The handwritten record of visitors for the day, which contains a counting error.", "Contains no errors. The clerk’s last note of the evening reads: all back."),
  ("Drawing by the desk clerk", "A sketch of the view from the ticket desk. Not considered relevant.", "A valley with a river, a landing and a small boat with one person in it. The clerk does not remember drawing it."),
  ("Annual survey answers, 2004 to 2026", "A yearly record of visitor satisfaction, in which all responses are positive.", "Twenty-three years of answers from fifteen people. In the first year, one of them did not know how to use a mobile phone. The interviewer thought it was charming."),

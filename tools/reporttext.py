@@ -10,7 +10,7 @@ SEEN=[
 ("person","Person who was not present at the start of the visit","Including a member of your party whom you do not remember inviting"),
 ("weather","Weather limited to a small area","Rain, wind, fog or temperature that did not extend beyond a short distance"),
 ]
-PLACES=["National park","Wildlife refuge","Desert or dry lakebed","Cave or mine","Trail or overlook","Shoreline or lighthouse","Open field","Location not shown on any map"]
+PLACES=["National park","Wildlife refuge","Desert or dry lakebed","Cave","Trail or overlook","Shoreline or lighthouse","Open field","Location not shown on any map"]
 WHEN=[("morning","Morning"),("afternoon","Afternoon"),("evening","Evening"),("night","Night"),("unsure","Not certain")]
 ACTION=[("left","Left the area"),("photo","Took a photograph"),("spoke","Spoke to it, or answered it"),("touched","Touched or moved it"),("returned","Left, then went back")]
 WHAT=[

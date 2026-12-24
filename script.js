@@ -29,6 +29,14 @@ document.querySelectorAll('nav.panel[aria-label="On this page"]').forEach((nav, 
   nav.querySelector("h2").after(button);
 });
 
+// Printing: open folded sections so that nothing is missing on paper, then close them again
+let printed = [];
+addEventListener("beforeprint", () => {
+  printed = [...document.querySelectorAll("details:not([open])")];
+  printed.forEach(d => d.open = true);
+});
+addEventListener("afterprint", () => printed.forEach(d => d.open = false));
+
 // Records: search and filter. Only searches text visible in the current view.
 const search = document.querySelector("#q");
 const kind = document.querySelector("#kind");
@@ -284,7 +292,7 @@ const mapVisits = {
     ["The overlook is at the end of a paved road in southern Utah, about twenty miles from the nearest town. It is marked by brown signs and may be icy in winter.", "Follow the brown signs. After dark there is another sign, which is blue and gives a distance in leagues. Do not follow that one."],
     ["Free parking for thirty vehicles, with two accessible spaces beside the path. The parking area closes at the same time as the overlook.", "Thirty spaces. Park facing the exit. After sunset, personnel stand here, face the vehicles and count."],
     ["A level, paved path of 300 feet leads to a railing with a view across a dry valley. Benches are provided, and most visits last about half an hour.", "A dry valley until sunset. After that there is a river, a bell and a light on the far side. It used to wait for us to wave."],
-    ["Mornings in spring and autumn, when it is cool and the light is clear. Summer afternoons are hot, and there is no shade.", "Mornings. All of the trouble has been in the evening."],
+    ["Mornings in spring and fall, when it is cool and the light is clear. Summer afternoons are hot, and there is no shade.", "Mornings. All of the trouble has been in the evening."],
     ["Water, a hat and sun protection. Tickets should be kept until you leave, as staff may ask to see them.", "A list of everyone in your party, written before you arrive and checked when you leave. Look at your ticket as well. It should be on this year’s paper."]
   ],
   lakebed: [
@@ -303,23 +311,23 @@ const mapVisits = {
   ],
   "station-island": [
     ["By private boat only. The crossing takes about forty minutes in calm weather. Boats should not arrive before noon, when the fog clears.", "By boat, after noon. If you are early, wait at least 300 yards away. It will not be there, and then it will, and the water will not move."],
-    ["Leave vehicles at the marina on the mainland. The island’s jetty has room for four small boats, and visitors may tie up until sunset.", "Room for four boats, and a fifth space that is kept clear. The timetable says that it is for connections."],
+    ["Leave vehicles at the marina on the mainland. The island’s dock has room for four small boats, and visitors may tie up until sunset.", "Room for four boats, and a fifth space that is kept clear. The timetable says that it is for connections."],
     ["A trail of about one mile that passes through birch and pine and returns to the landing. There are picnic tables beside the garden. The only house on the island is private.", "One mile, one house, one resident. You will be asked whether you had a good crossing, and given the right cup."],
-    ["June to early September. Fog is more common in autumn and can last until early afternoon.", "Early afternoon, so that you can finish your tea. It was late once this year. The resident does not expect it to happen again soon."],
+    ["June to early September. Fog is more common in the fall and can last until early afternoon.", "Early afternoon, so that you can finish your tea. It was late once this year. The resident does not expect it to happen again soon."],
     ["Drinking water, warm layers and a current lake chart. Check the weather before you cross, and take all litter home.", "Something for the table. Jam is appreciated. If you mean to stay past dawn, bring a coat, because it depends on the stop."]
   ],
   "bitter-fork": [
     ["The trailhead is signposted from the county road, about nine miles from the nearest town. The last two miles are gravel and are suitable for most vehicles.", "Nine miles from town, and nine miles back. The road behaves. It is only the trail that does not."],
     ["Free parking for fifteen vehicles at the trailhead. Vehicles may not be left overnight.", "Fifteen spaces. If a car has been here for less than three days, do not report it. Leave the engine cold and the note where it is."],
     ["Four miles to the end of the trail and four miles back, through hardwood forest beside a stream. The walk takes about four hours. The surface is uneven, with several crossings.", "Four miles in and six miles out. One staircase, which is not ours. One hiker, who is very polite. All of it takes four hours, according to your own watch."],
-    ["April to June for wildflowers and mid-October for autumn color. Start before noon, because it becomes dark early under the trees.", "Any afternoon. It is reported to be the same one."],
+    ["April to June for wildflowers and mid-October for fall color. Start before noon, because it becomes dark early under the trees.", "Any afternoon. It is reported to be the same one."],
     ["Water, food, a light and sturdy waterproof boots. Phone reception is poor, so carry a paper map.", "Lunch, and eat it before you start. One watch is enough. Do not bring a measuring wheel."]
   ],
   "marrow-swamp": [
     ["The entrance is on the county road, about twelve miles from the nearest town. The gate opens at sunrise and is locked at sunset.", "The gate is locked at sunset. It has never been found open in the morning. Whoever comes out of the swamp waits for us to unlock it, or does not need us to."],
     ["Free parking for twenty vehicles. The spaces nearest the boardwalk are reserved for visitors who need them.", "Nineteen spaces. The other has been taken since November. The car has been locked the whole time, and the driver’s seat is damp."],
     ["A raised boardwalk of half a mile, with handrails and a viewing platform at the end, from which herons and egrets are often seen. Some sections are being replaced this winter.", "A boardwalk with a bench at the end that faces the middle of the swamp. The bench is comfortable. You may find that you have moved over to make room."],
-    ["The first hour after sunrise, when birds are most active. Spring and autumn are cooler and have fewer insects.", "Any day but the first of the month. On the first, give them an hour."],
+    ["The first hour after sunrise, when birds are most active. Spring and fall are cooler and have fewer insects.", "Any day but the first of the month. On the first, give them an hour."],
     ["Shoes with a good grip, insect repellent and binoculars. There is no drinking water on site.", "A clean towel, if it is the last day of the month. Hang it on the hook, and do not feel that you need to stay."]
   ],
   "section-40": [

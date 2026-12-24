@@ -50,6 +50,9 @@ cards or boxes make the site look less official.
 Long sections fold: handbook guidance, the months of the annual report and older notices. Never fold the links at the
 bottom of the page, on any screen: showing them all looks more official. Write times as 6:40 a.m., not 06:40.
 
+Pages print as plain black text on white, with folded sections opened. The print styles are at the end of `style.css`.
+Use American wording: staff member, fall, rowboat, dock.
+
 Keep the fictional website banner and the fan fiction notice on every page.
 If the repository is renamed, update the address in `tools/build.py`.
 

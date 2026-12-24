@@ -89,7 +89,7 @@ dict(no="2026-14",effective="October 2, 2026",ends=('No end date', 'No end date'
 dict(no="2026-13",effective="September 14, 2026",ends=('End of the 2026 boating season', 'End of the 2026 boating season'),area=('Landing, trail and picnic area', 'The island, when present'),approved=('R. Dufresne', 'R. Dufresne'),
  date="September 14, 2026",kind="Hours",office="Field Operations",case="station-island",site="Station Island",
  title=("Station Island: landing hours","Station Island: late arrival"),
- pub="Boats may land at Station Island after noon. Before then, the landing can be difficult to see because of morning fog, which is common on this part of the lake in autumn.",
+ pub="Boats may land at Station Island after noon. Before then, the landing can be difficult to see because of morning fog, which is common on this part of the lake in the fall.",
  int="The island was due at noon and arrived at 12:04 p.m. This is the first time it has been late. The resident apologized and said that it had stopped to let something past.",
  more=("The landing, trail and picnic tables have been inspected. The trail, which is about one mile long, returns to the landing. There is no drinking water on the island.","The inspection crew was offered tea. The resident had put out the right number of cups before the boat could be seen. Asked how long they had lived there, the resident said that it depended on the lake."),
  do=("Check the weather before you cross, and bring water. Return to the mainland before sunset.","Leave before dawn. If you oversleep, stay on the island and be polite. You will be back at noon."),now=False),
