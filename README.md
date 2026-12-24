@@ -43,6 +43,9 @@ from the `main` branch. No installs are needed.
 Every page has two versions of its text: the public story (`class="pub"`) and
 the truth (`class="int"`). In the tools, `v("public", "cleared")` writes both.
 
+Keep the layout plain: lists with thin lines, and no more than one shaded fact box in the side column. Rows of
+cards or boxes make the site look less official.
+
 Keep the fictional website banner and the fan fiction notice on every page.
 If the repository is renamed, update the address in `tools/build.py`.
 

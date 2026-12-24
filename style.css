@@ -391,7 +391,7 @@ p+.letter{margin-top:2.25rem}
 
 
 /* Status labels: green for open, amber for closed or limited */
-p.status,.tag{width:fit-content;border-radius:4px;padding:.2rem .6rem;font-size:.92rem;font-weight:700;line-height:1.45}
+p.status,.tag{width:fit-content;border-radius:2px;padding:.2rem .6rem;font-size:.92rem;font-weight:700;line-height:1.45}
 p.status{margin:.1rem 0 .6rem;background:#f6e3b8;color:#5a3a08}
 p.status.open,.tag.on{background:#d5e8da;color:#174a30}
 .tag{background:var(--panel);color:var(--muted)}
@@ -399,28 +399,27 @@ p.status.open,.tag.on{background:#d5e8da;color:#174a30}
 [data-view=cleared] p.status{background:#3d2c17;color:#f6c98f}
 [data-view=cleared] .tag.on{background:#7d1a14;color:#fff}
 
-/* Cards on the home page */
-.cards{list-style:none;margin:1.5rem 0 0;padding:0;display:grid;gap:1rem}
-.cards>li{background:var(--panel);border-top:3px solid var(--button);border-radius:4px;padding:1.1rem 1.25rem}
-.cards p{margin:.4rem 0 0}
-.cards .meta{margin-top:.1rem}
-@media(min-width:40rem){
-  .cards{grid-template-columns:1fr 1fr}
+/* Home page listings: plain columns with thin lines, no boxes */
+.listing{list-style:none;margin:1.5rem 0 0;padding:0;border-top:2px solid var(--text);display:grid;gap:0 3rem}
+.listing>li{padding:1rem 0;border-bottom:1px solid var(--line)}
+.listing p{margin:.3rem 0 0}
+.offices>li{display:grid;grid-template-columns:1fr auto;gap:0 1rem;align-items:baseline;align-content:start}
+.offices .meta{margin:0;text-align:right;max-width:11rem}
+@media(min-width:62rem){.offices .meta{max-width:none}}
+.offices>li>p:last-child{grid-column:1/-1}
+@media(min-width:50rem){
+  .listing{grid-template-columns:1fr 1fr}
   .offices>li:first-child,.places>li:last-child{grid-column:1/-1}
-}
-@media(min-width:62rem){
-  .cards.offices{grid-template-columns:repeat(3,1fr)}
-  .cards.places{grid-template-columns:repeat(6,1fr)}
-  .places>li{grid-column:span 2}
-  .places>li:nth-child(n+4),.places>li:last-child{grid-column:span 3}
 }
 @media(min-width:50rem){.lede{display:grid;grid-template-columns:1fr 1fr;gap:0 2.5rem}}
 
 /* Phones: shorter fact boxes and section lists */
 .toctoggle{display:none}
 @media(max-width:55.99rem){
-  .toctoggle{display:block;width:100%;min-height:44px;font:inherit;font-weight:700;color:var(--link);background:var(--page);border:1px solid var(--muted);border-radius:4px;cursor:pointer}
-  .toctoggle+ul{margin-top:.75rem}
+  nav[aria-label="On this page"]{display:grid;grid-template-columns:1fr auto;align-items:center;border-bottom:1px solid var(--line)}
+  nav[aria-label="On this page"] h2{margin:0}
+  nav[aria-label="On this page"]>ul{grid-column:1/-1}
+  .toctoggle{display:block;min-height:44px;font:inherit;font-weight:600;color:var(--link);background:none;border:0;padding:.4rem 0;text-decoration:underline;text-underline-offset:.18em;cursor:pointer}
   nav.shut>ul{display:none}
   .glance .facts div{display:grid;grid-template-columns:8rem 1fr;gap:.75rem;align-items:baseline;padding:.55rem 0}
   .glance .facts dd{font-size:1rem}
@@ -429,8 +428,6 @@ p.status.open,.tag.on{background:#d5e8da;color:#174a30}
   .closure div{display:grid;grid-template-columns:7rem 1fr;gap:.75rem;align-items:baseline;padding:.45rem 0}
   .panel{padding:1.15rem 1.2rem}
   #map-facts div{display:grid;grid-template-columns:7rem 1fr;gap:.75rem;align-items:baseline;padding:.5rem 0}
-  .cards{gap:.75rem}
-  .cards>li{padding:.9rem 1.1rem}
   .notices>li>div:first-child{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem .75rem}
   .notices .noticedate{flex-basis:100%}
   .notices .meta br{display:none}
@@ -440,3 +437,7 @@ p.status.open,.tag.on{background:#d5e8da;color:#174a30}
 .backtotop{margin-block:0;padding-block:0 1.5rem;max-width:68rem;font-size:.94rem}
 .backtotop a{display:inline-block;padding:.6rem 0}
 @media(min-width:46rem){.sep{display:none}}
+
+/* One box to a page: the fact box keeps its background, and the other side panels are plain lists */
+.toc,.office-side .panel:not(.glance){background:none;border-radius:0;padding:.9rem 0 0;border-top:2px solid var(--text)}
+.motto-box{background:none;border-radius:0;padding-block:.25rem}

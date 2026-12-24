@@ -63,7 +63,7 @@ READING=[
 ("handbook.html","Employee handbook","Rules for all personnel, with the year each was added.","The rules, and the years in which we learned them."),
 ]
 def page(v,rows,latest,records):
-    cards=lambda items,cls:f'<ul class="cards {cls}">'+"".join(f"<li>{a}{b}</li>" for a,b in items)+"</ul>"
+    listing=lambda items,cls:f'<ul class="listing {cls}">'+"".join(f"<li>{a}{b}</li>" for a,b in items)+"</ul>"
     head=lambda n,s,extra="":f'<h3>{n}</h3><p class="meta">{s}</p>{extra}'
     def closure(c):
         n,s,slug,st,p,i,facts=c
@@ -105,7 +105,7 @@ def page(v,rows,latest,records):
     <h2 id="department">About the Department</h2>
     <div class="lede">{"".join(f"<p>{v(p,i)}</p>" for p,i in ABOUT)}</div>
     <p><a href="about.html">Read about the Department</a></p>
-{cards([(f'<h3><a href="office-{s}.html">{n}</a></h3><p class="meta">{v(*k)}</p>',f"<p>{v(p,i)}</p>") for n,s,k,p,i in OFFICES],"offices")}
+{listing([(f'<h3><a href="office-{s}.html">{n}</a></h3><p class="meta">{v(*k)}</p>',f"<p>{v(p,i)}</p>") for n,s,k,p,i in OFFICES],"offices")}
   </div>
 </section>
 <section id="closures">
@@ -120,13 +120,13 @@ def page(v,rows,latest,records):
   <div class="wrap">
     <h2 id="open">{v("Open to visitors","Under observation")}</h2>
     <p>{v("These areas are open to the public. There is no entry fee, and no reservation is needed.","These places are open to the public because closing them would draw attention. Nothing at any of them has harmed anyone. Personnel visit in ordinary clothes.")}</p>
-{cards([open_(o) for o in OPEN],"places")}
+{listing([open_(o) for o in OPEN],"places")}
   </div>
 </section>
 {latest}<section>
   <div class="wrap">
     <h2 id="plan">{v("Before you visit","Before you go anywhere")}</h2>
-{cards([(f"<h3>{a}</h3>",f"<p>{v(p,i)}</p>") for a,p,i in PLAN],"plan")}
+{listing([(f"<h3>{a}</h3>",f"<p>{v(p,i)}</p>") for a,p,i in PLAN],"plan")}
   </div>
 </section>
 <section>
