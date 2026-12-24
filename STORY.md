@@ -19,6 +19,11 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - Public view: formal, dull, reassuring. Trail maintenance, nesting birds, drainage. Be thorough: say who does it,
   how, how often and what happens next. Short labels feel empty. The office pages and the About page are the model.
 - Cleared view: clipped internal memos. State the strange thing plainly and never explain it.
+- Rhythm: public sentences are long and dry. Cleared sentences mix long and short, so that the short ones land. Avoid runs of short, flat sentences.
+- Use "nobody" and "somebody" sparingly. Keep pencil for Edith, so that it stays special.
+- Each witness has their own voice: Akana is blunt, the Cold Ferry observer writes chatty letters, the Bitter Fork inspector is fussy, the Station Island
+  camper is a rambling 1983 teenager, the Harrow Basin technician is rattled, the Pell Harbor captain is salty, the Marrow Swamp birdwatcher is
+  warm and Southern, Ranger Dufresne is dry, and the Saint Orrin clerk is proud of never miscounting.
 - The humor comes from understatement. Staff notes are the only informal, personal writing.
 - The Department makes rules after something goes wrong, not before.
 
