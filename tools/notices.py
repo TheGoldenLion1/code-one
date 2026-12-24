@@ -139,7 +139,7 @@ nid=lambda n:"n-"+n["no"]
 def page(v):
     items="".join(f'''
       <li id="{nid(n)}">
-        <div><p class="noticedate">{n["date"]}</p><p class="meta">{v("Notice","Alert")} {n["no"]}<br>{n["kind"]}<br>{"In effect" if n["now"] else "Ended"}</p></div>
+        <div><p class="noticedate">{n["date"]}</p><p class="meta">{v("Notice","Alert")} {n["no"]}<span class="sep">, </span><br>{n["kind"]}</p><p class="tag{" on" if n["now"] else ""}">{"In effect" if n["now"] else "Ended"}</p></div>
         <div><h2>{v(*n["title"])}</h2>
           <p>{v(n["pub"],n["int"])}</p>
           <p>{v(*n["more"])}</p>

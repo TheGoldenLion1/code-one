@@ -11,6 +11,24 @@ viewButton.addEventListener("click", () => {
   filterRecords();
 });
 
+// On phones, "On this page" starts closed so that the page itself comes first. The button is hidden on wide screens.
+document.querySelectorAll('nav.panel[aria-label="On this page"]').forEach((nav, i) => {
+  const list = nav.querySelector("ul");
+  const button = document.createElement("button");
+  list.id ||= `on-this-page-${i}`;
+  button.type = "button";
+  button.className = "toctoggle";
+  button.setAttribute("aria-controls", list.id);
+  const set = open => {
+    nav.classList.toggle("shut", !open);
+    button.setAttribute("aria-expanded", String(open));
+    button.textContent = open ? "Hide sections" : "Show sections";
+  };
+  button.addEventListener("click", () => set(nav.classList.contains("shut")));
+  set(false);
+  nav.querySelector("h2").after(button);
+});
+
 // Records: search and filter. Only searches text visible in the current view.
 const search = document.querySelector("#q");
 const kind = document.querySelector("#kind");
@@ -296,7 +314,9 @@ function selectMapSite(id) {
     el.setAttribute("aria-pressed", String(el.dataset.site === id)));
   title.textContent = site.title;
   document.querySelector("#map-state").textContent = site.state;
-  document.querySelector("#map-status").innerHTML = both(site.status);
+  const status = document.querySelector("#map-status");
+  status.innerHTML = both(site.status);
+  status.classList.toggle("open", site.status[0].startsWith("Open"));
   document.querySelector("#map-desc").innerHTML = both(site.desc);
   document.querySelector("#map-facts").innerHTML = site.facts.map(([label, pub, int]) =>
     `<div><dt>${label}</dt><dd>${both([pub, int])}</dd></div>`).join("");

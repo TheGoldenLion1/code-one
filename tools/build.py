@@ -54,7 +54,7 @@ def page(f,title,desc,body):
 </head>
 <body>
 {"" if f=="404.html" else SKIP}
-<details class="notice">
+<details class="notice" id="top">
   <summary class="wrap">This is a fictional website, not a real government agency. <u>Here’s how you know</u></summary>
   <p class="wrap">The Department of Anomalous Affairs does not exist. It is a fan-made agency set in the Marvel Cinematic Universe. Real U.S. government websites use addresses ending in .gov or .mil. The places, people and records here are invented.</p>
 </details>
@@ -79,6 +79,7 @@ def page(f,title,desc,body):
 <p class="clearance"><span class="wrap">{v("Public information","Cleared personnel only. Do not leave this page unattended.")}</span></p>
 <main id="main">
 {body.strip()}{PO.reviewed(f,v)}
+{"" if f=="404.html" else '<p class="wrap backtotop"><a href="#top">Back to top</a></p>'}
 </main>
 <footer>
   <div class="wrap directory">
