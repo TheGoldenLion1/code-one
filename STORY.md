@@ -43,6 +43,7 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
   or anything that asks for personal details. No "gov" in the web address.
 - The privacy and accessibility pages describe the real site and must stay true.
 - No drawings in the case files. They were removed on purpose.
+- The Cold Ferry case is "Cold Ferry weather balloon" in the public view and "The Cold Ferry object" in the cleared one.
 
 ## Edith Sorrel, in order
 
@@ -217,6 +218,7 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 
 ## Notices
 
+- Notices are numbered in date order. The Harrow Basin closure is 2026-23, and holiday hours is 2026-25.
 - 25 were issued in 2026 and 18 are listed. The missing seven are alerts with no dull version. 2026-12 has been rewritten nineteen times.
 - Marrow Swamp: the first footprints were in 1984. In December 2026 they stop beside a car that has been there since November.
 - Bitter Fork Trail: the inspector was gone from October 20 to 22 and thinks that it was one day.

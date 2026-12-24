@@ -33,7 +33,7 @@ chart=svg("Bar chart of follow-up questions per 100 callers for each explanation
 
 # slug, record id, title, case no, place, opened, status(pub,int), intro(pub,int), svg, caption(pub,int), public story, finding, timeline, people, note, related
 def cases(v,r): return [
-dict(slug="cold-ferry",rid="r-51",title="The Cold Ferry object",no="DOA-51-003",place="Cold Ferry Wildlife Refuge, Alaska",date="August 14, 1951",
+dict(slug="cold-ferry",rid="r-51",title="Cold Ferry weather balloon",cleared_title="The Cold Ferry object",no="DOA-51-003",place="Cold Ferry Wildlife Refuge, Alaska",date="August 14, 1951",
  status=v("Closed","Open. Object still in place."),
  intro=v("A survey crew reported an unidentified object above the refuge. The object was determined to be a weather balloon.","A dark metal sphere has remained stationary above the refuge since 1951. Attempts to lower it were unsuccessful. The cable was returned."),
  fig=cold,cap=v("Field sketch, redrawn for clarity.","Original field sketch by E. Sorrel."),
@@ -297,7 +297,7 @@ PAPER={ # form, office, revised (public copy), revised (cleared copy)
 "lantern-caves":("DOA Form 20, Survey","Survey and Mapping","May 20, 1974","June 5, 2026"),
 "lakebed-compass":("DOA Form 31, Recovery","Recovery and Collections","August 1, 1988","October 12, 2003"),
 "saint-orrin":("DOA Form 12, Incident","Field Operations","October 13, 2003","October 14, 2026"),
-"staff-guidance":("DOA Form 4, Guidance","Public Information","June 4, 2012","June 4, 2012"),
+"staff-guidance":("DOA Form 4, Guidance","Public Information","2014","2014"),
 }
 # Evidence listed in each case file: (item, public description, cleared description)
 from hiddenfile import CLUES
@@ -395,9 +395,10 @@ EXHIBITS={
 }
 import casetext as CT
 def bar(t): return f'<span class="pub"><span class="bar" aria-hidden="true">{t}</span><span class="sr">[redacted]</span></span><span class="int reveal"> {t}</span>'
+def title(c,v): return v(c["title"],c["cleared_title"]) if "cleared_title" in c else c["title"]
 def render(c,v,all_):
     form,office,rp,ri=PAPER[c["slug"]]
-    n=all_.index(c); step=lambda k,l:f'<a class="{l.lower()}" href="case-{all_[k]["slug"]}.html"><span>{l} case</span>{all_[k]["title"]}</a>'
+    n=all_.index(c); step=lambda k,l:f'<a class="{l.lower()}" href="case-{all_[k]["slug"]}.html"><span>{l} case</span>{title(all_[k],v)}</a>'
     pager=(step(n-1,"Previous") if n else "")+(step(n+1,"Next") if n+1<len(all_) else "")
     t={x["slug"]:x for x in all_}
     d=CT.detail(v,bar).get(c["slug"],{}); c={**c,**{k:d[k] for k in("told","found","time") if k in d}}; c["time"]=CT.extend(c["time"],d,bar)
@@ -405,7 +406,7 @@ def render(c,v,all_):
 <section class="pagehead casehead">
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="records.html">Reading Room</a></li><li aria-current="page">{c["no"]}</li></ol></nav>
-    <h1>{c["title"]}</h1>
+    <h1>{title(c,v)}</h1>
     <p>{c["intro"]}</p>
     <div class="marking"><p>{v("Approved for public release","Cleared personnel only")}</p><p>{v("Reviewed by the Office of Public Information. Distribution is unlimited.","Unauthorized disclosure is prohibited. Do not copy or remove from Department premises.")}</p></div>
   </div>
@@ -420,7 +421,7 @@ def render(c,v,all_):
       <div><dt>{"Issued" if c["slug"]=="staff-guidance" else "Opened"}</dt><dd>{c["date"]}</dd></div>
       <div><dt>Status</dt><dd class="status">{c["status"]}</dd></div>
       <div><dt>Responsible office</dt><dd><a href="office-{office.lower().replace(" ","-")}.html">{office}</a></dd></div>
-      <div><dt>Last revised</dt><dd>{rp if rp==ri else v(rp,ri)}</dd></div>
+      <div><dt>{"Last revised" if c["slug"]=="staff-guidance" else v("Findings issued","Last revised")}</dt><dd>{rp if rp==ri else v(rp,ri)}</dd></div>
     </dl>
     </div>
     <div class="office-main">{CT.countdown() if c["slug"]=="harrow-basin" else ""}
@@ -451,7 +452,7 @@ def render(c,v,all_):
     </div>
     <div class="panel">
       <h2>Related records</h2>
-      <ul class="sidelist">{"".join(f'<li><a href="case-{s}.html">{t[s]["title"]}</a></li>' for s in c["rel"])}</ul>
+      <ul class="sidelist">{"".join(f'<li><a href="case-{s}.html">{title(t[s],v)}</a></li>' for s in c["rel"])}</ul>
     </div>
     </div>
   </div>

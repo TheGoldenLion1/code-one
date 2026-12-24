@@ -183,7 +183,7 @@ page("about.html","About the Department | Department of Anomalous Affairs","What
 </section>''')
 
 docs=[
-("r-51","Incident","The Cold Ferry object","1951","Alaska",f'''<p>At 6:40 a.m. a survey crew reported {r("a dark metal sphere")} above the refuge at about 900 feet. It cast {r("no shadow")}.</p><p>Two attempts to lower it by cable failed. The cable was {r("returned to us, neatly coiled")}.</p><p><strong>Finding:</strong> {v("Weather balloon.","Origin unknown. The object remains in place, and the flight ceiling is to be made permanent.")}</p>'''),
+("r-51","Incident",v("Cold Ferry weather balloon","The Cold Ferry object"),"1951","Alaska",f'''<p>At 6:40 a.m. a survey crew reported {r("a dark metal sphere")} above the refuge at about 900 feet. It cast {r("no shadow")}.</p><p>Two attempts to lower it by cable failed. The cable was {r("returned to us, neatly coiled")}.</p><p><strong>Finding:</strong> {v("Weather balloon.","Origin unknown. The object remains in place, and the flight ceiling is to be made permanent.")}</p>'''),
 ("r-53","Survey","Bitter Fork Trail inspection","1953","West Virginia",f'''<p>Six inspectors measured the trail on the same morning. It was four miles long on the way in and {r("six on the way out")}.</p><p>All six drew a map. {r("No two maps show the same trail, and one shows the inspectors")}.</p><p><strong>Finding:</strong> {v("Equipment error.","The equipment was accurate. The trail is not to be measured.")}</p>'''),
 ("r-56","Incident","Station Island arrival times","1956","Michigan",f'''<p>A survey crew sent to map the island found {r("open water")}. At noon, {r("the island arrived")}.</p><p>It has one resident, who {r("had already set out the right number of cups")}.</p><p><strong>Finding:</strong> {v("Morning fog.","Not fog. The island keeps to a timetable. Boats are to land after noon.")}</p>'''),
 ("r-61","Incident","Tamsen Ridge weather reports","1961","Washington",f'''<p>A fire lookout closed in September 1961. Its evening weather report {r("continued to arrive, from a building with no radio in it")}.</p><p>Each report was compared with the weather and was correct {r("for the following day")}.</p><p><strong>Finding:</strong> {v("Delayed signal.","Not delayed. If anything, early. The log is to be continued.")}</p>'''),
@@ -267,7 +267,7 @@ page("records.html","Reading Room | Department of Anomalous Affairs","Released r
 </section>''')
 
 import reporttext
-page("report.html","Report a sighting | Department of Anomalous Affairs","Report an unusual sighting to the Department of Anomalous Affairs.",reporttext.page(v,rows))
+page("report.html","Submit a report | Department of Anomalous Affairs","Report an unusual observation to the Department of Anomalous Affairs.",reporttext.page(v,rows))
 
 for o in OF:
     page(f'office-{o["slug"]}.html',f'{o["name"]} | Department of Anomalous Affairs',f'{o["name"]}, Department of Anomalous Affairs.',O.body(o,OF,CS,v,dict(offices)))

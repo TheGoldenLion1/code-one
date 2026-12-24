@@ -79,7 +79,7 @@ def page(v,rows,latest,records):
     # The greeting is hidden until script.js checks the date. The dates are in script.js
     return f'''
 <div class="greeting" id="greeting" hidden>
-  <div class="wrap"><p><strong>Happy holidays{v(" from the Department of Anomalous Affairs."," to everyone on duty, and to the one in pencil.")}</strong> {v("Offices are closed on December 25 and January 1.","The kettle is on at every site.")} <a href="notices.html#n-2026-24">{v("View holiday hours","See who is on duty")}</a></p></div>
+  <div class="wrap"><p><strong>Happy holidays{v(" from the Department of Anomalous Affairs."," to everyone on duty, and to the one in pencil.")}</strong> {v("Offices are closed on December 25 and January 1.","The kettle is on at every site.")} <a href="notices.html#n-2026-25">{v("View holiday hours","See who is on duty")}</a></p></div>
 </div>
 <section class="hero">
   <div class="wrap">

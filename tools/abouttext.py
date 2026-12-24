@@ -75,7 +75,7 @@ HISTORY=[
 ("2023","Regular hours resume. The Department welcomes back returning personnel, replaces their parking permits and restores its usual inspection schedule.",
  "All 116 return. Survey and Mapping has five years of finished surveys that it does not remember writing. The staff list is checked against the staff and is still one too long, which is taken as good news."),
 ("2026","The Department manages closures in four states and responds to 1,204 reports from across the country. Eight records are added to the Reading Room, and the closure at Harrow Basin is extended into 2027.",
- "The hum at Harrow Basin resumes on March 9 after decades of silence. On December 14 it becomes a voice and begins to count. Personnel are listening for names. See <a href=\"notices.html#n-2026-19\">alert 2026-19</a>."),
+ "The hum at Harrow Basin resumes on March 9 after decades of silence. On December 14 it becomes a voice and begins to count. Personnel are listening for names. See <a href=\"notices.html#n-2026-23\">alert 2026-23</a>."),
 ("2027","Visitor Services and Facilities and Grounds open on January 4. They are the Department’s first new offices since 1952. Because staff move from existing offices, the total number of employees does not change.",
  "Two new offices open, one for the people who came back and one for the building they came back to. The number of employees does not change. It is still one short of the number who come to work."),
 ]

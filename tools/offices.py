@@ -1,3 +1,4 @@
+from cases import title
 import officetext as OT
 def bio_section(title,paras):
     return f'''
@@ -106,7 +107,7 @@ def director(v):
     bio=[v("Constance Amory was appointed Director in 2014, following a career in federal land management and records administration. She is the fourth person to lead the Department.","Constance Amory was appointed Director in 2014. On her first day, she requested every file on Edith Sorrel. She returned all but one."),
       v("Under her direction, the Department has expanded the <a href=\"records.html\">Reading Room</a> and begun a review of its historical records, some of which date to 1947.","The archive has asked for the remaining file eleven times. Each time, she replies that she is still reading it. It was four pages long when she signed it out.")]
     priorities=[
-      ("Visitor safety",v("The first priority is to complete scheduled maintenance at Harrow Basin and reopen the area when conditions allow. Crews at all sites will also receive updated safety training in the spring.","All offices will be staffed on March 9. Leave will not be approved for that date. Personnel should know the location of the nearest exit and should not use it unless told to. See <a href=\"notices.html#n-2026-19\">alert 2026-19</a>.")),
+      ("Visitor safety",v("The first priority is to complete scheduled maintenance at Harrow Basin and reopen the area when conditions allow. Crews at all sites will also receive updated safety training in the spring.","All offices will be staffed on March 9. Leave will not be approved for that date. Personnel should know the location of the nearest exit and should not use it unless told to. See <a href=\"notices.html#n-2026-23\">alert 2026-23</a>.")),
       ("Historical records",v("The Department will continue its review of records from its first decades. Files that are no longer sensitive will be considered for release in the <a href=\"records.html\">Reading Room</a>.","Find out who has been adding to the historical records. The additions are accurate, well written and sometimes early. Do not discourage them.")),
       ("Accurate counts",v("Visitor counts will be improved at sites with limited daylight hours. Better counts help crews find overdue visitors quickly and plan staffing for busy periods.","Improve personnel counts. The total has been one too high since 1974. The purpose is no longer to correct it, but to find out where the extra one sits.")),
     ]
@@ -154,7 +155,7 @@ dict(slug="facilities-and-grounds",name="Facilities and Grounds",est=v("2027. Op
 def body(o,all_,cs,v,desc):
     x_=extras(v)[o["slug"]]
     t={c["slug"]:c for c in cs}
-    cases="".join(f'<li><a href="case-{s}.html">{t[s]["title"]}</a><br><span class="meta">Case {t[s]["no"]}</span></li>' for s in o["cases"]) or '<li><a href="records.html">All records in the Reading Room</a></li>'
+    cases="".join(f'<li><a href="case-{s}.html">{title(t[s],v)}</a><br><span class="meta">Case {t[s]["no"]}</span></li>' for s in o["cases"]) or '<li><a href="records.html">All records in the Reading Room</a></li>'
     cases=x_.get("records",cases)
     others="".join(f'<li><a href="office-{x["slug"]}.html">{x["name"]}</a><br><span class="meta">{desc[x["name"]]}</span></li>' for x in all_ if x is not o)
     return f'''
