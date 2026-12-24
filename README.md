@@ -47,8 +47,8 @@ the truth (`class="int"`). In the tools, `v("public", "cleared")` writes both.
 Keep the layout plain: lists with thin lines, and no more than one shaded fact box in the side column. Rows of
 cards or boxes make the site look less official.
 
-Long sections fold: handbook guidance, the months of the annual report, older notices and, on phones, the links at
-the bottom of every page. Without scripts those links are all shown. Write times as 6:40 a.m., not 06:40.
+Long sections fold: handbook guidance, the months of the annual report and older notices. Never fold the links at the
+bottom of the page, on any screen: showing them all looks more official. Write times as 6:40 a.m., not 06:40.
 
 Keep the fictional website banner and the fan fiction notice on every page.
 If the repository is renamed, update the address in `tools/build.py`.

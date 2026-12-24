@@ -478,18 +478,6 @@ html:not(.js) .nudge{display:none}
   .map-pin>:not(.hit){transform:scale(1.45)}
 }
 
-/* Links at the bottom of the page fold on phones. Without script.js they are all shown */
-.directory button{display:none}
-@media(max-width:39.99rem){
-  .js .directory{grid-template-columns:1fr;gap:0}
-  .js .directory nav{border-bottom:1px solid #3a4a5e}
-  .js .directory nav:not(.open) a,.js .directory h2 span{display:none}
-  .js .directory nav.open{padding-bottom:.75rem}
-  .js .directory h2{margin:0}
-  .directory button{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:48px;padding:0;font:inherit;color:#fff;text-align:left;background:none;border:0;cursor:pointer}
-  .directory button::after{content:"+";font-size:1.4rem;font-weight:400;line-height:1}
-  .directory button[aria-expanded=true]::after{content:"\2212"}
-}
 /* Handbook rules and annual report months */
 .rules{margin-top:.75rem}
 .rules .doc summary .meta{display:block;margin-bottom:.15rem}

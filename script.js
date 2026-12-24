@@ -29,19 +29,6 @@ document.querySelectorAll('nav.panel[aria-label="On this page"]').forEach((nav, 
   nav.querySelector("h2").after(button);
 });
 
-// Phones: each group of links at the bottom of the page folds down to its heading. Wide screens show them all.
-document.querySelectorAll(".directory nav").forEach(nav => {
-  const heading = nav.querySelector("h2");
-  const name = document.createElement("span");
-  const button = document.createElement("button");
-  name.textContent = button.textContent = heading.textContent;
-  button.type = "button";
-  button.setAttribute("aria-expanded", "false");
-  button.addEventListener("click", () =>
-    button.setAttribute("aria-expanded", String(nav.classList.toggle("open"))));
-  heading.replaceChildren(name, button);
-});
-
 // Records: search and filter. Only searches text visible in the current view.
 const search = document.querySelector("#q");
 const kind = document.querySelector("#kind");
