@@ -2,6 +2,13 @@
 The three newest also appear on the home page. now=True marks a notice as still in effect.
 The annual report counts the highest number, not the length of this list."""
 NOTICES=[
+dict(no="2026-24",effective="December 24, 2026",ends=("January 1, 2027","January 1, 2027, or when the tea runs out"),area=("All offices and visitor centers","All offices. The sites do not close"),approved=("C. Amory","C. Amory, who will be in"),
+ date="December 24, 2026",kind="Hours",office="Public Information",case=None,links='See also <a href="map.html">hours at each location</a>.',
+ title=("Holiday hours","Who is on duty"),
+ pub="Department offices will be closed on Friday, December 25, and on Friday, January 1. All closures and flight restrictions remain in effect. Areas that are normally open may be visited during their usual hours.",
+ int="The offices will close. The sites will not, because none of them knows what day it is, apart from one, which is counting. Forty-one people are on duty on December 25. The roster has forty-two names on it. The last one is in pencil.",
+ more=("Fences, gates and stored objects will be inspected as normal on both days. Reports from the public will be read when offices reopen on the next working day. The Department wishes all visitors a safe and pleasant holiday.","At Lantern Caves, the watch has set out a third cup and a slice of cake. At Cold Ferry, the observer has said that the view is excellent and that nobody needs to worry. Harold Pruitt will say good morning at every door, as usual, and has bought a card for one of them."),
+ do=("Check the weather and road conditions before you travel. In an emergency, contact local emergency services.","If you are on duty, call another site at midnight and ask how they are. If you are not on duty, go home. If a telephone that is not connected should ring, answer it kindly and wish her the same."),now=True),
 dict(no="2026-23",effective="December 23, 2026",ends=("No end date","No end date"),area=("Reading Room visitors","Reading Room visitors, on the way in and out"),approved=("J. Whitlock","A thumbprint, still wet"),
  date="December 23, 2026",kind="Information",office="Public Information",case=None,links='Related records: <a href="case-bitter-fork.html">Bitter Fork Trail</a> and <a href="case-marrow-swamp.html">Marrow Swamp</a>.',
  title=("Two trail records added to the Reading Room","Two more records released"),
@@ -125,7 +132,7 @@ KINDS=[
 ABOUT=[
 ("Before a notice is issued","The responsible office inspects the area and prepares a draft. Public Information checks that it is clear and accurate. The notice is then approved by an office director, or by the Director for closures that last a year or more.","The alert is written first. Public Information then removes the event and explains what is left. If the two versions can be read together without laughing, both are approved."),
 ("When a notice changes","A notice is replaced when conditions change. The older version stays on this page so that visitors can see what was in effect on a given date.","Older notices are kept so that we can check what we said. Three have changed since they were filed. The changes were improvements."),
-("Notice numbers","Notices are numbered in order through the year. The Department issued 23 in 2026. Some apply only to staff or contractors and are not listed here, so the numbers on this page are not continuous.","The missing numbers are alerts with no dull version. All seven were attempted. Number 2026-12 has been rewritten nineteen times and still makes people look up."),
+("Notice numbers","Notices are numbered in order through the year. The Department issued 24 in 2026. Some apply only to staff or contractors and are not listed here, so the numbers on this page are not continuous.","The missing numbers are alerts with no dull version. All seven were attempted. Number 2026-12 has been rewritten nineteen times and still makes people look up."),
 ("Signs and notices","Notices are posted at the entrance to the area as well as on this page. If the two are different, follow the sign.","If the sign and the notice are different, follow the sign. If the sign has changed since you walked past it, leave."),
 ]
 nid=lambda n:"n-"+n["no"]

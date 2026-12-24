@@ -194,7 +194,7 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 
 ## Notices
 
-- 23 were issued in 2026 and 16 are listed. The missing seven are alerts with no dull version. 2026-12 has been rewritten nineteen times.
+- 24 were issued in 2026 and 17 are listed. The missing seven are alerts with no dull version. 2026-12 has been rewritten nineteen times.
 - Marrow Swamp: the first footprints were in 1984. In December 2026 they stop beside a car that has been there since November.
 - Bitter Fork Trail: the inspector was gone from October 20 to 22 and thinks that it was one day.
 - Station Island: arrived four minutes late on September 14, 2026. The resident said that it had stopped to let something past.
@@ -243,6 +243,8 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
   - Public version: trail maintenance at Harrow Basin is complete.
   - Never reveal what the question was, whose voice it is, or whether Edith answered.
   - On the day, update: a new notice, the Harrow Basin case file, home page, map, Ray's office page and these notes.
+- The home page, the Harrow Basin file and the map show the day's number in the cleared view. `lastNumber()` in `script.js` works it out from the
+  date on the visitor's device. It changes at 3:00 a.m. and stays at zero after March 9, so replace it when the notice is posted.
 - Hints already on the site (cleared view): the staff list came back with notes on how to say each name; Ray has been practicing one word;
   since December 21 the voice leaves a gap after each number, long enough for a reply.
 - Saved for a bigger ending, not for March: Edith's line going slack for one minute.

@@ -369,6 +369,9 @@ def extend(time,d,R):
     if "more" not in d: return time
     assert len(d["more"])==len(time),"one entry in more for each timeline entry"
     return [(a,b+(" "+m.replace("{R}",R(d.get("more_hidden",{}).get(k,""))) if m else "")) for k,((a,b),m) in enumerate(zip(time,d["more"]))]
+def countdown():
+    """Today's number at Harrow Basin, cleared view only. script.js fills it in from the date on the visitor's device."""
+    return '<div class="countdown int"><p><span class="countlabel">Last number heard at Harrow Basin</span> <strong data-count>Not known</strong></p> <p>The voice speaks once a day, at 3:00 a.m. It will reach zero on March 9, 2027.</p></div>'
 def rows(items): return "".join(f"<li><h3>{a}</h3><p>{b}</p></li>" for a,b in items)
 def background(d,v): return "" if "background" not in d else '\n    <h2>Background</h2>\n    '+" ".join(f"<p>{v(p,i)}</p>" for p,i in d["background"])
 def readings(d,v):

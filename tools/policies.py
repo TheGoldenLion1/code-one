@@ -30,16 +30,16 @@ def body(p,v):
 # file: (public date, public office, cleared text). Pages not listed use DEFAULT.
 DEFAULT=("December 18, 2026","Public Information","Page last reviewed December 18, 2026, by J. Whitlock. No corrections. Several regrets.")
 REVIEWED={
-"privacy":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. Nothing is known about you. This was checked."),
+"privacy":("December 24, 2026","Public Information","Page last reviewed December 24, 2026, by J. Whitlock. Nothing is known about you. This was checked."),
 "accessibility":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. All pages could be reached. One of them reached back."),
 "records-requests":("December 23, 2026","Public Information","Page last reviewed December 23, 2026, by J. Whitlock. A request for this page arrived during the review."),
 "about":("December 23, 2026","Public Information","Page last reviewed December 23, 2026, by J. Whitlock. No corrections. Several regrets."),
-"office-public-information":("December 23, 2026","Public Information","Page last reviewed December 23, 2026, by J. Whitlock. No corrections. Several regrets."),
+"office-public-information":("December 24, 2026","Public Information","Page last reviewed December 24, 2026, by J. Whitlock. No corrections. Several regrets."),
 "handbook":("December 23, 2026","the Director","Page last reviewed December 23, 2026, by C. Amory. One rule was added during the review. It has been left in."),
 "interagency":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. S.H.I.E.L.D. was not available for comment."),
-"annual-report":("December 23, 2026","Public Information","Page last reviewed December 23, 2026, by J. Whitlock. Checked three times. Three different answers."),
-"index":("December 23, 2026","Public Information","Page last reviewed December 23, 2026, by J. Whitlock. It says nothing. It took all day."),
-"notices":("December 23, 2026","Public Information","Page last reviewed December 23, 2026, by J. Whitlock. Further notices expected."),
+"annual-report":("December 24, 2026","Public Information","Page last reviewed December 24, 2026, by J. Whitlock. Checked three times. Three different answers."),
+"index":("December 24, 2026","Public Information","Page last reviewed December 24, 2026, by J. Whitlock. It says nothing. It took all day."),
+"notices":("December 24, 2026","Public Information","Page last reviewed December 24, 2026, by J. Whitlock. Further notices expected."),
 "records":("December 23, 2026","Public Information","Page last reviewed December 23, 2026, by J. Whitlock. Interesting parts removed."),
 "report":("December 22, 2026","Public Information","Page last reviewed December 22, 2026, by J. Whitlock. Three reports arrived before the page was opened."),
 "case-bitter-fork":("December 23, 2026","Survey and Mapping","Page last reviewed December 23, 2026, by T. Hadley, who believes that it is still the 21st."),
@@ -48,7 +48,7 @@ REVIEWED={
 "case-pell-harbor":("December 21, 2026","Field Operations","Page last reviewed December 21, 2026, by R. Dufresne, by lamplight. No lamp was brought."),
 "case-section-40":("December 21, 2026","Field Operations","Page last reviewed December 21, 2026, by J. Whitlock. The review was interrupted by a call."),
 "case-cold-ferry":("August 14, 2026","Field Operations","Page last reviewed August 14, 2026, by R. Dufresne. Object confirmed in place."),
-"case-harrow-basin":("December 18, 2026","Survey and Mapping","Page last reviewed December 18, 2026, by R. Dufresne, who was asked not to."),
+"case-harrow-basin":("December 24, 2026","Survey and Mapping","Page last reviewed December 24, 2026, by R. Dufresne, who was asked not to."),
 "case-lantern-caves":("June 5, 2026","Survey and Mapping","Page last reviewed December 21, 2026, by E. Sorrel. This entry cannot be removed."),
 "case-lakebed-compass":("December 21, 2026","Recovery and Collections","Page last reviewed December 21, 2026, at 8:17 p.m., by H. Pruitt. Needle steady."),
 "case-saint-orrin":("December 1, 2026","Field Operations","Page last reviewed December 1, 2026, by fifteen people. Fourteen were expected."),
@@ -60,7 +60,7 @@ REVIEWED={
 "office-field-operations":("December 22, 2026","Field Operations","Page last reviewed December 22, 2026, by R. Dufresne. Personnel count correct."),
 "office-recovery-and-collections":("December 22, 2026","Recovery and Collections","Page last reviewed December 22, 2026, by H. Pruitt, in person, alone."),
 "office-survey-and-mapping":("December 22, 2026","Survey and Mapping","Page last reviewed December 22, 2026, by W. Bexley. Corrections were already made when the page was opened."),
-"map":("December 23, 2026","Survey and Mapping","Page last reviewed December 23, 2026, by W. Bexley. One location has moved. The map has not."),
+"map":("December 24, 2026","Survey and Mapping","Page last reviewed December 24, 2026, by W. Bexley. One location has moved. The map has not."),
 }
 def reviewed(f,v):
     if f in("404.html","search.html") or f.startswith("file-"): return ""

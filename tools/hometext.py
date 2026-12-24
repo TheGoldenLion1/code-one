@@ -1,4 +1,5 @@
 """Text of the home page. Closure dates must match notices.py and the map in script.js."""
+import casetext
 # name, state, case file, status, description, facts (label, public, cleared)
 CLOSURES=[
 ("Harrow Basin","Wyoming","harrow-basin",("Closed through March 31, 2027","Active containment. Reopened March 9."),
@@ -97,6 +98,7 @@ def page(v,rows,latest,records):
   <div class="wrap">
     <h2>{v("Current closures","Active containment sites")}</h2>
     <p>{v("The following areas are closed or subject to restricted access. Closures protect visitors, wildlife and the land itself. Each one is inspected regularly and reviewed at least once a year. Visitors must comply with all posted signs.","The following sites are under Department control. A fifth is not listed here, because the public version of this page must not have a gap in it. Personnel must not read this section aloud on site.")}</p>
+    {casetext.countdown()}
 {rows([closure(c) for c in CLOSURES])}
     <p><a href="map.html">See these on a map</a></p>
   </div>

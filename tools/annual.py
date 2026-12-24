@@ -68,8 +68,8 @@ def page(v,notices):
     <div class="panel glance">
       <h2>About this report</h2>
       <dl class="facts">
-        <div><dt>Period covered</dt><dd>{v("January 1 to December 23, 2026","January 1 to December 31, 2026")}</dd></div>
-        <div><dt>Completed</dt><dd>December 23, 2026</dd></div>
+        <div><dt>Period covered</dt><dd>{v("January 1 to December 24, 2026","January 1 to December 31, 2026")}</dd></div>
+        <div><dt>Completed</dt><dd>December 24, 2026</dd></div>
         <div><dt>Prepared by</dt><dd><a href="office-public-information.html">Public Information</a></dd></div>
         <div><dt>Approved by</dt><dd>{v("C. Amory","C. Amory, who asked how it ends")}</dd></div>
       </dl>

@@ -159,7 +159,7 @@ TEXT={
   "Staff answer questions before concern becomes curiosity. New personnel practice on each other for a month. Training is complete when a trainee can describe a fire and leave the listener wondering about the parking."),
  ("Press statements","The office prepares statements for news organizations once information has been confirmed. Statements describe what is known, what the Department is doing and when an update can be expected.",
   "Statements are written before the incident where possible. A supply is kept for each season. In August, two statements were issued for incidents that had not happened. One of them still has not."),
- ("Notices","Closures, changes to visiting hours and other updates are published in <a href=\"notices.html\">Notices</a>. Each notice gives the area affected, the dates and the approving official. The office published 23 notices in 2026.",
+ ("Notices","Closures, changes to visiting hours and other updates are published in <a href=\"notices.html\">Notices</a>. Each notice gives the area affected, the dates and the approving official. The office published 24 notices in 2026.",
   "Every notice is written twice and given one number. The dull version is published. The other is an internal alert. The wrong one was sent out once, in full. The public took it as a joke and asked for more."),
  ("Records review","Reviewers read each record and remove personal details before release. A second reviewer checks the result. Released records can be read in the <a href=\"records.html\">Reading Room</a>.",
   "Reviewers remove the interesting parts. A second reviewer reads what is left. If the second reviewer finishes it, more is removed. Reviewers who become interested are moved to parking permits."),

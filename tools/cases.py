@@ -348,7 +348,7 @@ def render(c,v,all_):
       <div><dt>Last revised</dt><dd>{rp if rp==ri else v(rp,ri)}</dd></div>
     </dl>
     </div>
-    <div class="office-main">
+    <div class="office-main">{CT.countdown() if c["slug"]=="harrow-basin" else ""}
     <div class="versions">
     <div class="told">
       <h2>{v("Summary of findings","Public explanation")}</h2>

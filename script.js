@@ -114,11 +114,20 @@ function openLinked() {
 addEventListener("hashchange", openLinked);
 openLinked();
 
+// Harrow Basin countdown (cleared view). The voice says one number a day at 3:00 a.m.: 85 on December 14, 2026,
+// and zero on March 9, 2027. The date comes from the visitor's device and is not stored or sent.
+function lastNumber(now = new Date()) {
+  const day = new Date(now.getTime() - 3 * 3600000);
+  const left = Math.round((Date.UTC(2027, 2, 9) - Date.UTC(day.getFullYear(), day.getMonth(), day.getDate())) / 86400000);
+  return Math.min(85, Math.max(0, left));
+}
+document.querySelectorAll("[data-count]").forEach(el => { el.textContent = lastNumber(); });
+
 // Map page. Each pair is [public text, cleared text].
 const mapSites = {
   harrow: {
     title: "Harrow Basin", state: "Wyoming", file: "case-harrow-basin.html",
-    status: ["Closed through March 31, 2027", "Active containment. Reopened March 9."],
+    status: ["Closed through March 31, 2027", `Active containment. Last number heard: ${lastNumber()}.`],
     desc: ["The basin is closed for scheduled trail maintenance. Crews are replacing fencing and signs around the full boundary. Visitors on nearby roads may notice low-level equipment noise, especially at night.",
       "No equipment is present. The hum rises in pitch when personnel approach. Since December 14 it has been a voice, counting down once a day. It will reach zero on March 9, 2027."],
     facts: [["Access", "No entry", "No entry. 400-yard perimeter"], ["Hours", "Closed", "3:00 a.m., once a day"], ["Facilities", "None during the closure", "One truck. All names are left in it"],

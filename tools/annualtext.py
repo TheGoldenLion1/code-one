@@ -76,7 +76,7 @@ RECOVERED=[
 ]
 EXTRA=("December","No state recorded","The eighth","","There is an eighth. It has a number, a label and a room of its own. The label is in pencil. The room locks from the inside, and has been locked.")
 # label, 2025, 2026
-COMPARE=[("Reports received","1,187","1,204"),("Records requests","151","164"),("Public notices","17","23"),("Case files available","6","11"),("Objects in storage","412","419"),("Employees","234","235")]
+COMPARE=[("Reports received","1,187","1,204"),("Records requests","151","164"),("Public notices","17","24"),("Case files available","6","11"),("Objects in storage","412","419"),("Employees","234","235")]
 COMPARE_TEXT=("Demand for the Department’s services rose slightly in 2026. The increase in records requests followed the renewal of several long-running closures. The number of employees rose by one, following the appointment of an additional ranger in Field Operations.","Everything went up. The Department does not advertise, so people must be finding out for themselves. The new employee is a ranger, who was told the truth on the first day, nodded and asked where the kettle was.")
 COMPARE_NOTE=("Note: Figures for 2025 are taken from last year’s report.","Note: Last year’s figures were also off by one. If a new person were missing from the count each year, we would be off by two by now. We are still off by one. It is the same one.")
 AHEAD=[
