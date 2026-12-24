@@ -449,10 +449,15 @@ html:not(.js) .nudge{display:none}
 .simplified p{margin:0}
 
 /* Earlier notices fold down to their titles */
-.earlier{margin-top:1rem;border-top:2px solid var(--text)}
-.earlier .doc{scroll-margin-top:1rem}
-.earlier .doc>div{background:none;padding:0 0 .75rem 1.2rem;margin:0}
+.earlier,.folded{margin-top:1rem;border-top:2px solid var(--text)}
+:is(.earlier,.folded) .doc{scroll-margin-top:1rem}
+:is(.earlier,.folded) .doc>div{background:none;padding:0 0 .75rem 1.2rem;margin:0}
 .earlier .tag{display:inline-block;margin-left:.4rem;padding:.05rem .5rem;font-size:.85rem}
 .earlier .facts{margin:.75rem 0;column-gap:1.5rem}
 .earlier .facts dt{font-size:.875rem}.earlier .facts dd{font-size:1rem}.earlier .facts div{padding:.5rem 0}
 @media(max-width:45.99rem){.earlier .tag{display:block;margin:.35rem 0 0}}
+
+/* About page: history and questions fold down to one line each */
+.folded .doc summary{padding:.75rem 0}
+.folded .doc p{margin:0;max-width:66ch}
+.folded .year{display:inline-block;min-width:3.25rem;color:var(--muted);font-variant-numeric:tabular-nums}

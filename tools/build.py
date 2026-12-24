@@ -163,7 +163,7 @@ page("about.html","About the Department | Department of Anomalous Affairs","What
 {prose(AB.AUTHORITY)}
     <h2 id="history">History</h2>
     <p>{v(*AB.HISTORY_INTRO)}</p>
-{prose(AB.HISTORY)}
+    <p>{v("Select a year to read more.","Select a year to read what happened.")}</p>{AB.history(v)}
     <h2 id="offices">Offices of the Department</h2>
 {rows([(f'<h3><a href="office-{OS[n]}.html">{n}</a></h3>',f'<p>{v(*AB.OFFICES[n])}</p>') for n,_ in offices])}
     <p><a href="staff.html">Meet our staff</a></p>
@@ -172,7 +172,7 @@ page("about.html","About the Department | Department of Anomalous Affairs","What
 {AB.agencies(v)}
     <p><a href="interagency.html">Read the interagency letters</a></p>
     <h2 id="questions">Frequently asked questions</h2>
-    <p>{v('These are the questions that visitors ask most often. If yours is not here, the pages on <a href="notices.html">Notices</a>, <a href="map.html">closures</a> and <a href="report.html">reports</a> may help.','These are the approved answers. The second version is for staff, so that they know what they are not saying.')}</p>{AB.faq(v)}
+    <p>{v('These are the questions that visitors ask most often. If yours is not here, the pages on <a href="notices.html">Notices</a>, <a href="map.html">closures</a> and <a href="report.html">reports</a> may help. Select a question to read the answer.','These are the approved answers. The second version is for staff, so that they know what they are not saying. Select a question to read it.')}</p>{AB.faq(v)}
     </div>
     <div class="panel motto-box">
       <h2>Motto of the Department</h2>

@@ -79,6 +79,29 @@ HISTORY=[
 ("2027","Visitor Services and Facilities and Grounds open on January 4. They are the Department’s first new offices since 1952. Because staff move from existing offices, the total number of employees does not change.",
  "Two new offices open, one for the people who came back and one for the building they came back to. The number of employees does not change. It is still one short of the number who come to work."),
 ]
+# A short title for each year, shown while the entry is folded: (public, cleared)
+HISTORY_TITLES={
+"1947":("The Department is established","Nine employees and a long list"),
+"1951":("Public Information opens","The Cold Ferry object is reported"),
+"1952":("Recovery and Collections is formed","Two items are stored together, once"),
+"1962":("Harrow Basin is surveyed","A voice reads out five names"),
+"1974":("Survey standards are revised","Edith Sorrel does not return"),
+"1988":("The lost property program expands","A compass is found in Nevada"),
+"1991":("Survey notes are converted to digital records","Three pages with the wrong date"),
+"2003":("Visitor count procedures are updated","Fourteen people leave and fifteen return"),
+"2012":("New guidance on public inquiries","New York, and a door"),
+"2014":("Constance Amory is appointed Director","Every file is returned but one"),
+"2018":("Opening hours are reduced","The Department loses 116 people"),
+"2023":("Regular hours resume","All 116 return"),
+"2026":("Closures in four states","Harrow Basin begins to count"),
+"2027":("Two new offices open","Two new offices, and the same count"),
+}
+def history(v):
+    return '\n    <div class="folded">'+"".join(f'''
+      <details class="doc" id="y-{y}">
+        <summary><span class="year">{y}</span> <b>{v(*HISTORY_TITLES[y])}</b></summary>
+        <div><p>{v(p,i)}</p></div>
+      </details>''' for y,p,i in HISTORY)+"\n    </div>"
 OFFICES={
 "Office of the Director":("Sets policy for the Department, approves long closures and coordinates the work of the six other offices. It reports to the Secretary of the Interior and issues the employee handbook. The office has 12 employees.","Approves all containment orders. Decides what is moved, what is guarded and what is never mentioned again. The office has 12 employees and one chair more than it needs."),
 "Field Operations":("Maintains fencing, signs, gates and trails on Department-managed land and carries out temporary closures. Its crews are usually the first Department personnel a visitor will meet. It is the largest office, with 118 employees.","Responds first to all incidents and secures the perimeter before local authorities arrive. Its 118 employees are counted twice a day, by different people."),
@@ -158,5 +181,9 @@ FAQ=[
 ]),
 ]
 def faq(v):
-    return "".join(f'\n    <h3 class="faqgroup">{g}</h3>\n    <dl class="faq">'+" ".join(f"<dt>{q}</dt> <dd>{v(p,i)}</dd>" for q,p,i in L)+"</dl>" for g,L in FAQ)
+    return "".join(f'\n    <h3 class="faqgroup">{g}</h3>\n    <div class="folded">'+"".join(f'''
+      <details class="doc">
+        <summary><b>{q}</b></summary>
+        <div><p>{v(p,i)}</p></div>
+      </details>''' for q,p,i in L)+"\n    </div>" for g,L in FAQ)
 MOTTO=[("The motto was adopted in 1947 and appears in the Department’s early records. It honors the Department’s work in cave conservation.","The motto does not refer to caves. It was found on the first page of the first file, before anyone had been asked to suggest one.")]
