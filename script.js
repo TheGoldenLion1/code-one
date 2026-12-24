@@ -123,6 +123,10 @@ function lastNumber(now = new Date()) {
 }
 document.querySelectorAll("[data-count]").forEach(el => { el.textContent = lastNumber(); });
 
+// Holiday greeting on the home page: December 20, 2026, through January 1, 2027, on the visitor's device.
+const greeting = document.querySelector("#greeting");
+if (greeting) greeting.hidden = !(Date.now() >= new Date(2026, 11, 20) && Date.now() < new Date(2027, 0, 2));
+
 // Map page. Each pair is [public text, cleared text].
 const mapSites = {
   harrow: {
