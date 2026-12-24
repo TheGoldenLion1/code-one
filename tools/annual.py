@@ -13,10 +13,10 @@ def tables():
       ("Every report received a response.","The types add up to 1,205. The extra call was logged on December 21 by an employee who does not remember answering.")),
     ("explanations","Explanations issued","Uses",[
       ("Drainage",388,388),("Wildlife",274,274),("Trail maintenance",201,201),("Weather",187,187),("Reflected light",96,96),("Clerical error",58,59)],(1204,1204),
-      ("One explanation is issued for each report.","The explanations add up to 1,205. One was issued before the report it explains. The report has not arrived yet.")),
+      ("One explanation is issued for each report.","The explanations add up to 1,205. One was issued before the report that it explains, which has not arrived yet.")),
     ("collections","Objects in secure storage","Objects",[
       ("In storage on January 1",412,412),("Recovered during the year",7,7),("Returned to owners",0,0)],(419,420),
-      ("Counted by hand on December 21.","The count found 420. The extra object has a number, a label and its own room. Nobody recovered it.")),
+      ("Counted by hand on December 21.","The count found 420. The extra object has a number, a label and its own room. It was not recovered by us.")),
     ("spending","Spending by activity (percent)","Share",[
       ("Fencing and signs",31,31),("Road and trail maintenance",24,24),("Secure storage",19,19),("Surveys and maps",14,14),("Public information",8,8),("Administration",4,4),("Survey line and pencils",None,1)],(100,100),
       ("Figures are rounded.","The activities add up to 101. The last item is requested each year in the same handwriting, and has always been approved.")),
@@ -39,7 +39,7 @@ def page(v,notices):
     recovered='<ul class="rows">'+"".join(f'<li><div><h3>{n}</h3><p class="meta">{m}, {s}</p></div><p>{v(p,c)}</p></li>' for m,s,n,p,c in X.RECOVERED)+'<li class="int"><div><h3>{2}</h3><p class="meta">{0}. {1}</p></div><p>{4}</p></li></ul>'.format(*X.EXTRA)
     after=dict(collections=f'''
       <h2 id="recovered">Objects recovered in 2026</h2>
-      <p>{v("The retrieval team collected seven objects during the year. Each was cleaned, photographed and given a catalog number before being placed in storage.","The retrieval team collected seven objects. Each has been given a room and turned to face the wall. None of them has complained so far, apart from the piano.")}</p>
+      <p>{v("The retrieval team collected seven objects during the year. Each was cleaned, photographed and given a catalog number before being placed in storage.","The retrieval team collected seven objects. Each has been given a room and turned to face the wall, and only the piano has complained.")}</p>
       {recovered}''')
     for i,t,col,rows,(p,c),note in T:
         body="".join(f'<tr class="int"><th scope="row">{label(a)}</th><td>{num(y)}</td></tr>' if x is None else f'<tr><th scope="row">{label(a)}</th><td>{same(num(x),num(y))}</td></tr>' for a,x,y in rows)
@@ -88,7 +88,7 @@ def page(v,notices):
       {rows3(X.MONTHS)}
       <p>{v(f"The Department issued {notices} public notices during the year. Those of general interest are listed under <a href='notices.html'>Notices</a>.",f"The Department issued {notices} public notices during the year. The ones that could be explained are listed under <a href='notices.html'>Internal alerts</a>.")}</p>
       <h2 id="goals">Goals for 2026</h2>
-      <p>{v("The Department sets goals at the start of each year and reports on them here. Four of the five goals for 2026 were met.","Goals are set in January, before anybody knows what kind of year it is going to be.")}</p>
+      <p>{v("The Department sets goals at the start of each year and reports on them here. Four of the five goals for 2026 were met.","Goals are set in January, before it is clear what kind of year it is going to be.")}</p>
       <ul class="rows">{"".join(f'<li><div><h3>{g}</h3><p class="meta">{same(*r)}</p></div><p>{v(*d)}</p></li>' for g,r,d in X.GOALS)}</ul>{out}
       <h2 id="requests">Records requests</h2>
       {paras(X.REQUESTS)}
