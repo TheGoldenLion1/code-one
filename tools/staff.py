@@ -73,6 +73,30 @@ dict(id="supplies",name="Gwen Abbott",job="Supply driver",slug="facilities-and-g
  ("Everybody’s glad to see the truck. Can’t say that about every job.","They put the kettle on when they hear me on the gravel. I’ve had tea in every strange place this country’s got, and it’s the same people in all of them. First thing they ask is how the others are doing."),
  ("Check your load twice. Carry spare fuses. Carry spare spare fuses.","If it’s on there in pencil, buy the good one."),
 ]),
+dict(id="hollis-gap",name="Calvin Brandt",job="Ranger, evenings",slug="field-operations",office="Field Operations",joined="2019",based=("Hollis Gap, Pennsylvania","Hollis Gap, Pennsylvania. The waiting room, from nine until ten"),a=[
+ ("I look after the walking path at Hollis Gap and the old station beside it. The waiting room is closed for repairs, and I’m sorry about that. People ask me when it will be finished, and I’m sorry about that too.","I put on a cap, and at 9:55 I tell the passenger that the train is late. I’ve done it more than a thousand times now. You could just say the words, I suppose. But I’m sorry every time, and I think that’s the part that helps."),
+ ("I start at two, walk the path both ways and clear whatever has come down in the wind. Then I check the lamps, because people do stay out later than they mean to.","Stove at nine, two cups. At 9:55 I go out and look up the line, and I really do look, because it would be wrong not to. There’s no line. There’s gravel, and usually a rabbit. Then I go back in and say it. The passenger always tells me not to worry, and asks after my mother’s knee."),
+ ("The first warm evening of the year, when the whole town seems to come out for a walk at the same time.","On November 2 the window hummed, and the passenger got up. I’d wondered for years what I would say, and what I said was, “Have you got everything?” Then it stopped, and we had coffee. I was relieved. I haven’t mentioned that to the passenger. I think the passenger knows."),
+ ("Carry a spare flashlight, and lend it to people. They nearly always bring it back.","Don’t ask to see the ticket. I did, in my first week, before I had read the rules. I apologized for a month. I was forgiven every single time, which was worse."),
+]),
+dict(id="tamsen-ridge",name="Ines Calder",job="Dispatcher",slug="field-operations",office="Field Operations",joined="2014",based=("Tamsen Ridge ranger station, Washington","Tamsen Ridge ranger station, Washington. The desk in front of the cupboard"),a=[
+ ("I answer the radio at a ranger station in a rainforest. Most calls are about rain. I confirm that there is some.","At six o’clock the lookout calls in tomorrow’s weather. The lookout has no staff and no radio. The radio is in the cupboard behind me, drying my gloves. Outlook: damp, with a chance of paperwork."),
+ ("Early calls from the trail crews, then the log, then the late calls from the trail crews. Evening report at six. Occasional drizzle indoors, near the filing cabinet.","At 5:59 I pick up the pen. Station, sky, wind, visibility, good night. It takes forty seconds, and in twelve years I have not crossed out a word. Then I call the crews and tell them which socks."),
+ ("We had nineteen minutes of sun on August 3. I was outside for eleven of them.","One evening in April I had a terrible cold. It gave the station, the sky, the wind and the visibility, and then it said, “Soup.” There is no space on the form for that. I put it under remarks."),
+ ("Waterproof the thing that you think does not need it.","Say good night back. I forgot, once. The next day was fair, exactly as forecast, but I thought that it was a little cool."),
+]),
+dict(id="quill-flat",name="Milo Tran",job="Assistant surveyor",slug="survey-and-mapping",office="Survey and Mapping",joined="2024",based=("Quill Flat, Texas","Quill Flat, Texas. An office of my own, currently eleven feet from where they put it"),a=[
+ ("I check boundary markers, which is a real job, and I still can’t believe that they gave it to me! Each one gets measured, photographed and left exactly where it is. Especially that last part.","So I’m the one who asked about the stars. I’d love to say that I had a theory. I didn’t! It was a clear night, I was new, and I had already used up all my other questions."),
+ ("Up early, because by noon the equipment is too hot to hold. Measure it, write it down, drive to the next one. I also help to redraw the local map, which needs it more often than you’d think.","First I check the marker (it’s fine, it’s always fine), and then I check everything else. They gave me an office to say thank you. It moved in November, with me in it. I had a full cup of coffee at the time, and I didn’t spill any!"),
+ ("The night sky out here. I’m not even going to pretend that it’s close.","After I asked, it went completely quiet. Nobody would look at me. Then the crew chief walked all the way to the truck, came back with a shovel, handed it to me and said, “Well, go on, then.” Best day of my life."),
+ ("Ask the question. If it’s a silly one, you’ve lost ten seconds.","Ask the question. If it’s a silly one, you’ve lost ten seconds. If it isn’t, somebody should go and get sandwiches."),
+]),
+dict(id="lake-ansel",name="Dot Lindqvist",job="Site crew, winters",slug="field-operations",office="Field Operations",joined="2010",based=("Lake Ansel, Minnesota","The shore at Lake Ansel, Minnesota. Only ever the shore"),a=[
+ ("Winter crew. I put up the thin ice signs, and then I stand next to them, because people do not read signs. If a person in an orange hat has ever yelled at you to get off a lake, hello again.","I watch a hut. Every morning there are cards on the table for however many of us turned up, and I was not raised to leave a hand unplayed."),
+ ("Measure the ice by the shore. Change the number on the sign. Turn back a man who says that his truck has been out on worse. Lunch. Turn back his brother.","We don’t go out there. But I’ve got good binoculars and a deck of my own, so I copy my hand onto the tailgate and play it from here. I hold up a card, and the next time I look, there’s one down on the table. I’m behind by 141 games. It doesn’t cheat. Believe me, I’ve looked into it."),
+ ("The first thermos of the day. The second one is also good.","February 2022. I won one! Next morning there were two fish on the plate, same as always, and one of them had a little paper flag in it."),
+ ("Ice is never completely safe. Read the sign. If you can’t find the sign, look for the hat.","Count the crew, then count the cards. If there’s one hand too few, you pack up and everybody goes home together. I had four aces the day that happened. I put them down and drove."),
+]),
 ]
 EDITH=dict(id="edith-sorrel",joined="1951",a=[
  "Surveying.",
@@ -107,7 +131,7 @@ def page(v):
           <div><dt>Based at</dt><dd>Currently in the field</dd></div>
         </dl>
         {" ".join(f"<h3>{q}</h3> <p>{pencil(a)}</p>" for q,a in zip(QUESTIONS,EDITH["a"]))}
-        <div class="panel memo"><h3>Note from Public Information</h3><p>We sent ten forms and received eleven. We have printed what we were given. J. Whitlock.</p></div>
+        <div class="panel memo"><h3>Note from Public Information</h3><p>We sent fourteen forms and received fifteen. We have printed what we were given. J. Whitlock.</p></div>
       </article>'''
     toc+=f'<li class="int"><a href="#{EDITH["id"]}">Edith Sorrel</a><br><span class="meta">Currently in the field</span></li>'
     return f'''
@@ -134,7 +158,7 @@ def page(v):
       <ul class="sidelist"><li><a href="#directors">Directors</a></li>{toc}</ul>
     </nav>
     <div class="office-main">
-      <p>{v("The Department has 235 employees across the country. Some work at headquarters, but most spend their days outdoors, at gates, on trails and in small huts a long way from the nearest town. We asked ten of them to tell you about their work in their own words.","Each person was sent the same four questions twice. The first set of answers was for the public. The second was for us. There was no word limit, and none was needed.")}</p>
+      <p>{v("The Department has 235 employees across the country. Some work at headquarters, but most spend their days outdoors, at gates, on trails and in small huts a long way from the nearest town. We asked fourteen of them to tell you about their work in their own words.","Each person was sent the same four questions twice. The first set of answers was for the public. The second was for us. There was no word limit, and none was needed.")}</p>
       <p>{v("Staff photographs are being updated and will be added when they are ready.","A group photograph was taken in the parking lot in September, and it is a good one. Everyone is smiling. It has one more person in it than the parking lot did, at the back, slightly out of focus, holding a lamp. It hangs in the Director’s office.")}</p>
       <h2 id="directors">Directors</h2>
       <ul class="rows">{"".join(f'<li><div><h3><a href="office-{s}.html">{n}</a></h3><p class="meta">{t}</p></div><p>{v(p,c)}</p></li>' for n,t,s,p,c in DIRECTORS)}</ul>{out}

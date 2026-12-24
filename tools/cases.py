@@ -419,9 +419,26 @@ EXHIBITS={
 ],
 }
 import casetext as CT
+import casedocs,re
 def bar(t): return f'<span class="pub"><span class="bar" aria-hidden="true">{t}</span><span class="sr">[redacted]</span></span><span class="int reveal"> {t}</span>'
 def title(c,v): return v(c["title"],c["cleared_title"]) if "cleared_title" in c else c["title"]
-def render(c,v,all_):
+def profile(slug):
+    """A link to the person on the staff page who looks after this place, if there is one."""
+    import staff
+    return "".join(f'<li><a href="staff.html#{s["id"]}">Staff profile: {s["name"]}</a></li>' for s in staff.STAFF if s["id"]==slug and isinstance(s["name"],str))
+def contents(h):
+    """Gives every section of a case file an id made from its public title and fills in the On this page menu."""
+    toc=[]; seen=set()
+    def one(m):
+        i=re.sub(r"[^a-z]+","-",re.sub("<[^>]+>","",re.sub(r'<span class="int">.*?</span>',"",m[2])).lower()).strip("-")
+        assert i and i not in seen,("two sections with the same name",i); seen.add(i)
+        toc.append(f'<li{" class=int" if "int" in (m[1] or "") else ""}><a href="#{i}">{m[2]}</a></li>'.replace("class=int",'class="int"'))
+        return f'{m[1] or ""}<h2 id="{i}">{m[2]}</h2>'
+    h=re.sub(r'(<div class="int[^"]*">\s*)?<h2>(.*?)</h2>',one,h)
+    return h.replace('<ul class="sidelist"></ul>',f'<ul class="sidelist">{"".join(toc)}</ul>',1)
+def render(c,v,all_): return contents(layout(c,v,all_))
+def layout(c,v,all_):
+    D=lambda place:casedocs.after(c["slug"],place,v,bar)
     form,office,rp,ri=PAPER[c["slug"]]
     n=all_.index(c); step=lambda k,l:f'<a class="{l.lower()}" href="case-{all_[k]["slug"]}.html"><span>{l} case</span>{title(all_[k],v)}</a>'
     pager=(step(n-1,"Previous") if n else "")+(step(n+1,"Next") if n+1<len(all_) else "")
@@ -437,9 +454,9 @@ def render(c,v,all_):
   </div>
 </section>
 <section>
-  <div class="wrap office">
+  <div class="wrap office aboutpage annual officepage casepage">
     <div class="panel glance">
-    <h2>Case details</h2>
+    <h2 id="details">Case details</h2>
     <dl class="facts">
       <div><dt>Case number</dt><dd>{c["no"]}</dd></div>
       <div><dt>Location</dt><dd>{c["place"]}</dd></div>
@@ -449,6 +466,10 @@ def render(c,v,all_):
       <div><dt>{"Last revised" if c["slug"]=="staff-guidance" else v("Findings issued","Last revised")}</dt><dd>{rp if rp==ri else v(rp,ri)}</dd></div>
     </dl>
     </div>
+    <nav class="panel toc" aria-label="On this page">
+      <h2 id="contents">On this page</h2>
+      <ul class="sidelist"></ul>
+    </nav>
     <div class="office-main">{CT.countdown() if c["slug"]=="harrow-basin" else ""}
     <div class="versions">
     <div class="told">
@@ -459,26 +480,20 @@ def render(c,v,all_):
       <h2>Internal finding</h2>
       <p>{c["found"]}</p>
     </div>
-    </div>{CT.background(d,v)}
+    </div>{CT.background(d,v)}{D("background")}
     <h2>Timeline</h2>
     <ol class="rows timeline">
 {chr(10).join(f'      <li><h3>{a}</h3><p>{b}</p></li>' for a,b in c["time"])}
-    </ol>{CT.readings(d,v)}{CT.statement(d,v)}{CT.since(d,v)}{CT.rules(d,v)}
+    </ol>{D("timeline")}{CT.readings(d,v)}{D("readings")}{CT.statement(d,v)}{CT.since(d,v)}{D("since")}{CT.rules(d,v)}
     <h2>{v("Attachments","Evidence")}</h2>
     <ol class="rows exhibits">
 {chr(10).join(f'      <li><h3><span class="meta">Exhibit {"ABCDEFGH"[k]}</span>{a}</h3><p>{v(p,q)}</p></li>' for k,(a,p,q) in enumerate(EXHIBITS[c["slug"]]))}
     </ol>
     <div class="int panel memo message"><h2>Note to file</h2><p>{c["note"]}</p></div>
-    </div>
-    <div class="office-side">
-    <div class="panel">
-      <h2>Assigned personnel</h2>
-      <dl>{"".join(f'<dt>{a}</dt><dd>{b}</dd>' for a,b in c["people"])}</dl>
-    </div>
-    <div class="panel">
-      <h2>Related records</h2>
-      <ul class="sidelist">{"".join(f'<li><a href="case-{s}.html">{title(t[s],v)}</a></li>' for s in c["rel"])}</ul>
-    </div>
+    <h2>Assigned personnel</h2>
+    <dl class="people">{"".join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a,b in c["people"])}</dl>
+    <h2>Related records</h2>
+    <ul class="sidelist linkgrid">{"".join(f'<li><a href="case-{s}.html">{title(t[s],v)}</a></li>' for s in c["rel"])}{profile(c["slug"])}</ul>
     </div>
   </div>
 </section>

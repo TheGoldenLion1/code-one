@@ -33,7 +33,8 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
   like a lawyer, S.W.O.R.D. sends clipped military points, the sheriff is folksy, Tolliver is courtly and Ostrander is tart.
 - On the staff page: Marian Tate is exact and a little severe, Elias Kwan is chatty from living alone, Josie Ortega is young and casual, Seven is brief,
   Bernard Oyelaran is formal and old-fashioned, Priya Nair is wry, Tom Hadley is folksy and cheerful, Denise Fowler is a warm talker, Samuel Reyes is
-  gentle and plain, and Gwen Abbott is a trucker of few words. Edith's own answers are short and should not be rewritten.
+  gentle and plain, Gwen Abbott is a trucker of few words, Calvin Brandt is earnest and always sorry, Ines Calder is deadpan and talks like a forecast, Milo Tran is
+  new and excitable, and Dot Lindqvist is a competitive card player. Edith's own answers are short and should not be rewritten.
 - The humor comes from understatement. Staff notes are the only informal, personal writing.
 - The Department makes rules after something goes wrong, not before.
 
@@ -212,7 +213,12 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - Marian Tate, payroll. Elias Kwan, Cold Ferry observer (twelve chairs). Josie Ortega, night watch at Lantern Caves, who was there in 2018 when
   the other watcher vanished. "Seven", Harrow Basin perimeter, on shift March 2, 2027, when the count reaches seven. Bernard Oyelaran, night storage.
   Priya Nair, the eleventh surveyor, who is paired with Edith. Tom Hadley, the inspector from Bitter Fork Trail. Denise Fowler, the 2012 caller who was
-  told the truth. Samuel Reyes, visitor care. Gwen Abbott, supply driver.
+  told the truth. Samuel Reyes, visitor care. Gwen Abbott, supply driver. Calvin Brandt, the evening ranger at Hollis Gap. Ines Calder, the dispatcher
+  at Tamsen Ridge. Milo Tran, the Quill Flat trainee who asked about the stars. Dot Lindqvist, winter crew at Lake Ansel, who plays the hut at cards
+  from the shore and is 141 games behind. Fourteen forms were sent and fifteen came back.
+- Calvin was relieved when the train did not come. Milo's office has moved eleven feet. The Tamsen Ridge voice once added "Soup" when Ines had a cold.
+- Five case files have a document of their own: Hollis Gap (timetable), Tamsen Ridge (log page), Station Island (the twelve stops, all at noon),
+  Quill Flat (Bexley's letter) and Lake Ansel (the license). Keep them rare, and do not name the other eleven stops.
 - Edith asks Josie how the book ends. The September 2026 group photograph has one extra person in it, at the back, holding a lamp.
 - A long ladder has been added to the supply list in pencil. Nobody has asked for it yet.
 

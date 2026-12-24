@@ -76,7 +76,8 @@ def page(v,rows,latest,records):
     def open_(o):
         n,s,slug,p,i=o
         return f'<h3><a href="case-{slug}.html">{n}</a></h3><p class="meta">{s}</p>',f"<p>{v(p,i)}</p>"
-    R=lambda L,num=False:rows([(f"<h3>{f'{k}. ' if num else ''}{a}</h3>",f"<p>{v(p,i)}</p>") for k,(a,p,i) in enumerate(L,1)])
+    R=lambda L:rows([(f"<h3>{a}</h3>",f"<p>{v(p,i)}</p>") for a,p,i in L])
+    S=lambda L:'<ol class="steps">'+"".join(f"<li><h3>{a}</h3><p>{v(p,i)}</p></li>" for a,p,i in L)+"</ol>"
     # The greeting is hidden until script.js checks the date. The dates are in script.js
     return f'''
 <div class="greeting" id="greeting" hidden>
@@ -138,7 +139,7 @@ def page(v,rows,latest,records):
   <div class="wrap">
     <h2 id="reporting">Reporting an unusual discovery</h2>
     <p>{v("If you find something on public land that you cannot explain, you can help by leaving it alone and telling the Department. Follow these steps.","Members of the public often find things before we do. These are the instructions they are given, and the ones who follow them are usually fine.")}</p>
-{R(REPORTING,True)}
+{S(REPORTING)}
     <p><a class="button" href="report.html">Submit a report</a></p>
   </div>
 </section>

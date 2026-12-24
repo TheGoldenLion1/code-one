@@ -506,6 +506,31 @@ html:not(.js) .nudge{display:none}
   .linkgrid li:nth-child(2){border-top:0}
 }
 
+/* Case files: one-off documents on their own sheet, and the people assigned to the case */
+.paper{border:1px solid var(--muted,var(--line));padding:1.1rem 1.25rem 1.25rem;margin-top:.75rem}
+.paper>*{margin:0}.paper>*+*{margin-top:.85rem}
+.paper>*{max-width:none!important}
+.paper tbody tr{background:none!important}.paper tbody :is(td,th){background:none!important}
+.paper>.meta{padding-bottom:.75rem;border-bottom:2px solid var(--text)}
+.paper td,.paper thead th:last-child{text-align:left;white-space:normal;vertical-align:top}
+.paper thead th{background:none;color:var(--text);border-bottom:1px solid var(--text)}
+.paper tbody th{white-space:nowrap;vertical-align:top}
+.paper :is(th,td){padding:.55rem .9rem .55rem 0}
+@media(max-width:46rem){.papertable{font-size:.95rem}.paper{padding-inline:1rem}}
+@media(max-width:24rem){
+  .papertable{font-size:.88rem}
+  .log :is(tbody,tr,th,td){display:block}
+  .log thead{display:none}
+  .log tr{padding:.5rem 0;border-bottom:1px solid var(--line)}
+  .paper .log tbody :is(th,td){border:0;padding:.1rem 0}
+  .log tbody th{font-weight:700}
+}
+[data-view=cleared] .paper :is(td,tbody th,p:not(.meta)){font-family:"Courier Prime","Courier New",monospace}
+.people{margin:.75rem 0 0;border-top:2px solid var(--text)}
+.people div{padding:.7rem 0;border-bottom:1px solid var(--line)}
+.people dt{font-weight:700;margin:0}.people dd{margin:0}
+.casepage .told h2{margin-top:0}
+
 /* Paper: black text on white, with the seal and the fan fiction notices. No menus or buttons */
 @media print{
   html,html[data-view=cleared]{color-scheme:light;--page:#fff;--panel:#fff;--text:#000;--muted:#333;--line:#999;--link:#000;--accent:#000;--field:#fff}

@@ -503,5 +503,5 @@ def statement(d,v):
     if "statement" not in d: return ""
     p=" ".join(f"<p>{v(a,b)}</p>" if a else f'<p class="int">{b}</p>' for a,b in d["statement"])
     return f'\n    <div class="panel memo message"><h2>{v(*d["statement_title"])}</h2>{p}</div>'
-def since(d,v): return "" if "since" not in d else f'\n    <h2>{v(*d["since_title"])}</h2>\n    <ul class="rows">{rows((y,v(p,i)) for y,p,i in d["since"])}</ul>'
+def since(d,v): return "" if "since" not in d else f'\n    <h2>{v(*d["since_title"])}</h2>\n    <ul class="rows years">{rows((y,v(p,i)) for y,p,i in d["since"])}</ul>'
 def rules(d,v): return "" if "rules" not in d else f'\n    <h2>{v(*d["rules_title"])}</h2>\n    <ul class="rows">{rows((v(a,c),v(b,e)) for a,b,c,e in d["rules"])}</ul>'

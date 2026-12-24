@@ -4,7 +4,7 @@ def rows(items): return '<ul class="rows">'+"".join(f"<li><h3>{a}</h3><p>{b}</p>
 def table(head,items,total=None):
     foot=f'<tfoot><tr><th scope="row">{total[0]}</th><td>{total[1]}</td></tr></tfoot>' if total else ""
     return f'<table><thead><tr><th scope="col">{head[0]}</th><th scope="col">{head[1]}</th></tr></thead><tbody>'+"".join(f'<tr><th scope="row">{a}</th><td>{b}</td></tr>' for a,b in items)+f"</tbody>{foot}</table>"
-def steps(items): return rows([(f"{n}. {a}",b) for n,(a,b) in enumerate(items,1)])
+def steps(items): return '<ol class="steps">'+"".join(f"<li><h3>{a}</h3><p>{b}</p></li>" for a,b in items)+"</ol>"
 FICTION='<p class="meta">This section is part of the fiction. It does not describe the website.</p>'
 # Requests received in 2026: public label, cleared label, number. Must total 164.
 REQUESTS=[("Answered: no matching record","Denied: we said there was no record",71),("Answered: record under review","Denied: we said it was under review",58),("Answered: withheld for safety or privacy","Denied: we said it was for their own good",34),("Referred to the Director","Referred to the Director",1)]

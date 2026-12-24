@@ -136,7 +136,7 @@ def page(v,rows):
 <section>
   <div class="wrap">
     <h2 id="after">After you report</h2>
-{R(AFTER)}
+    <ol class="steps">{"".join(f"<li><h3>{a}</h3><p>{v(p,c)}</p></li>" for a,p,c in AFTER)}</ol>
     <p>{v("The Department received 1,204 reports in 2026. The <a href='annual-report.html'>annual report</a> shows what they were about and how they were explained.","The Department received 1,204 reports in 2026 and answered 1,205. The extra answer was correct. See the <a href='annual-report.html'>annual report</a>.")}</p>
   </div>
 </section>

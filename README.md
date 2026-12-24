@@ -18,6 +18,7 @@ from the `main` branch. No installs are needed.
 - `tools/hometext.py`: the home page
 - `tools/cases.py`: the case files
 - `tools/casetext.py`: the longer case file sections, such as background, statements and readings
+- `tools/casedocs.py`: the one-off documents in a few case files, such as a timetable or a letter
 - `tools/abouttext.py`: the text of the About page
 - `tools/offices.py`: the office pages
 - `tools/officetext.py`: the longer office descriptions, duties and teams. Team sizes must add up
