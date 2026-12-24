@@ -23,7 +23,7 @@ SECTIONS=[
  (1962,"Name badges are not worn at Harrow Basin.","Names are not used at Harrow Basin. If you hear yours, it was not a colleague."),
  (1974,"Work in pairs.","Work in pairs. Before leaving, confirm that it is the same pair."),
  (1974,"Lunch is thirty minutes.","Lunch is thirty minutes. Use two watches."),
- (2026,"Take lost property to Visitor Services by the end of the day.","Take lost property to Visitor Services by the end of the day. If it is a person, stay until somebody comes."),
+ (2026,"Take lost property to Visitor Services by the end of the day.","Take lost property to Visitor Services by the end of the day. If it is a person, stay with them until they are met."),
 ]),
 ("telephones","Telephones",[
  (1951,"Keep calls short and polite."),
@@ -37,7 +37,7 @@ SECTIONS=[
 ]),
 ("shared-spaces","Shared spaces",[
  (1971,"Do not hang pictures in the hallway.","Do not hang pictures over the outline in the hallway. They do not stay up."),
- (1991,"Wash your own cup.","Wash your own cup. The extra one is being washed by somebody."),
+ (1991,"Wash your own cup.","Wash your own cup. The extra one has already been washed."),
  (2009,"Label food in the refrigerator. Unlabeled food is thrown away on Fridays."),
  (2026,"Report faults in the building to Facilities and Grounds.","Report faults to Facilities and Grounds. An extra room is not a fault."),
 ]),
@@ -73,7 +73,7 @@ def page(v):
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="records.html">Reading Room</a></li><li aria-current="page">Employee handbook</li></ol></nav>
     <h1>Employee handbook</h1>
-    <p>{v("Rules on attendance, equipment, leave and the use of shared spaces. Published so that the public may see how the Department works.","Rules on attendance, equipment, leave and the use of shared spaces. Each was added for a reason. Please do not ask for it.")}</p>
+    <p>{v("Rules on attendance, equipment, leave and the use of shared spaces. The handbook is published so that the public may see how the Department works.","Rules on attendance, equipment, leave and the use of shared spaces. Each was added for a reason, which will not be given.")}</p>
   </div>
 </section>
 <section>
@@ -98,7 +98,7 @@ def page(v):
       <h2 id="first">Your first month</h2>
       {R(HT.FIRST)}{out}
       <h2 id="reserved">{k}. {v("Reserved","Untitled")}</h2>
-      <p>{v("This section is reserved for future use.","This section was written between 1959 and 1971. The page is blank. It is still in force.")}</p>
+      <p>{v("This section is reserved for future use.","This section was written between 1959 and 1971. The page is blank, and it is still in force.")}</p>
       <h2 id="asking">Questions and exceptions</h2>
       {R(HT.ASKING)}
       <h2 id="changes">Changes to the rules</h2>
