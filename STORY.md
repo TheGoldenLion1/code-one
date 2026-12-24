@@ -26,6 +26,8 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
   warm and Southern, Ranger Dufresne is dry, and the Saint Orrin clerk is proud of never miscounting.
 - The directors sound different too: Amory gives short orders, Dufresne is dry and plain, Pruitt is courteous and fond of the rooms, Bexley is gentle and
   waiting, Whitlock is calm and kind about the telephone, Calloway is warm, and Marsh is practical and a little stubborn.
+- In the letters, the wartime Reserve is cocky and jovial, Damage Control is a chatty cleanup crew who call Pruitt "Harold", the State Department writes
+  like a lawyer, S.W.O.R.D. sends clipped military points, the sheriff is folksy, Tolliver is courtly and Ostrander is tart.
 - The humor comes from understatement. Staff notes are the only informal, personal writing.
 - The Department makes rules after something goes wrong, not before.
 
