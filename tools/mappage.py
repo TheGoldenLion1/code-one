@@ -6,14 +6,14 @@ SITES=[("harrow","Harrow Basin","Wyoming","closed","active"),("lantern","Lantern
 # Closures are numbered. Places under observation use letters, so the public map never shows a gap where Nevada is.
 LABEL=lambda i:str(i) if i<6 else "ABCDE"[i-6]
 CLASSES=[
-("Open","Visitors are welcome during posted hours. The area is inspected at least once a year. Ordinary care is needed, as on any public land.","Nothing has happened here, or nothing that visitors have noticed. There are fewer of these every year."),
-("Closed or limited","Some or all of the area is restricted for safety, maintenance or wildlife protection. The reason and the review date are given in <a href=\"notices.html\">Notices</a>.","The site is contained. It cannot be moved, so we stay. It is not expected to improve."),
+("Open","Visitors are welcome during posted hours. The area is inspected at least once a year, and only ordinary care is needed, as on any public land.","Nothing has happened here, or at least nothing that visitors have noticed. There are fewer of these every year."),
+("Closed or limited","Some or all of the area is restricted for safety, maintenance or wildlife protection. The reason and the review date are given in <a href=\"notices.html\">Notices</a>.","The site is contained. What is here cannot be moved, so we stay. It is not expected to improve."),
 ("Under observation","","The site is harmless so far. It is left open, because a fence would make people curious. Personnel visit twice a year and compare notes with the previous visit."),
-("Recovery site","","Something was found here and taken away. The place is empty now. It is checked on the map and not in person."),
+("Recovery site","","Something was found here and taken away, and the place is empty now. It is checked on the map and not in person."),
 ]
 READ=[
 ("Symbols","A green circle marks an area that is open. A yellow diamond marks an area that is closed or limited. Each symbol also has a number or letter that matches the list of locations.","A square means that we are inside the fence. A triangle means that we are pretending to be on holiday. A diamond means that it depends on the time of day."),
-("Position","Symbols show the general area and not the exact entrance. Use the signs on the road, and do not rely on this map for directions.","Symbols show where each site was when the map was drawn. This is close enough for all but one of them."),
+("Position","Symbols show the general area and not the exact entrance. Visitors should follow the signs on the road and should not rely on this map for directions.","Symbols show where each site was when the map was drawn. This is close enough for all but one of them."),
 ("Boundaries","State lines are based on public census data. The boundaries of Department land are not shown because they are too small to see at this scale.","The boundaries are not shown. At this scale they would be too small to see, apart from Harrow Basin, which would be too large."),
 ("Updates","Survey and Mapping reviews this map whenever a notice is issued. The date of the last review is at the bottom of the page.","Survey and Mapping reviews this map whenever a notice is issued. Corrections in pencil are accepted without discussion."),
 ]
@@ -21,8 +21,8 @@ VISIT=[
 ("Check the notices","Conditions can change at short notice. Read the <a href=\"notices.html\">current notices</a> on the day you travel, and follow the signs when you arrive.","Conditions can change while they are being read. Read the <a href=\"notices.html\">current alerts</a> twice. If the second reading is different, do not go."),
 ("Use a current map","Older maps may not show recent changes to trails and roads. Printed maps are available at most visitor centers.","Older maps may show places that have asked to be left off. If a visitor has one, offer to replace it, and send us theirs."),
 ("Tell someone your route","Let someone know where you are going, how many people are with you and when you expect to return.","Let someone know how many of you there are. If they disagree when you get back, believe them."),
-("Prepare for the conditions","Bring water, warm clothing and a light. Many of these areas are remote and have no staff on site.","Bring water, warm clothing and a light. Bring a chair if you are staying. Do not bring a tape measure."),
-("Report anything unusual","Use the <a href=\"report.html\">report form</a>. Note the time and the nearest signpost if you can.","Direct visitors to the <a href=\"report.html\">report form</a>. Thank them. Do not agree with them.")]
+("Prepare for the conditions","Bring water, warm clothing and a light. Many of these areas are remote and have no staff on site.","Bring water, warm clothing and a light, and a chair if you are staying. Do not bring a tape measure."),
+("Report anything unusual","Use the <a href=\"report.html\">report form</a>, and include the time and the nearest signpost if you can.","Direct visitors to the <a href=\"report.html\">report form</a> and thank them. Do not agree with them.")]
 # Shown as a table under the map: public status, cleared status. The lakebed must stay cleared only.
 STATUS={"harrow":("Closed","Contained"),"lantern":("Lower level closed","Contained"),"cold-ferry":("Closed to aircraft","Contained"),"saint-orrin":("Open in daylight","Restricted"),"lakebed":(None,"Recovery site"),"pell-harbor":("Open","Under observation"),"station-island":("Open after noon","Under observation"),"bitter-fork":("Open","Under observation"),"marrow-swamp":("Open","Under observation"),"section-40":("Open","Under observation")}
 T=lambda s:20 if s=="watch" else 11
