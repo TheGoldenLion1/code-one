@@ -24,6 +24,8 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - Each witness has their own voice: Akana is blunt, the Cold Ferry observer writes chatty letters, the Bitter Fork inspector is fussy, the Station Island
   camper is a rambling 1983 teenager, the Harrow Basin technician is rattled, the Pell Harbor captain is salty, the Marrow Swamp birdwatcher is
   warm and Southern, Ranger Dufresne is dry, and the Saint Orrin clerk is proud of never miscounting.
+- The directors sound different too: Amory gives short orders, Dufresne is dry and plain, Pruitt is courteous and fond of the rooms, Bexley is gentle and
+  waiting, Whitlock is calm and kind about the telephone, Calloway is warm, and Marsh is practical and a little stubborn.
 - The humor comes from understatement. Staff notes are the only informal, personal writing.
 - The Department makes rules after something goes wrong, not before.
 
