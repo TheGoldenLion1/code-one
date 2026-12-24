@@ -22,7 +22,8 @@ from the `main` branch. No installs are needed.
 - `tools/offices.py`: the office pages
 - `tools/officetext.py`: the longer office descriptions, duties and teams. Team sizes must add up
 - `tools/staff.py`: the staff page. Add a person to the list
-- `tools/notices.py`: public notices. Add new ones at the top of the list
+- `tools/notices.py`: public notices. Add new ones at the top of the list. The newest five are
+  shown in full and the rest fold down to a title
 - `tools/annual.py`: the 2026 annual report. Public totals must add up and cleared totals must not;
   the build stops if either is wrong
 - `tools/annualtext.py`: the longer text of the annual report

@@ -447,3 +447,12 @@ html:not(.js) .nudge{display:none}
 .simplified{border-bottom:1px solid var(--line)}
 .simplified .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:0 .6rem;padding-block:.6rem}
 .simplified p{margin:0}
+
+/* Earlier notices fold down to their titles */
+.earlier{margin-top:1rem;border-top:2px solid var(--text)}
+.earlier .doc{scroll-margin-top:1rem}
+.earlier .doc>div{background:none;padding:0 0 .75rem 1.2rem;margin:0}
+.earlier .tag{display:inline-block;margin-left:.4rem;padding:.05rem .5rem;font-size:.85rem}
+.earlier .facts{margin:.75rem 0;column-gap:1.5rem}
+.earlier .facts dt{font-size:.875rem}.earlier .facts dd{font-size:1rem}.earlier .facts div{padding:.5rem 0}
+@media(max-width:45.99rem){.earlier .tag{display:block;margin:.35rem 0 0}}

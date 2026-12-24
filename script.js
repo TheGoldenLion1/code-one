@@ -131,6 +131,10 @@ function openLinked() {
 }
 addEventListener("hashchange", openLinked);
 openLinked();
+// A link to the record already in the address bar does not change the address, so open it here.
+document.addEventListener("click", event => {
+  if (event.target.closest?.('a[href^="#"]')?.hash === location.hash) openLinked();
+});
 
 // Harrow Basin countdown (cleared view). The voice says one number a day at 3:00 a.m.: 85 on December 14, 2026,
 // and zero on March 9, 2027. The date comes from the visitor's device and is not stored or sent.

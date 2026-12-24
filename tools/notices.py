@@ -135,13 +135,12 @@ ABOUT=[
 ("Notice numbers","Notices are numbered in order through the year. The Department issued 24 in 2026. Some apply only to staff or contractors and are not listed here, so the numbers on this page are not continuous.","The missing numbers are alerts with no dull version, although all seven were attempted. Number 2026-12 has been rewritten nineteen times and still makes people look up."),
 ("Signs and notices","Notices are posted at the entrance to the area as well as on this page. If the two are different, follow the sign.","If the sign and the notice are different, follow the sign. If the sign has changed since you walked past it, leave."),
 ]
+# The newest notices are shown in full. The rest fold down to a title, and open when they are tapped or linked to
+OPEN=5
 nid=lambda n:"n-"+n["no"]
 def page(v):
-    items="".join(f'''
-      <li id="{nid(n)}">
-        <div><p class="noticedate">{n["date"]}</p><p class="meta">{v("Notice","Alert")} {n["no"]}<span class="sep">, </span><br>{n["kind"]}</p><p class="tag{" on" if n["now"] else ""}">{"In effect" if n["now"] else "Ended"}</p></div>
-        <div><h2>{v(*n["title"])}</h2>
-          <p>{v(n["pub"],n["int"])}</p>
+    tag=lambda n:f'<{{0}} class="tag{" on" if n["now"] else ""}">{"In effect" if n["now"] else "Ended"}</{{0}}>'
+    text=lambda n:f'''<p>{v(n["pub"],n["int"])}</p>
           <p>{v(*n["more"])}</p>
           <p><strong>{v("What visitors should do:","What personnel should do:")}</strong> {v(*n["do"])}</p>
           <dl class="facts">
@@ -150,8 +149,18 @@ def page(v):
             <div><dt>Area affected</dt><dd>{same(v,n["area"])}</dd></div>
             <div><dt>Approved by</dt><dd>{same(v,n["approved"])}</dd></div>
           </dl>
-          <p class="meta">Issued by <a href="office-{n["office"].lower().replace(" ","-")}.html">{n["office"]}</a>. {n["links"] if "links" in n else f'<a href="case-{n["case"]}.html">Related record</a>' if n["case"] else '<a href="map.html">See the map</a>'}</p></div>
-      </li>''' for n in NOTICES)
+          <p class="meta">Issued by <a href="office-{n["office"].lower().replace(" ","-")}.html">{n["office"]}</a>. {n["links"] if "links" in n else f'<a href="case-{n["case"]}.html">Related record</a>' if n["case"] else '<a href="map.html">See the map</a>'}</p>'''
+    items="".join(f'''
+      <li id="{nid(n)}">
+        <div><p class="noticedate">{n["date"]}</p><p class="meta">{v("Notice","Alert")} {n["no"]}<span class="sep">, </span><br>{n["kind"]}</p>{tag(n).format("p")}</div>
+        <div><h2>{v(*n["title"])}</h2>
+          {text(n)}</div>
+      </li>''' for n in NOTICES[:OPEN])
+    older="".join(f'''
+      <details class="doc" id="{nid(n)}">
+        <summary><b>{v(*n["title"])}</b><span class="meta">{n["date"]}. {v("Notice","Alert")} {n["no"]}, {n["kind"]} {tag(n).format("span")}</span></summary>
+        <div>{text(n)}</div>
+      </details>''' for n in NOTICES[OPEN:])
     return f'''
 <section class="pagehead">
   <div class="wrap">
@@ -164,6 +173,10 @@ def page(v):
     <div class="office-main">
     <ol class="rows notices">{items}
     </ol>
+    <h2 id="earlier">{v("Earlier notices","Earlier alerts")}</h2>
+    <p>{v("Select a notice to read it in full. Some of these are still in effect.","Select an alert to read it in full. Most of these have not finished.")}</p>
+    <div class="earlier">{older}
+    </div>
     <h2 id="about-notices">{v("About these notices","About these alerts")}</h2>
     <ul class="rows">{"".join(f"<li><h3>{a}</h3><p>{v(p,i)}</p></li>" for a,p,i in ABOUT)}</ul>
     </div>
