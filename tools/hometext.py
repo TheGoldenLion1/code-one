@@ -98,11 +98,19 @@ def page(v,rows,latest,records):
     </dl>
   </div>
 </section>
+<div class="int"><div class="wrap">{casetext.countdown()}</div></div>
+<section>
+  <div class="wrap">
+    <h2 id="department">About the Department</h2>
+    {"".join(f"<p>{v(p,i)}</p>" for p,i in ABOUT)}
+    <p><a href="about.html">Read about the Department</a></p>
+{rows([(f'<h3><a href="office-{s}.html">{n}</a></h3><p class="meta">{v(*k)}</p>',f"<p>{v(p,i)}</p>") for n,s,k,p,i in OFFICES])}
+  </div>
+</section>
 <section id="closures">
   <div class="wrap">
     <h2>{v("Current closures","Active containment sites")}</h2>
     <p>{v("The following areas are closed or subject to restricted access. Closures protect visitors, wildlife and the land itself. Each one is inspected regularly and reviewed at least once a year. Visitors must comply with all posted signs.","The following sites are under Department control. A fifth is not listed here, because the public version of this page must not have a gap in it. Personnel must not read this section aloud on site.")}</p>
-    {casetext.countdown()}
 {rows([closure(c) for c in CLOSURES])}
     <p><a href="map.html">See these on a map</a></p>
   </div>
@@ -118,14 +126,6 @@ def page(v,rows,latest,records):
   <div class="wrap">
     <h2 id="plan">{v("Before you visit","Before you go anywhere")}</h2>
 {R(PLAN)}
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <h2 id="department">About the Department</h2>
-    {"".join(f"<p>{v(p,i)}</p>" for p,i in ABOUT)}
-    <p><a href="about.html">Read about the Department</a></p>
-{rows([(f'<h3><a href="office-{s}.html">{n}</a></h3><p class="meta">{v(*k)}</p>',f"<p>{v(p,i)}</p>") for n,s,k,p,i in OFFICES])}
   </div>
 </section>
 <section>
