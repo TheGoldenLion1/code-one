@@ -171,7 +171,7 @@ def detail(v,R): return {
   ("1983","Overnight inspections are carried out during the summer.","A night crew reads a novel aloud to pass the time. The wind drops, and the insects stop. They do not start again until the crew comes back and finishes the book."),
   ("1988","Historical recordings are copied to protect the original tapes.","A records officer named June Whitlock hears that a ranger called Ray Dufresne has found a compass. She has heard the name before. She plays tape 6 to be sure."),
   ("2009","Ray Dufresne is appointed Director of Field Operations, which is responsible for the site.","Ray Dufresne becomes responsible for the basin and asks to hear tape 6. The room is left open. Director Dufresne listens once and says: well, it got that right."),
-  ("2026","The closure is extended through March 31, 2027. See <a href=\"notices.html#n-2026-19\">notice 2026-19</a>.","The hum returns, and then the voice. The crew on the rim hears it without equipment for the first time. See <a href=\"notices.html#n-2026-19\">alert 2026-19</a>."),
+  ("2026","The closure is extended through March 31, 2027. See <a href=\"notices.html#n-2026-19\">notice 2026-19</a>.","The hum returns, and then the voice. The crew on the rim hears it without equipment for the first time. Since December 21, it has left a short gap after each number, about as long as a reply. See <a href=\"notices.html#n-2026-19\">alert 2026-19</a>."),
  ],
  rules_title=("Information for visitors","Instructions for the perimeter crew"),
  rules=[

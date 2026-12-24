@@ -228,10 +228,22 @@ set in the Marvel Cinematic Universe. Spoilers for the cleared view.
 - The return date written on the compass tag.
 - What the second valley at Saint Orrin is, and who is in the boat.
 - Who the second director was, and why nobody discusses it.
-- What the voice at Harrow Basin is counting down to.
+- What the voice at Harrow Basin is, and why it needed to know that everyone was there.
 
 ## Coming up
 
 - **March 9, 2027:** the Harrow Basin countdown reaches zero. It began at 85 on
-  December 14, 2026, and drops by one each day. Post a notice that day. What happens is undecided.
+  December 14, 2026, and drops by one each day. Post a notice that day.
+  Decided by the project owner: a roll call. **Do not put any of this on the site before the day.**
+  - At 3:00 a.m. the voice says zero and then reads out all 235 employees, leaving a gap after each name until that person says "here".
+    Every office is staffed, and people hear their own names wherever they are.
+  - Ray Dufresne is read first. Amory has finally replied and let Ray stand at the fence. The voice has waited since 1962 for that answer.
+    It asks Ray one question. Ray answers and never tells anyone what it was. Ray comes to work the next day with a pencil.
+  - Edith Sorrel is read last. The gap lasts eleven minutes. Nobody at the fence hears a reply, but the voice says "thank you" and stops.
+  - Public version: trail maintenance at Harrow Basin is complete.
+  - Never reveal what the question was, whose voice it is, or whether Edith answered.
+  - On the day, update: a new notice, the Harrow Basin case file, home page, map, Ray's office page and these notes.
+- Hints already on the site (cleared view): the staff list came back with notes on how to say each name; Ray has been practicing one word;
+  since December 21 the voice leaves a gap after each number, long enough for a reply.
+- Saved for a bigger ending, not for March: Edith's line going slack for one minute.
 - Idea: a new case file written from the project owner's own idea.
