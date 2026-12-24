@@ -47,6 +47,9 @@ the truth (`class="int"`). In the tools, `v("public", "cleared")` writes both.
 Keep the layout plain: lists with thin lines, and no more than one shaded fact box in the side column. Rows of
 cards or boxes make the site look less official.
 
+Office pages give each kind of section its own form: numbered steps for a procedure, a table for teams and a short
+timeline for history. The On this page menu is made from the headings.
+
 Long sections fold: handbook guidance, the months of the annual report and older notices. Never fold the links at the
 bottom of the page, on any screen: showing them all looks more official. Write times as 6:40 a.m., not 06:40.
 

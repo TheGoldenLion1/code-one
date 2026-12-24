@@ -485,6 +485,27 @@ html:not(.js) .nudge{display:none}
 .folded .month{min-width:6.25rem}
 @media(max-width:39.99rem){.folded .month{display:block}}
 
+/* Office pages: numbered steps joined by a line, a short timeline and a staff table */
+.officepage .office-main .message{margin-top:2rem}
+.steps{list-style:none;margin:1rem 0 0;padding:0;counter-reset:step}
+.steps>li{position:relative;padding:0 0 1.5rem 3.25rem;counter-increment:step}
+.steps>li::before{content:counter(step);position:absolute;left:0;top:0;width:2.1rem;height:2.1rem;box-sizing:border-box;border:2px solid var(--text);border-radius:50%;background:var(--page);font-weight:700;line-height:calc(2.1rem - 4px);text-align:center}
+.steps>li:not(:last-child)::after{content:"";position:absolute;left:calc(1.05rem - 1px);top:2.1rem;bottom:0;border-left:2px solid var(--line)}
+.steps>li:last-child{padding-bottom:0}
+.steps h3{padding-top:.25rem}
+.steps p{margin:.2rem 0 0;max-width:62ch}
+.office-main .rows.years>li{grid-template-columns:3.5rem 1fr;gap:0 1.25rem;padding:.8rem 0;align-items:baseline}
+.teams tbody th{padding-block:.9rem}
+.teams tbody .meta{display:block;margin-top:.2rem;max-width:58ch;font-size:1rem;color:var(--text)}
+.teams td{vertical-align:top;padding-top:.9rem;white-space:nowrap}
+.linkgrid{border-top:2px solid var(--text);margin-top:.75rem}
+.linkgrid li:first-child{border-top:0}
+@media(min-width:46rem){
+  .office-main .rows:not(.notices)>li{align-items:baseline}
+  .linkgrid{display:grid;grid-template-columns:1fr 1fr;column-gap:2.5rem}
+  .linkgrid li:nth-child(2){border-top:0}
+}
+
 /* Paper: black text on white, with the seal and the fan fiction notices. No menus or buttons */
 @media print{
   html,html[data-view=cleared]{color-scheme:light;--page:#fff;--panel:#fff;--text:#000;--muted:#333;--line:#999;--link:#000;--accent:#000;--field:#fff}

@@ -1,5 +1,5 @@
 from cases import title
-import officetext as OT
+import officetext as OT,re
 def bio_section(title,paras):
     return f'''
       <h2>{title}</h2>
@@ -130,7 +130,7 @@ dict(slug="director",name="Office of the Director",est="1947",head="Constance Am
 dict(slug="field-operations",name="Field Operations",est="1947",head="Ray Dufresne",title="Director, Field Operations",since=v("Appointed 2009","Appointed 2009. Named in the Harrow Basin recording, 1962."),staff=v("118 employees","118 employees, counted twice daily"),
  intro=v("Field Operations maintains safe conditions on Department-managed land and carries out temporary closures.","Field Operations is first to arrive at every incident and last to leave. It secures the perimeter and controls who remembers seeing it."),
  say=v("Most of what we do is fences and signs. If you see one of ours, please take it seriously.","Every new hire asks me what tape 6 sounds like. Sounds like a fellow reading a list. You’ll be fine unless you’re on it."),
- cases=["cold-ferry","station-island","pell-harbor","hollis-gap","tamsen-ridge","section-40","marrow-swamp","lake-ansel","saint-orrin"]),
+ cases=["cold-ferry","station-island","hollis-gap","tamsen-ridge","pell-harbor","section-40","marrow-swamp","lake-ansel","saint-orrin"]),
 dict(slug="recovery-and-collections",name="Recovery and Collections",est="1952",head="Harold Pruitt",title="Director, Recovery and Collections",since=v("Appointed 1998","Appointed 1998. Has not taken leave. Does not say why."),staff=v("32 employees","32 employees. No two may hold the same key."),
  intro=v("Recovery and Collections preserves objects of historical interest found on federal land.","Recovery and Collections removes anomalous items from public land and keeps them away from the public, and from one another."),
  say=v("Every object has a story. Our role is to keep that story safe for future generations.","Drawer 14 is checked at 8:17 each evening. Record the bearing, and please do not record how it makes you feel, as we have enough of those."),
@@ -152,12 +152,36 @@ dict(slug="facilities-and-grounds",name="Facilities and Grounds",est=v("2027. Op
  say=v("If the lights work and the building is warm, you will never have to think about us, and that is how it should be.","Visitor Services has asked us to add its waiting room to the plans. Be glad to, once I find it. I’ve looked on all four floors, twice, with a flashlight. Please stop telling me it’s just past the stairs."),
  cases=[]),
 ]
+def contents(h):
+    """Gives every section heading an id made from its public title, and lists them for the On this page menu."""
+    toc=[]
+    def one(m):
+        pub=re.sub(r'<span class="int">.*?</span>',"",m[1])
+        i=re.sub(r"[^a-z]+","-",re.sub("<[^>]+>","",pub).lower()).strip("-")
+        toc.append(f'<li><a href="#{i}">{m[1]}</a></li>'); return f'\n      <h2 id="{i}">{m[1]}</h2>'
+    h=re.sub(r"(?:^|\n) {0,6}<h2>(.*?)</h2>",one,h)
+    return h.strip(),"".join(toc)
 def body(o,all_,cs,v,desc):
     x_=extras(v)[o["slug"]]
     t={c["slug"]:c for c in cs}
     cases="".join(f'<li><a href="case-{s}.html">{title(t[s],v)}</a><br><span class="meta">Case {t[s]["no"]}</span></li>' for s in o["cases"]) or '<li><a href="records.html">All records in the Reading Room</a></li>'
     cases=x_.get("records",cases)
     others="".join(f'<li><a href="office-{x["slug"]}.html">{x["name"]}</a><br><span class="meta">{desc[x["name"]]}</span></li>' for x in all_ if x is not o)
+    # What visitors need comes first, and the background of the office comes last
+    main=f'''{OT.about(o["slug"],v)}
+      <div class="panel memo message">
+        <h2>{v("Message from the Director","Internal memorandum")}</h2>
+        <p>{o["say"]}</p><p>{x_["say2"]}</p>
+        <p class="meta">{"Walter Bexley, Acting Director" if o["slug"]=="survey-and-mapping" else o["head"]+", Director"}</p>
+      </div>
+      <h2>{v("Responsibilities","Standing duties")}</h2>
+      {OT.intro(o["slug"],v)}<ul class="rows">{OT.duties(o["slug"],v)}</ul>{OT.steps(o["slug"],v)}{x_["more"]}{OT.teams(o["slug"],v,o["staff"])}{x_["bio"]}
+      <p>{v(*OT.TEXT[o["slug"]]["director"])}</p>{OT.history(o["slug"],v)}
+      <h2>{"Records" if not o["cases"] else "Records held by this office"}</h2>
+      <ul class="sidelist linkgrid">{cases}</ul>
+      <h2>Other offices</h2>
+      <ul class="sidelist linkgrid">{others}</ul>'''
+    main,toc=contents(main)
     return f'''
 <section class="pagehead casehead officehead">
   <div class="wrap">
@@ -170,7 +194,7 @@ def body(o,all_,cs,v,desc):
   </div>
 </section>
 <section>
-  <div class="wrap office">
+  <div class="wrap office aboutpage annual officepage">
     <div class="panel glance">
       <h2>At a glance</h2>
       <dl class="facts">
@@ -180,31 +204,12 @@ def body(o,all_,cs,v,desc):
         <div><dt>Personnel</dt><dd>{o["staff"]}</dd></div>
       </dl>
     </div>
+    <nav class="panel toc" aria-label="On this page">
+      <h2>On this page</h2>
+      <ul class="sidelist">{toc}</ul>
+    </nav>
     <div class="office-main">
-      {OT.about(o["slug"],v)}
-      <div class="panel memo message">
-        <h2>{v("Message from the Director","Internal memorandum")}</h2>
-        <p>{o["say"]}</p><p>{x_["say2"]}</p>
-        <p class="meta">{"Walter Bexley, Acting Director" if o["slug"]=="survey-and-mapping" else o["head"]+", Director"}</p>
-      </div>
-      <h2>{v("Responsibilities","Standing duties")}</h2>
-      {OT.intro(o["slug"],v)}<ul class="rows">{OT.duties(o["slug"],v)}</ul>{OT.steps(o["slug"],v)}
-      {OT.teams(o["slug"],v,o["staff"])}{x_["bio"]}
-      <p>{v(*OT.TEXT[o["slug"]]["director"])}</p>{OT.history(o["slug"],v)}{x_["more"]}
-    </div>
-    <div class="office-side">
-      <div class="panel">
-        <h2>{"Records" if not o["cases"] else "Records held by this office"}</h2>
-        <ul class="sidelist">{cases}</ul>
-      </div>
-      <div class="panel">
-        <h2>Other offices</h2>
-        <ul class="sidelist">{others}</ul>
-      </div>
-      <div class="panel">
-        <h2>Our people</h2>
-        <ul class="sidelist"><li><a href="staff.html">Meet our staff</a></li></ul>
-      </div>
+      {main}
     </div>
   </div>
 </section>'''

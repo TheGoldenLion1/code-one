@@ -159,7 +159,7 @@ TEXT={
   "Staff answer questions before concern becomes curiosity. New personnel practice on each other for a month. Training is complete when a trainee can describe a fire and leave the listener wondering about the parking."),
  ("Press statements","The office prepares statements for news organizations once information has been confirmed. Statements describe what is known, what the Department is doing and when an update can be expected.",
   "Statements are written before the incident where possible, and a supply is kept for each season. In August, two statements were issued for incidents that had not happened. One still has not."),
- ("Notices","Closures, changes to visiting hours and other updates are published in <a href=\"notices.html\">Notices</a>. Each notice gives the area affected, the dates and the approving official. The office published 24 notices in 2026.",
+ ("Notices","Closures, changes to visiting hours and other updates are published in <a href=\"notices.html\">Notices</a>. Each notice gives the area affected, the dates and the approving official. The office published 25 notices in 2026.",
   "Every notice is written twice and given one number. The dull version is published, and the other becomes an internal alert. The wrong one was sent out once, in full. The public took it as a joke and asked for more."),
  ("Records review","Reviewers read each record and remove personal details before release. A second reviewer checks the result. Released records can be read in the <a href=\"records.html\">Reading Room</a>.",
   "Reviewers remove the interesting parts, and a second reviewer reads what is left. If the second reviewer finishes it, more is removed. Reviewers who become interested are moved to parking permits."),
@@ -243,7 +243,7 @@ TEXT={
  ],steps_title=("How a repair is made","How the building is corrected"),steps=[
  ("Report","An employee reports a fault and gives the floor and room number. The request is numbered and answered on the same day, except that faults that could cause injury are dealt with at once.","An employee reports a fault and is asked for the room number, and then whether the room had that number yesterday. Reports of an extra door go to the front of the line. The person who made the report is asked to keep looking at it until we arrive."),
  ("Inspection","An engineer visits the room, checks the fault and compares it with the building plans. Nearby rooms are checked at the same time in case they are affected.","Two people attend. One looks at the room, and the other stays in the corridor holding the plans. If the person in the room stops answering, the one in the corridor reads the plans aloud until they find their way back."),
- ("Plan","The engineer decides what is needed, orders any parts and sets a time that will cause the least disturbance. Larger repairs are approved by the Director of the office.","Decide whether it is damage or a decision. Damage has rough edges, and a decision has skirting boards. We repair damage. If the building has gone to the trouble of painting it, we leave it and update the plans."),
+ ("Plan","The engineer decides what is needed, orders any parts and sets a time that will cause the least disturbance. Larger repairs are approved by the Director of the office.","Decide whether it is damage or a decision. Damage has rough edges, and a decision has baseboards. We repair damage. If the building has gone to the trouble of painting it, we leave it and update the plans."),
  ("Repair","The work is carried out by trained staff using suitable materials. The area is closed while work is under way, and signs show another route. The room is cleaned before it is handed back.","Do the work in one visit. Say what you are going to do before you do it. Do not whistle. In 2009 an electrician whistled in the east stairwell, and the second half of the tune came back a week later, from lower down than the stairwell goes."),
  ("Check","A second engineer inspects the finished work and signs the record. The building plans are corrected if anything has changed. The person who reported the fault is told that it has been completed.","A second person counts the doors, and the number goes in the book. If the number is higher than it was in the morning, thank the building, close the new one gently and put a chair in front of it."),
  ],teams=[
@@ -267,11 +267,11 @@ def intro(slug,v):
 def steps(slug,v):
     d=TEXT[slug]
     if "steps" not in d: return ""
-    return f'\n      <h2>{v(*d["steps_title"])}</h2>\n      <ol class="rows">'+"".join(f"<li><h3>{k}. {t}</h3><p>{v(p,i)}</p></li>" for k,(t,p,i) in enumerate(d["steps"],1))+"</ol>"
+    return f'\n      <h2>{v(*d["steps_title"])}</h2>\n      <ol class="steps">'+"".join(f"<li><h3>{t}</h3><p>{v(p,i)}</p></li>" for t,p,i in d["steps"])+"</ol>"
 def history(slug,v):
     d=TEXT[slug]
     if "history" not in d: return ""
-    return '\n      <h2>History of the office</h2>\n      <ul class="rows">'+"".join(f"<li><h3>{y}</h3><p>{v(p,i)}</p></li>" for y,p,i in d["history"])+"</ul>"
+    return '\n      <h2>History of the office</h2>\n      <ul class="rows years">'+"".join(f"<li><h3>{y}</h3><p>{v(p,i)}</p></li>" for y,p,i in d["history"])+"</ul>"
 def about(slug,v):
     return "<h2>About this office</h2>\n      "+"".join(f"<p>{v(p,i)}</p>" for p,i in TEXT[slug]["about"])
 def duties(slug,v):
@@ -280,5 +280,5 @@ def teams(slug,v,staff):
     d=TEXT[slug]; n=sum(t[1] for t in d["teams"])
     assert n==d["total"] and staff.count(f">{n} employees")==1,(slug,"teams must add up to the staff total")
     def count(name,k):
-        return v(f"{k} people",f"{k} people, plus one") if (slug,name)==("survey-and-mapping","Field surveys") else f"{k} people"
-    return '<h2>Teams</h2>\n      <ul class="rows exhibits">'+"".join(f'<li><h3>{t}<span class="meta">{count(t,k)}</span></h3><p>{v(p,i)}</p></li>' for t,k,p,i in d["teams"])+"</ul>"
+        return v(k,f"{k}\u00a0+\u00a01") if slug=="survey-and-mapping" and name in("Field surveys","Total") else k
+    return '\n      <h2>Teams</h2>\n      <table class="teams"><thead><tr><th scope="col">Team</th><th scope="col">Staff</th></tr></thead><tbody>'+"".join(f'<tr><th scope="row"><b>{t}</b><span class="meta">{v(p,i)}</span></th><td>{count(t,k)}</td></tr>' for t,k,p,i in d["teams"])+f'</tbody><tfoot><tr><th scope="row">Total</th><td>{count("Total",n)}</td></tr></tfoot></table>\n      <p><a href="staff.html">Meet our staff</a></p>'
