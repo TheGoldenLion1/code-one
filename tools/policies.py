@@ -45,7 +45,7 @@ REVIEWED={
 "case-bitter-fork":("December 23, 2026","Survey and Mapping","Page last reviewed December 23, 2026, by T. Hadley, who believes that it is still the 21st."),
 "case-marrow-swamp":("December 23, 2026","Field Operations","Page last reviewed December 23, 2026, by R. Dufresne. Towels have been ordered."),
 "case-station-island":("December 23, 2026","Field Operations","Page last reviewed December 23, 2026, by R. Dufresne, over tea. The review began at noon."),
-"case-pell-harbor":("December 21, 2026","Field Operations","Page last reviewed December 21, 2026, by R. Dufresne, by lamplight. No lamp was brought."),
+"case-pell-harbor":("December 24, 2026","Field Operations","Page last reviewed December 24, 2026, by R. Dufresne, by lamplight. No lamp was brought."),
 "case-section-40":("December 21, 2026","Field Operations","Page last reviewed December 21, 2026, by J. Whitlock. The review was interrupted by a call."),
 "case-cold-ferry":("August 14, 2026","Field Operations","Page last reviewed August 14, 2026, by R. Dufresne. Object confirmed in place."),
 "case-harrow-basin":("December 24, 2026","Survey and Mapping","Page last reviewed December 24, 2026, by R. Dufresne, who was asked not to."),
