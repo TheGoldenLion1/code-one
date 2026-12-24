@@ -441,3 +441,9 @@ p.status.open,.tag.on{background:#d5e8da;color:#174a30}
 /* One box to a page: the fact box keeps its background, and the other side panels are plain lists */
 .toc,.office-side .panel:not(.glance){background:none;border-radius:0;padding:.9rem 0 0;border-top:2px solid var(--text)}
 .motto-box{background:none;border-radius:0;padding-block:.25rem}
+
+/* Home page line that leads to the cleared view. It needs script.js, so it is hidden without it */
+html:not(.js) .nudge{display:none}
+.simplified{border-bottom:1px solid var(--line)}
+.simplified .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:0 .6rem;padding-block:.6rem}
+.simplified p{margin:0}

@@ -99,6 +99,7 @@ def page(v,rows,latest,records):
     </dl>
   </div>
 </section>
+<div class="pub nudge simplified"><div class="wrap"><p>Some information on this page has been simplified for the public.</p><button type="button" class="clearlink">Cleared personnel may view the full version</button></div></div>
 <div class="int"><div class="wrap">{casetext.countdown()}</div></div>
 <section>
   <div class="wrap">
